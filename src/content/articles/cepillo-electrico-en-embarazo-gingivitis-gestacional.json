@@ -1,0 +1,169 @@
+{
+  "id": 260,
+  "slug": "cepillo-electrico-en-embarazo-gingivitis-gestacional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Cepillo Eléctrico en el Embarazo: Cuidar la Gingivitis Gestacional",
+  "metaDescription": "Cómo adaptar cabezal suave, modo sensible y técnica durante el embarazo cuando los cambios hormonales aumentan la inflamación y el sangrado gingival.",
+  "primaryKeyword": "cepillo electrico embarazo gingivitis",
+  "secondaryKeywords": [
+    "gingivitis embarazo cepillo electrico",
+    "encias inflamadas embarazo",
+    "cabezal suave embarazadas",
+    "higiene bucal embarazo"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Sensitive Clean EB60",
+    "Philips Sonicare G3 HX9054"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oral-B Oscilante-Rotatorio / Philips Sonicare Sónico",
+    "compatibleHandles": "Cualquier mango con sensor de presión y modo Sensible",
+    "bristleType": "Cerdas extrasuaves redondeadas (EB60 / iO Gentle Care / Sonicare G3)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Cuidado gingival ultrasuave",
+    "title": "Oral-B Sensitive Clean EB60 (Pack de Recambios Originales)",
+    "subtitle": "Cabezal con filamentos ultrafinos de 0,01 mm diseñado para encías inflamadas, sensibles o con tendencia al sangrado gestacional.",
+    "features": [
+      "Filamentos exteriores ultrafinos que respetan el margen gingival",
+      "Compatible con todos los mangos Oral-B oscilantes-rotatorios estándar",
+      "Reduce la agresión mecánica sin sacrificar el control de la placa"
+    ],
+    "queryES": "Oral B Sensitive Clean EB60 recambios",
+    "queryUS": "Oral B Sensitive Clean replacement heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, usar cepillo eléctrico durante el embarazo es seguro y recomendable para controlar la gingivitis gestacional, siempre que adaptes el equipo: elige un cabezal ultrasuave (como Oral-B EB60, iO Gentle Care o Sonicare G3), activa el modo Sensible y respeta el sensor de presión. El objetivo es eliminar el biofilm sin traumatizar unas encías hipervascularizadas por los cambios hormonales.",
+  "sections": [
+    {
+      "heading": "Por qué se inflaman y sangran las encías durante el embarazo",
+      "level": 2,
+      "paragraphs": [
+        "Entre el segundo y el octavo mes de gestación, el aumento sostenido de estrógenos y progesterona incrementa el flujo sanguíneo hacia los tejidos gingivales y modifica la respuesta inflamatoria frente a las bacterias de la placa dental. Es lo que se conoce como gingivitis gestacional: las encías aparecen más enrojecidas, edematosas y sangran con facilidad ante el mínimo roce.",
+        "El error más frecuente cuando aparece el sangrado es cepillarse menos o pasar a una técnica demasiado superficial por miedo a hacerse daño. Si la placa bacteriana permanece acumulada en el surco gingival, la inflamación empeora de forma exponencial y puede evolucionar hacia periodontitis o granulomas piógenos del embarazo."
+      ],
+      "bullets": [
+        "La placa bacteriana sigue siendo el desencadenante primario; las hormonas amplifican la respuesta del tejido.",
+        "Un cepillado eléctrico suave y constante reduce la carga bacteriana mejor que un cepillado manual apresurado.",
+        "El control periodontal durante la gestación forma parte de la salud integral materno-fetal."
+      ]
+    },
+    {
+      "heading": "Qué cabezal y qué modo elegir según tu cepillo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Durante estos meses conviene aparcar los cabezales blanqueadores con copas de goma abrasivas (como Oral-B 3D White EB18 o Philips W2 Optimal White) y los recambios de cerdas medias o rígidas. El tejido gingival inflamado necesita filamentos de diámetro fino que se flexionen sin clavar sus puntas en el borde de la encía.",
+        "Igualmente importante es bajar la intensidad del motor. Casi todos los cepillos actuales incorporan un modo Sensible o Suave que reduce la frecuencia de oscilación o la amplitud de vibración, acompañado de un sensor de presión luminoso que te avisa en rojo si estás apretando contra el diente."
+      ],
+      "table": {
+        "caption": "Configuración recomendada por plataforma para encías gestacionales",
+        "headers": [
+          "Plataforma",
+          "Cabezal recomendado",
+          "Modo de uso",
+          "Cabezales a evitar"
+        ],
+        "rows": [
+          [
+            "Oral-B Estándar (Vitality/Pro/Smart)",
+            "Sensitive Clean EB60",
+            "Sensible o Extra Sensible (sensor activo)",
+            "3D White EB18, CrossAction duro"
+          ],
+          [
+            "Oral-B Serie iO (2–10)",
+            "iO Gentle Care",
+            "Sensible o Supersensible (anillo en verde)",
+            "iO Radiant White"
+          ],
+          [
+            "Philips Sonicare",
+            "G3 Premium Gum Care (HX9054) o S2 Sensitive",
+            "Sensitive o intensidad 1/3",
+            "W2 Optimal White a máxima potencia"
+          ],
+          [
+            "Oclean / Xiaomi Sónico",
+            "Cabezal Sensitive (cerdas suaves)",
+            "Modo suave / nivel 1–2",
+            "Modos Whitening de alta amplitud"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Técnica paso a paso para cepillar sin irritar el margen gingival",
+      "level": 2,
+      "paragraphs": [
+        "Con el cepillo eléctrico no debes frotar horizontalmente ni hacer movimientos de sierra. En los modelos oscilantes-rotatorios de Oral-B, apoya la copa redonda sobre cada diente de forma individual durante un par de segundos, inclinándola ligeramente hacia la unión entre diente y encía para que los filamentos exteriores limpien el surco sin presión.",
+        "En los cepillos sónicos como Philips Sonicare, coloca el cabezal alargado en ángulo de 45 grados respecto a la encía y deslízalo lentamente diente por diente dejando que las 62.000 vibraciones por minuto hagan el trabajo hidrodinámico. Si el mango vibra más fuerte o cambia de luz avisando de exceso de presión, aligera de inmediato el agarre sujetando el cepillo solo con las yemas de los dedos."
+      ],
+      "callout": {
+        "label": "Truco contra el reflejo nauseoso",
+        "text": "Si sufres náuseas matutinas al cepillar los molares posteriores, utiliza un cabezal compacto como el Oral-B EB60 o un cabezal infantil de adulto suave, inclina la cabeza ligeramente hacia delante sobre el lavabo y respira por la nariz."
+      }
+    },
+    {
+      "heading": "Qué hacer después de náuseas o vómitos matutinos",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto crítico en el primer trimestre es la exposición del esmalte dental a los ácidos gástricos tras episodios de náuseas o reflujo. Cepillarse inmediatamente después de vomitar con un cepillo eléctrico y pasta dental abrasiva acelera el desgaste del esmalte reblandecido por el ácido.",
+        "La pauta clínica recomendada es enjuagarse primero con agua sola o con una solución bicarbonatada suave (una cucharadita rasa de bicarbonato en un vaso de agua) o un colutorio con flúor sin alcohol para neutralizar el pH bucal, y esperar al menos 30 minutos antes de realizar el cepillado eléctrico habitual."
+      ],
+      "bullets": [
+        "No cepilles justo después de un episodio de vómito o reflujo ácido.",
+        "Elige pastas dentales de bajo índice RDA (menor a 70) con flúor estándar (1.450 ppm).",
+        "Renueva el cabezal cada 8–10 semanas o tras cualquier proceso infeccioso."
+      ]
+    },
+    {
+      "heading": "Complementos seguros: seda dental, interdentales e irrigador",
+      "level": 2,
+      "paragraphs": [
+        "El cepillo eléctrico, incluso con el mejor cabezal suave, solo limpia alrededor del 60 % de la superficie dental; el resto corresponde a los espacios interproximales donde precisamente se acumula más inflamación gestacional. Pasar seda dental suave o cepillos interdentales calibrados (TePe o Interprox de goma o alambre plastificado) una vez al día antes de dormir reduce drásticamente el sangrado al cabo de dos semanas.",
+        "Si las encías están muy doloridas al contacto con el hilo dental, un irrigador bucal ajustado a presión baja o media-baja (entre 20 y 45 PSI con agua tibia) ayuda a arrastrar restos de comida entre los dientes sin fricción directa. Mantén siempre la boquilla en ángulo de 90 grados hacia el espacio interdental sin apuntar a chorro directo dentro de encías muy ulceradas."
+      ],
+      "callout": {
+        "label": "Cuándo acudir al dentista",
+        "text": "Si notas sangrado abundante espontáneo, movilidad dental o un bulto rojizo localizado en la encía que sangra al rozar, pide cita con tu odontólogo; el segundo trimestre suele ser el momento más cómodo para limpiezas profesionales."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El campo magnético o la vibración del cepillo eléctrico afectan al bebé?",
+      "answer": "No. La vibración mecánica de un cepillo eléctrico queda localizada en la cavidad oral y sus motores o bases de carga operan a potencias mínimas de unos pocos vatios. No existe ninguna contraindicación obstétrica para usar cepillos oscilantes o sónicos durante el embarazo."
+    },
+    {
+      "question": "¿Es mejor un cepillo sónico o uno oscilante-rotatorio en el embarazo?",
+      "answer": "Ambos son igual de eficaces si se combinan con un cabezal suave y sensor de presión. Muchas embarazadas encuentran el Oral-B con cabezal EB60 más fácil de controlar en zonas posteriores si tienen náuseas, mientras que Philips Sonicare con cabezal G3 resulta muy agradable por su barrido suave."
+    },
+    {
+      "question": "¿Por qué me siguen sangrando las encías los primeros días con cepillo eléctrico?",
+      "answer": "Cuando una encía ya está inflamada por gingivitis gestacional, es normal que sangre durante los primeros 5 a 10 días al empezar a limpiar el surco correctamente. Si mantienes una higiene suave diaria sin apretar, el sangrado irá disminuyendo progresivamente."
+    },
+    {
+      "question": "¿Puedo usar pasta dental blanqueadora durante la gestación?",
+      "answer": "Conviene evitar pastas muy abrasivas (RDA alto) o con peróxidos si tienes sensibilidad o reflujo. Lo más recomendable es usar una pasta dentífrica fluorada estándar con ingredientes suaves y consultar siempre al odontólogo ante cualquier duda específica."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-vitality-pro-analisis-opiniones",
+    "oral-b-io-2-analisis-opiniones",
+    "oral-b-io-3-analisis-opiniones",
+    "oral-b-io-4-io-5-analisis-opiniones"
+  ],
+  "wordCount": 1201,
+  "readTime": "6 min de lectura"
+}

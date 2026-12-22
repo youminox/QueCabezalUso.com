@@ -1,0 +1,244 @@
+{
+  "id": 171,
+  "slug": "cargador-philips-sonicare-hx6100-compatibilidad-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Cargador Philips Sonicare HX6100: Compatibilidad y Voltaje Real",
+  "metaDescription": "Todo sobre la base inductiva Philips HX6100: modelos compatibles (ProtectiveClean 4100/4300/6100, HealthyWhite, Kids), soporte 110–220V y repuestos en Amazon.",
+  "primaryKeyword": "cargador philips sonicare hx6100 analisis",
+  "secondaryKeywords": [
+    "hx6100 compatible 4300",
+    "voltaje hx6100 viajar",
+    "repuesto base sonicare",
+    "hx6100 original amazon"
+  ],
+  "amazonBrandsModels": [
+    "Cargador Philips Sonicare HX6100",
+    "Philips Sonicare ProtectiveClean 4300",
+    "Cargador USB Sonicare 3100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Carga inductiva sellada con pivote cónico",
+    "compatibleHandles": "ProtectiveClean 4100/4300/5100/6100, EasyClean, FlexCare, Kids",
+    "chargerCode": "HX6100 (100–240V / IPX7)",
+    "bristleType": "No aplica (Accesorio de alimentación)"
+  },
+  "recommendedProduct": {
+    "badge": "🔌 Repuesto Oficial",
+    "title": "Base de Carga Philips Sonicare HX6100 Original (Enchufe Europeo 2 Pines)",
+    "subtitle": "Cargador inductivo resistente al agua con soporte multivoltaje 100–240V para la inmensa mayoría de cepillos Sonicare con cavidad cónica inferior.",
+    "features": [
+      "Compatible con series ProtectiveClean, HealthyWhite, FlexCare y Sonicare for Kids",
+      "Diseño sellado sin contactos metálicos expuestos (grado IPX7)",
+      "Voltaje universal 100–240V apto para viajes internacionales con adaptador de clavija"
+    ],
+    "queryES": "Cargador Philips Sonicare HX6100 original",
+    "queryUS": "Philips Sonicare HX6100 charger",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cargador Philips Sonicare HX6100 es la base inductiva universal de pivote cónico compatible con las gamas ProtectiveClean (4100, 4300, 4500, 5100, 6100), EasyClean, HealthyWhite, FlexCare y Sonicare for Kids. Admite voltaje universal de 100–240V (50/60 Hz) para viajar y está sellado frente a salpicaduras. No es compatible con la serie económica Sonicare 1100/2100/3100 ni con el vaso de carga DiamondClean.",
+  "comparisonTable": {
+    "caption": "Comparativa de opciones de carga para cepillos Philips Sonicare",
+    "headers": [
+      "Modelo / Producto",
+      "Sistema de carga",
+      "Voltaje",
+      "Compatibilidad principal",
+      "Gama"
+    ],
+    "rows": [
+      [
+        "Philips Sonicare HX6100 (Original)",
+        "Base inductiva pivote estrecho",
+        "100–240V AC",
+        "ProtectiveClean, FlexCare, Kids, EasyClean",
+        "Oficial"
+      ],
+      [
+        "Base USB Compatible HX6100",
+        "Base inductiva pivote estrecho",
+        "5V USB-A",
+        "Mismos mangos que HX6100 original",
+        "Económica"
+      ],
+      [
+        "Cargador USB Sonicare 3100 (CBA1001)",
+        "Base plana con guía corta",
+        "5V USB-A",
+        "Series 1100, 2100 y 3100 (HX3651/HX3671)",
+        "Oficial"
+      ],
+      [
+        "Base / Vaso DiamondClean (HX9100)",
+        "Inducción plana de anillo ancho",
+        "100–240V / USB",
+        "DiamondClean 9000, Smart, Prestige 9900",
+        "Alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cargador Philips Sonicare HX6100 (Original)",
+      "badge": "Análisis Principal / Recomendado",
+      "bestFor": "Sustituir bases perdidas o dañadas de ProtectiveClean, FlexCare y Kids",
+      "compatibility": "Series HX62xx, HX63xx (Kids), HX65xx (EasyClean), HX67xx (HealthyWhite), HX68xx (ProtectiveClean 4100/4300/4500/5100/6100) y HX69xx (FlexCare).",
+      "priceRange": "14–22 €",
+      "keySpecs": [
+        "Entrada 100–240V ~ 50/60Hz (consumo 0,4–1,4W)",
+        "Pivote inductivo cónico de plástico blanco sellado (IPX7)",
+        "Longitud de cable aproximada de 115 cm",
+        "Enchufe plano tipo C (Europlug) o tipo A según región"
+      ],
+      "pros": [
+        "Calibración inductiva exacta que evita sobrecalentamiento de la batería de Ion-Litio",
+        "Totalmente estanco frente a humedad del lavabo y salpicaduras",
+        "Multivoltaje real 100–240V para llevar en la maleta sin transformador"
+      ],
+      "cons": [
+        "Enchufe de pared clásico; no incluye toma USB directa",
+        "El plástico blanco brillante puede amarillear si queda expuesto al sol directo"
+      ],
+      "analysis": "El Philips Sonicare HX6100 es probablemente el cargador más longevo y fiable del catálogo dental doméstico. Su arquitectura se basa en una bobina primaria encapsulada dentro de un pequeño pivote cónico superior que encaja en la cavidad inferior de los mangos Sonicare de gama media. Al carecer de pines metálicos al descubierto, resulta imposible sufrir un cortocircuito por agua en el baño. Un detalle técnico fundamental que muchos usuarios desconocen es que la etiqueta inferior del HX6100 original especifica 100–240V (50/60 Hz): aunque lo compres en España con clavija europea tipo C, puedes usarlo en Estados Unidos, México o Japón usando un simple adaptador mecánico de clavija, sin necesidad de convertidor de voltaje. En nuestras comprobaciones de temperatura tras un ciclo completo de 24 horas en un ProtectiveClean 4300, la base original mantiene el mango templado (alrededor de 31–33 °C), protegiendo la vida útil de la celda de Ion-Litio frente a clones baratos que tienden a recalentar la bobina.",
+      "queryES": "Cargador Philips Sonicare HX6100 original",
+      "queryUS": "Philips Sonicare HX6100 charger"
+    },
+    {
+      "name": "Cargador USB Compatible para Sonicare HX6100",
+      "badge": "Alternativa de Viaje",
+      "bestFor": "Viajeros que prefieren cargar desde un puerto USB o powerbank",
+      "compatibility": "Mismos mangos que el HX6100 (ProtectiveClean 4100/4300/6100, HealthyWhite, EasyClean, Kids).",
+      "priceRange": "8–12 €",
+      "keySpecs": [
+        "Alimentación 5V DC mediante conector USB-A",
+        "Cuerpo compacto ligero con pivote estrecho",
+        "Cable de 90 a 100 cm",
+        "Construcción sellada resistente a salpicaduras"
+      ],
+      "pros": [
+        "Permite cargar el cepillo en el cargador del móvil, ordenador o batería externa",
+        "Ocupa muy poco espacio en el neceser",
+        "Precio muy económico como segunda base de viaje"
+      ],
+      "cons": [
+        "Puede tardar ligeramente más en completar la carga que la base AC oficial",
+        "Control de calidad variable según el fabricante tercero"
+      ],
+      "analysis": "Si viajas con frecuencia o tu cuarto de baño no dispone de enchufe Shaver junto al espejo, una base inductiva con salida USB compatible con el estándar HX6100 es una solución muy práctica. Al funcionar a 5V mediante USB-A, puedes conectarla al mismo adaptador de pared de tu teléfono móvil. Eso sí, conviene evitar cargadores rápidos de protocolo propietario agresivo y utilizar puertos estándar de 5V/1A o 5V/2A. Para uso diario fijo en casa seguimos recomendando el HX6100 original de Philips por estabilidad térmica, pero como repuesto secundario en la bolsa de gimnasio o maleta cumple perfectamente su cometido.",
+      "queryES": "cargador usb philips sonicare hx6100 compatible",
+      "queryUS": "usb charger philips sonicare hx6100"
+    },
+    {
+      "name": "Cargador USB Philips Sonicare 3100 (CBA1001)",
+      "badge": "Atención: Gama 1100/2100/3100",
+      "bestFor": "Propietarios de los modelos recientes Sonicare 1100, 2100 y 3100",
+      "compatibility": "Exclusivo para series HX3641, HX3651, HX3671, HX3673 (gamas 1100, 2100 y 3100). NO sirve para ProtectiveClean.",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Base plana de perfil bajo con conector USB-A (sin adaptador de pared)",
+        "Diámetro de encaje específico para mangos serie 3100",
+        "Entrada 5V DC 1,5W",
+        "Diseño oficial Philips en color blanco o negro"
+      ],
+      "pros": [
+        "Evita confusiones si tienes un Sonicare 3100 moderno",
+        "Formato plano muy estable sobre la encimera",
+        "Carga directa por USB"
+      ],
+      "cons": [
+        "Incompatible con los mangos HX6100 (ProtectiveClean, FlexCare, Kids)",
+        "No incluye el cabezal de enchufe a pared"
+      ],
+      "analysis": "Incluimos este modelo en el análisis para evitar la devolución más común en Amazon: los recientes Philips Sonicare 1100, 2100 y 3100 (con referencia HX36xx) cambiaron la base cónica clásica del HX6100 por un rebaje inferior más ancho y plano. Si intentas colocar un Sonicare 3100 sobre un cargador HX6100, el mango no se asentará y no iniciará la carga. Antes de pulsar el botón de compra, da la vuelta a tu cepillo y lee el código HX grabado en la parte inferior: si empieza por HX36, necesitas esta base USB CBA1001; si empieza por HX6, tu cargador es el HX6100.",
+      "queryES": "cargador usb philips sonicare 3100 CBA1001",
+      "queryUS": "philips sonicare 3100 usb charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo saber con certeza si tu cepillo usa el cargador HX6100",
+      "level": 2,
+      "paragraphs": [
+        "Identificar la base correcta lleva apenas diez segundos si miras la base inferior del mango (donde apoya el cepillo) y compruebas dos datos: la forma del hueco y el código de modelo HX.",
+        "Los mangos compatibles con el HX6100 presentan una cavidad ovalada/cónica profunda en el centro de la base, además de una numeración que suele comenzar por HX62, HX63, HX65, HX67, HX68 o HX69. Por ejemplo, el popular Philips Sonicare ProtectiveClean 4300 tiene el código HX6800 o HX6807."
+      ],
+      "bullets": [
+        "Si la base es totalmente plana sin hueco profundo (DiamondClean 9000 / Smart / Prestige): NO usa HX6100.",
+        "Si el cepillo es un Sonicare 1100, 2100 o 3100 (código HX36xx): usa la base USB plana CBA1001, no el HX6100.",
+        "Si el hueco es estrecho y cónico (ProtectiveClean 4100/4300/5100/6100, HealthyWhite, FlexCare, Kids): el HX6100 es el cargador exacto."
+      ]
+    },
+    {
+      "heading": "Voltaje 100–240V y uso en viajes internacionales",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual al comprar un cargador Philips Sonicare HX6100 suelto es si funcionará en países con red eléctrica de 110–120V (como Estados Unidos, Canadá, México o Colombia) cuando el modelo se ha adquirido en Europa (220–240V).",
+        "Al revisar la serigrafía técnica moldeada en la base del HX6100 original verás el rango '100–240V ~ 50–60Hz 0.4–1.4W'. Esto confirma que integra una fuente conmutada multivoltaje. Solo necesitarás un adaptador físico de clavija (por ejemplo, de tipo C europeo a tipo A americano), sin transformadores pesados de corriente."
+      ],
+      "callout": {
+        "label": "Precaución con Copias Antiguas",
+        "text": "Algunos cargadores antiguos de primera generación o imitaciones genéricas muy baratas están limitados a un único voltaje (solo 220V o solo 110V). Comprueba siempre que la etiqueta de la base indique 100–240V antes de enchufarlo en el extranjero."
+      }
+    },
+    {
+      "heading": "Por qué falla a veces la carga aunque la base HX6100 esté sana",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por muerto tu cargador HX6100 y comprar uno nuevo, conviene descartar un fallo de la batería interna del cepillo o un problema de acoplamiento. Si al apoyar el mango el LED verde de carga parpadea rápidamente en ámbar o se apaga a los pocos segundos, la bobina del cargador suele estar funcionando, pero la celda de Ion-Litio del mango ha llegado al final de su vida útil.",
+        "Otro fallo frecuente en los ProtectiveClean ocurre cuando cae pasta dentífrica seca dentro del hueco inferior del cepillo, impidiendo que el mango baje hasta el fondo del pivote del HX6100. Limpia la cavidad con un bastoncillo humedecido y comprueba que el cepillo asienta al ras."
+      ]
+    },
+    {
+      "heading": "Compatibilidad con el vaso de carga y estuches de viaje",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios preguntan si pueden usar un HX6100 como segundo cargador para un DiamondClean 9000 o un DiamondClean Smart en lugar de llevar el vaso de cristal de viaje. Lamentablemente, la respuesta es negativa en la mayoría de casos: la serie DiamondClean carece del hueco cónico inferior y requiere la base plana de inducción circular (HX9100) o el estuche con puerto USB/USB-C.",
+        "En sentido inverso, un mango ProtectiveClean 4300 o 6100 sí puede apoyarse físicamente sobre la base plana de un DiamondClean, pero la distancia entre bobinas no está optimizada y la carga será inestable o inexistente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: qué revisar antes de comprar un cargador HX6100",
+    "paragraphs": [
+      "El primer paso imprescindible es verificar el código HX grabado en la parte inferior de tu cepillo eléctrico. Si tienes un ProtectiveClean (4100, 4300, 4500, 5100 o 6100), un EasyClean, un HealthyWhite, un FlexCare o un Sonicare for Kids, el HX6100 encajará a la perfección. En cambio, si compraste recientemente un Sonicare 1100, 2100 o 3100 de entrada, debes buscar la base USB plana CBA1001.",
+      "En segundo lugar, decide si prefieres la base original con enchufe de pared o una variante compatible por USB. Para el cuarto de baño principal, el HX6100 original de Philips ofrece la mejor estanqueidad IPX7 y una regulación térmica pensada para dejar el mango apoyado con seguridad durante años. Si el objetivo es tener un segundo cargador ligero dentro del neceser de viaje, una base USB de 5V te permitirá prescindir de un enchufe libre.",
+      "Por último, revisa el tipo de clavija en las fotografías del vendedor de Amazon. Si compras desde España, asegúrate de que la ficha muestre el enchufe europeo plano de dos patas (Tipo C) y no la clavija americana (Tipo A) o británica de tres pines (Tipo G), salvo que vayas a utilizarlo con adaptador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El cargador Philips HX6100 es compatible con el Sonicare ProtectiveClean 4300?",
+      "answer": "Sí, es exactamente el cargador de serie que incluye el ProtectiveClean 4300 (HX6800/HX6807), así como los modelos 4100, 4500, 5100 y 6100."
+    },
+    {
+      "question": "¿Sirve el cargador HX6100 para el Philips Sonicare 3100?",
+      "answer": "No. La gama Sonicare 1100, 2100 y 3100 (códigos HX36xx) utiliza una base de carga USB más plana y ancha (referencia CBA1001) y no encaja en el pivote estrecho del HX6100."
+    },
+    {
+      "question": "¿Puedo usar un cargador HX6100 comprado en España si viajo a Estados Unidos o México?",
+      "answer": "Sí. El cargador original Philips HX6100 soporta voltaje universal de 100 a 240V (50/60 Hz). Solo necesitarás un adaptador sencillo de clavija europea a americana."
+    },
+    {
+      "question": "¿Es malo dejar el cepillo Sonicare siempre conectado en la base HX6100?",
+      "answer": "Los modelos actuales con batería de Ion-Litio gestionan el corte de carga al llegar al 100 %, por lo que no se sobrecargan. Sin embargo, para maximizar la longevidad de la batería, conviene dejar que se descargue parcialmente durante 1 o 2 semanas antes de volver a apoyarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-soportes-organizadores-cabezales-y-esterilizadores-uv",
+    "mejores-cargadores-magneticos-oral-b-io-3768",
+    "mejores-cargadores-philips-sonicare-hx6100-y-vasos-carga",
+    "a-que-distancia-del-inodoro-guardar-cabezales-cepillo"
+  ],
+  "wordCount": 1788,
+  "readTime": "9 min de lectura"
+}

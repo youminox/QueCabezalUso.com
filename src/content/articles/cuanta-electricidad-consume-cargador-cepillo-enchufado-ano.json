@@ -1,0 +1,154 @@
+{
+  "id": 240,
+  "slug": "cuanta-electricidad-consume-cargador-cepillo-enchufado-ano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Cuánta Electricidad Consume un Cargador de Cepillo Todo el Año",
+  "metaDescription": "Cálculo real en vatios (0,9 W a 1,5 W en reposo) y euros al año para saber cuánto cuesta dejar la base enchufada y cuándo conviene desconectarla.",
+  "primaryKeyword": "cuanto consume cargador cepillo electrico",
+  "secondaryKeywords": [
+    "consumo standby cargador oral b",
+    "gasto luz cepillo electrico",
+    "desenchufar base carga",
+    "vatios cargador sonicare"
+  ],
+  "amazonBrandsModels": [
+    "Cargador Original Braun 3757"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Base inductiva 220–240 V",
+    "compatibleHandles": "Braun 3757, Oral-B iO 3768, Sonicare HX6100",
+    "chargerCode": "0,9 W – 1,5 W en standby",
+    "bristleType": "Coste anual aprox. 1,20 € – 2,20 €"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Base oficial de bajo consumo en reposo",
+    "title": "Cargador Original Braun Oral-B Type 3757",
+    "subtitle": "Base inductiva oficial con consumo optimizado en reposo (~0,9 W) y sellado seguro para el cuarto de baño.",
+    "features": [
+      "Consumo eléctrico mínimo (~8 kWh al año si permanece siempre enchufado)",
+      "Aislamiento hermético resistente a la humedad del lavabo",
+      "Compatible con mangos Oral-B Vitality, Pro, Smart y Genius"
+    ],
+    "queryES": "cargador original Oral B Braun 3757",
+    "queryUS": "Oral B original charger 3757",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dejar el cargador de un cepillo eléctrico enchufado las 24 horas durante todo el año consume entre 0,9 W y 1,5 W de potencia continua, lo que equivale a unos 8 a 13 kWh anuales. Con una tarifa eléctrica media en España de 0,15 €/kWh, el gasto total anual oscila entre 1,20 € y 2,00 € al año. Por dinero no es un gasto relevante, pero desenchufarlo sí ayuda a prolongar la vida útil de las baterías de litio.",
+  "sections": [
+    {
+      "heading": "Cálculo real en vatios, kWh y euros al año",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el impacto real en la factura de la luz no basta con mirar la potencia máxima escrita en la etiqueta inferior del cargador, sino medir con un vatímetro qué ocurre en reposo (sin cepillo o con la batería ya al 100 %) frente a la fase de carga activa.",
+        "Una base inductiva estándar como la Braun Type 3757 o la Philips Sonicare HX6100 consume alrededor de 0,9 W a 1,2 W cuando está enchufada esperando al cepillo, y sube a unos 1,5 W–2,5 W mientras recarga activamente una batería descargada. En los cargadores rápidos magnéticos de la serie Oral-B iO (Type 3768), el pico inicial durante 3 horas ronda los 3 W, pero en reposo cae por debajo de 0,5 W gracias a su fuente conmutada moderna."
+      ],
+      "table": {
+        "caption": "Estimación de consumo eléctrico anual (tarifa referencia 0,15 €/kWh)",
+        "headers": [
+          "Tipo de cargador",
+          "Consumo en reposo / carga",
+          "Consumo anual (24/7)",
+          "Coste aproximado al año"
+        ],
+        "rows": [
+          [
+            "Base inductiva clásica (Braun 3757 / Sonicare)",
+            "0,9 W – 1,5 W",
+            "8,0 – 13,1 kWh",
+            "1,20 € – 1,97 €"
+          ],
+          [
+            "Base magnética rápida (Oral-B iO 3768)",
+            "0,4 W reposo / 3 W carga",
+            "4,5 – 6,5 kWh",
+            "0,68 € – 0,98 €"
+          ],
+          [
+            "Cargador USB-C (Oclean / Bitvae / Xiaomi)",
+            "0,1 W (solo al cargar cada 30 días)",
+            "< 0,5 kWh",
+            "< 0,10 €"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué las bases antiguas consumen más en vacío que un cargador USB",
+      "level": 2,
+      "paragraphs": [
+        "Si enchufas el cargador USB-C de un teléfono o de un cepillo sónico moderno sin conectar el cable al cepillo, el consumo fantasma es prácticamente cero (menos de 0,1 W). En cambio, muchas bases inductivas clásicas mantienen activo un pequeño circuito oscilador de alta frecuencia en su bobina primaria para detectar cuándo apoyas el mango.",
+        "Esa corriente en vacío representa aproximadamente un 70 % de lo que gasta el cargador cuando sí está cargando. Aunque 1 vatio parezca insignificante, multiplicado por 8.760 horas que tiene un año suma casi 9 kWh."
+      ],
+      "bullets": [
+        "1 vatio continuo x 24 horas x 365 días = 8.760 Wh = 8,76 kWh anuales.",
+        "En comparación, un frigorífico eficiente consume entre 150 y 250 kWh al año, y un televisor en standby entre 5 y 15 kWh.",
+        "Si hay 3 o 4 cepillos eléctricos en casa con sus respectivas bases enchufadas todo el año, el gasto conjunto se sitúa en torno a 5–7 € anuales."
+      ]
+    },
+    {
+      "heading": "El verdadero motivo para desenchufar la base: la salud de la batería",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ahorrar 1,50 € al año no justifica el esfuerzo de estar conectando y desconectando el enchufe cada mañana, sí existe una razón técnica de peso para no dejar el cepillo puesto permanentemente en la base si tu modelo es de gama media o alta.",
+        "Los cepillos antiguos con batería de níquel-hidruro metálico (NiMH, como los Oral-B Vitality básicos) estaban pensados para vivir sobre la base sin dañarse en exceso, aunque sufren efecto memoria si nunca se descargan. En cambio, los cepillos modernos con batería de iones de litio (Li-Ion) sufren degradación acelerada cuando se mantienen de forma continua al 100 % de carga y sometidos al calor residual de la base inductiva."
+      ],
+      "callout": {
+        "label": "Regla de Oro para Baterías Li-Ion",
+        "text": "Si tu cepillo eléctrico lleva batería de litio (autonomía de 2 semanas o más), cárgalo cuando el indicador baje del 20 % y retíralo de la base o desenchúfala al llegar al 100 %. Duplicarás la vida útil de la batería más allá de los 4–5 años."
+      }
+    },
+    {
+      "heading": "Diferencias según el tipo de cepillo que tengas en el baño",
+      "level": 2,
+      "paragraphs": [
+        "El hábito ideal depende de la tecnología de tu cepillo. En modelos USB-C con autonomías de 30 a 180 días —como Oclean, Bitvae o Xiaomi—, no tiene ningún sentido tener un cable fijo en el lavabo: se cargan una vez al mes junto a una regleta o en la mesita y se guardan.",
+        "En modelos Oral-B iO o Philips Sonicare con base de soporte, puedes seguir usando la base como apoyo físico para que el cepillo no se caiga, pero dejando la base desenchufada (o conectada a un enchufe con interruptor) durante los 10 o 12 días que dura la batería entre cargas."
+      ]
+    },
+    {
+      "heading": "Cómo saber si tu cargador está consumiendo de más por avería",
+      "level": 2,
+      "paragraphs": [
+        "Un síntoma claro de que una base inductiva ha perdido eficiencia o tiene un fallo en su condensador interno es el exceso de temperatura en vacío. Si tocas la base cuando lleva horas sin el cepillo encima y la notas claramente caliente (por encima de 35–40 °C), está disipando varios vatios en pérdidas térmicas.",
+        "En ese caso, además de multiplicar el consumo eléctrico innecesariamente, existe riesgo de deformación plástica. Reemplazar la base por un repuesto original certificado restaura tanto el consumo mínimo como la seguridad eléctrica en el baño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta en la factura de la luz dejar el cargador del Oral-B enchufado un mes?",
+      "answer": "Con un consumo medio de 1,1 W, dejar la base enchufada todo un mes (720 horas) consume apenas 0,79 kWh. A un precio de 0,15 €/kWh, supone unos 12 céntimos de euro al mes."
+    },
+    {
+      "question": "¿Gasta electricidad la base si el cepillo no está puesto encima?",
+      "answer": "Sí, las bases inductivas clásicas mantienen un consumo fantasma de entre 0,8 W y 1,2 W aunque no tengan el cepillo encima, debido a la electrónica del circuito oscilador. Las bases USB-C o conmutadas modernas consumen menos de 0,4 W en vacío."
+    },
+    {
+      "question": "¿Es mejor dejar el cepillo sobre la base desenchufada o cargando siempre?",
+      "answer": "Si tu cepillo tiene batería de litio (Li-Ion), es mucho mejor dejarlo sobre la base desenchufada y conectarla solo cada 10–14 días cuando pida carga. Así evitas estrés térmico y mantienes la capacidad de la batería durante más años."
+    },
+    {
+      "question": "¿Consume menos un cepillo eléctrico recargable por USB-C que uno de base inductiva?",
+      "answer": "Sí. Además de que la transferencia por cable USB-C es más eficiente que la carga inalámbrica por inducción, al conectarlo solo una vez al mes eliminas por completo el consumo continuo en standby."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-se-calienta-el-cargador-inductivo-cepillo-electrico",
+    "mejores-estuches-viaje-cepillo-electrico-oral-b-sonicare",
+    "cargador-oral-b-3757-vs-base-magnetica-io-3768",
+    "mejores-cargadores-repuesto-oral-b-3757-usb-viaje"
+  ],
+  "wordCount": 1148,
+  "readTime": "6 min de lectura"
+}

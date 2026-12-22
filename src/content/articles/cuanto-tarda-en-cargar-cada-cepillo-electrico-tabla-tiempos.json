@@ -1,0 +1,192 @@
+{
+  "id": 262,
+  "slug": "cuanto-tarda-en-cargar-cada-cepillo-electrico-tabla-tiempos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Cuánto Tarda en Cargar Cada Cepillo Eléctrico: Tabla por Modelo",
+  "metaDescription": "Tiempos reales de carga de 0% a 100% en Oral-B Vitality (16–22 h), Pro 3 (12 h), iO 3–6 (12 h), iO 7–10 (3 h), Sonicare (24 h) y Oclean (3,5 h).",
+  "primaryKeyword": "cuanto tarda en cargar cepillo electrico",
+  "secondaryKeywords": [
+    "tiempo carga primera vez oral b",
+    "cuanto carga philips sonicare",
+    "carga rapida 3 horas io",
+    "luz verde fija carga completa"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO 8",
+    "Oclean X Pro Elite"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Carga inductiva estándar (Type 3757) / Magnética iO / USB-C",
+    "compatibleHandles": "Oral-B Vitality, Pro, iO 2–10, Philips Sonicare, Oclean y Xiaomi",
+    "chargerCode": "Type 3757 (lenta 12–22 h) vs Base Magnética iO 7–10 (rápida 3 h)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Carga rápida magnética en 3 horas",
+    "title": "Oral-B iO 8 Cepillo Eléctrico con Cargador Magnético Rápido",
+    "subtitle": "Elimina las esperas de 16 a 24 horas gracias a su base magnética de carga completa en solo 3 horas y pantalla interactiva de porcentaje.",
+    "features": [
+      "Carga completa de 0% a 100% en aproximadamente 3 horas",
+      "Sensor de presión inteligente y pantalla a color con nivel exacto",
+      "Incluye estuche de viaje rígido y recambios Ultimate Clean"
+    ],
+    "queryES": "Oral B iO 8 cepillo electrico",
+    "queryUS": "Oral B iO Series 8 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tiempo de carga de un cepillo eléctrico varía entre 3 y 24 horas según la química de su batería (Ni-MH o iones de litio) y el tipo de base. Mientras un Oral-B Vitality tarda 16–22 horas y un Philips Sonicare clásico 24 horas, los modelos Oral-B iO 7–10 cargan al 100 % en solo 3 horas y los Oclean sónicos en 3,5 horas.",
+  "sections": [
+    {
+      "heading": "Tabla comparativa de tiempos reales de carga (0 % a 100 %)",
+      "level": 2,
+      "paragraphs": [
+        "Una de las sorpresas más habituales al estrenar un cepillo eléctrico es dejarlo enchufado un par de horas antes de dormir y comprobar que apenas ha recuperado batería. Esto ocurre porque la mayoría de bases inductivas sin contactos metálicos transfieren energía a muy baja potencia (entre 0,9 W y 1,5 W) para mantener el sellado estanco IPX7 del mango.",
+        "En la siguiente tabla se resumen los tiempos reales de carga completa medidos de 0 % a 100 % y la autonomía aproximada que ofrece cada gama con dos cepillados diarios de dos minutos."
+      ],
+      "table": {
+        "caption": "Tiempos de carga completa, tipo de batería y autonomía por marca y modelo",
+        "headers": [
+          "Marca y modelo",
+          "Química batería",
+          "Base / Cargador",
+          "Tiempo 0–100 %",
+          "Autonomía real"
+        ],
+        "rows": [
+          [
+            "Oral-B Vitality / Vitality Pro",
+            "Ni-MH",
+            "Inductivo Type 3757",
+            "16 – 22 horas",
+            "8 – 10 días"
+          ],
+          [
+            "Oral-B Pro 1 / Pro 3 3500",
+            "Litio-Ion",
+            "Inductivo Type 3757",
+            "12 horas",
+            "12 – 14 días"
+          ],
+          [
+            "Oral-B iO 2 / iO 3 / iO 4 / iO 5 / iO 6",
+            "Litio-Ion",
+            "Inductivo clásico",
+            "12 – 16 horas",
+            "12 – 14 días"
+          ],
+          [
+            "Oral-B iO 7 / iO 8 / iO 9 / iO 10",
+            "Litio-Ion",
+            "Magnético rápido",
+            "3 horas",
+            "12 – 14 días"
+          ],
+          [
+            "Philips Sonicare 3100 / 4300",
+            "Litio-Ion",
+            "Inductivo HX6100",
+            "24 horas",
+            "14 días"
+          ],
+          [
+            "Oclean X Pro / X Pro Elite",
+            "Litio-Ion",
+            "Carga rápida / Qi",
+            "2 – 3,5 horas",
+            "30 – 35 días"
+          ],
+          [
+            "Xiaomi T300 / T500",
+            "Litio-Ion",
+            "USB-C / Inductivo",
+            "4 – 12 horas",
+            "18 – 25 días"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué los Oral-B iO 7–10 y Oclean cargan en 3 horas frente a las 24 h de Sonicare",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia abismal entre esperar 3 horas o un día entero depende de dos factores técnicos: la celda interna y el diseño de la bobina de carga. Los modelos económicos como Oral-B Vitality siguen utilizando baterías de níquel-hidruro metálico (Ni-MH) que no admiten corrientes de carga elevadas sin calentarse, por lo que el circuito limita la entrada a un goteo lento de hasta 22 horas.",
+        "En cambio, la gama alta Oral-B iO 7, 8, 9 y 10 sustituye el vástago plástico clásico por una base magnética plana con bobina optimizada que transfiere mayor potencia de forma eficiente, completando la carga de litio en unas 3 horas. Oclean, por su parte, emplea pines metálicos sellados o carga inalámbrica Qi de mayor rendimiento para lograr 30 días de autonomía tras apenas 2 a 3,5 horas sobre la base."
+      ],
+      "callout": {
+        "label": "Dato técnico de seguridad",
+        "text": "Es completamente normal que el mango y la base se noten ligeramente tibios durante la fase principal de carga inductiva; una vez alcanzan el 100 %, la electrónica reduce la corriente a mantenimiento."
+      }
+    },
+    {
+      "heading": "Cómo interpretar las luces LED de carga en Oral-B y Philips Sonicare",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante indica el estado de carga de forma distinta, y algunos modelos básicos como el Vitality 100 ni siquiera incluyen piloto luminoso en el mango, lo que genera dudas sobre cuándo está lleno.",
+        "Conocer el código visual de tu modelo evita que lo desconectes a mitad de ciclo pensando que ya ha terminado."
+      ],
+      "bullets": [
+        "Oral-B Pro 3 / iO 3–5: la luz verde parpadea lentamente mientras carga y queda fija (o se apaga tras unos minutos en algunos modelos) al alcanzar el 100 %.",
+        "Oral-B iO 6–10: muestran el porcentaje exacto en la pantalla OLED del mango mientras reposan sobre el cargador.",
+        "Oral-B Vitality básico (sin LED): necesita unas 16 horas completas para una carga total; no tiene indicador de fin de carga.",
+        "Philips Sonicare 3100 / 4300: el icono de batería parpadea en verde durante las 24 horas y permanece fijo unos minutos antes de apagarse para ahorrar energía."
+      ]
+    },
+    {
+      "heading": "La primera carga al sacar el cepillo de la caja: mito vs realidad",
+      "level": 2,
+      "paragraphs": [
+        "Muchos manuales antiguos siguen recomendando realizar una primera carga ininterrumpida de 24 horas antes del primer uso. Ese consejo era fundamental en los cepillos antiguos de níquel-cadmio (Ni-Cd) o Ni-MH para calibrar la química de la celda y evitar el efecto memoria.",
+        "En los cepillos actuales con batería de iones de litio (Oral-B Pro, serie iO, Philips Sonicare moderno y Oclean), las celdas vienen calibradas de fábrica con alrededor de un 40–60 % de carga. Puedes usarlo nada más abrirlo o cargarlo hasta que el LED marque lleno sin necesidad de mantenerlo enchufado 24 horas adicionales."
+      ]
+    },
+    {
+      "heading": "Qué pasa si dejas el cepillo siempre enchufado y cómo alargar la batería",
+      "level": 2,
+      "paragraphs": [
+        "Las bases de carga originales están diseñadas para que el cepillo pueda reposar sobre ellas sin riesgo eléctrico. Sin embargo, mantener una batería de iones de litio constantemente al 100 % de tensión y sometida al calor residual de la bobina inductiva durante años acelera su degradación química.",
+        "Si buscas que la batería de tu cepillo dure cinco o seis años manteniendo buena autonomía, la práctica más saludable es desconectar la base o retirar el cepillo una vez cargado y volver a colocarlo únicamente cuando el piloto parpadee en rojo o baje del 20 %. Solo en los modelos Ni-MH muy básicos (Vitality sin indicador) resulta cómodo dejarlo en la base entre usos para no quedarse sin fuerza a mitad del cepillado."
+      ],
+      "bullets": [
+        "Evita agotar al 0 % absoluto las baterías de litio de forma habitual.",
+        "Usa siempre la base original correspondiente al voltaje y frecuencia de tu modelo.",
+        "Si viajas, desenchufa la base del baño para ahorrar electricidad y evitar picos de tensión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Oral-B Vitality tarda casi un día entero en cargar?",
+      "answer": "Los Oral-B Vitality utilizan baterías internas Ni-MH y el cargador inductivo básico Type 3757 de baja potencia. Esa combinación requiere entre 16 y 22 horas para completar la carga de 0 % a 100 %, por lo que es normal dejarlo toda la noche y parte del día."
+    },
+    {
+      "question": "¿Puedo usar el cargador rápido de un Oral-B iO 8 en un Oral-B iO 3?",
+      "answer": "No. El Oral-B iO 3, iO 4, iO 5 e iO 6 utilizan el cargador inductivo con saliente central de 12–16 horas, mientras que los iO 7, 8, 9 y 10 emplean una base magnética plana sin saliente. Sus bases no son intercambiables físicamente."
+    },
+    {
+      "question": "¿Cuánto tiempo carga un cepillo eléctrico para un solo uso de emergencia?",
+      "answer": "En un modelo de carga rápida como Oral-B iO 7–10 u Oclean, apenas 10 a 15 minutos en la base bastan para conseguir uno o dos cepillados. En un Philips Sonicare o Oral-B Vitality clásico, necesitarás al menos 1 o 2 horas para obtener energía suficiente para dos minutos."
+    },
+    {
+      "question": "¿Es normal que se apague la luz verde de mi Philips Sonicare tras cargar?",
+      "answer": "Sí. Una vez que alcanza el 100 % de carga tras unas 24 horas, el indicador LED verde permanece fijo brevemente y luego se apaga de forma automática para evitar consumo innecesario en espera."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-electricidad-consume-cargador-cepillo-enchufado-ano",
+    "como-elegir-soporte-pared-cepillo-electrico-sin-taladrar",
+    "como-saber-si-un-esterilizador-uv-c-es-real-o-led-azul",
+    "mejores-estuches-viaje-cepillo-electrico-oral-b-sonicare"
+  ],
+  "wordCount": 1284,
+  "readTime": "7 min de lectura"
+}

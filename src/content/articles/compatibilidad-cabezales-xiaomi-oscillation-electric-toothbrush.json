@@ -1,0 +1,163 @@
+{
+  "id": 168,
+  "slug": "compatibilidad-cabezales-xiaomi-oscillation-electric-toothbrush",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-sonicare-y-otras-marcas",
+  "title": "Compatibilidad del Nuevo Cepillo Xiaomi Oscillation Electric Toothbrush",
+  "metaDescription": "Analizamos el nuevo cabezal de barrido oscilante de Xiaomi y aclaramos si comparte anclaje con los clásicos sónicos T300/T500 o requiere recambio propio.",
+  "primaryKeyword": "cabezales xiaomi oscillation electric toothbrush",
+  "secondaryKeywords": [
+    "recambios xiaomi oscillation",
+    "cabezal oscilante xiaomi",
+    "compatibilidad xiaomi 2026",
+    "diferencia xiaomi t500 oscillation"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Oscillation Electric Toothbrush"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Eje Oscilante Propio Xiaomi (no compatible T300/T500)",
+    "compatibleHandles": "Xiaomi Oscillation Electric Toothbrush (MES609)",
+    "bristleType": "Filamentos DuPont amortiguados sin cobre"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Modelo y Recambio Oficial",
+    "title": "Xiaomi Oscillation Electric Toothbrush (y Pack Recambios Cushion)",
+    "subtitle": "Cepillo sónico de doble ángulo de barrido con cabezales amortiguados específicos y autonomía de hasta 180 días por USB-C.",
+    "features": [
+      "Movimiento sónico oscilante de gran amplitud para imitar la técnica de Bass",
+      "Cabezales con recubrimiento trasero de goma blanda que absorbe golpes en el esmalte",
+      "Puerto de carga USB-C directo y hasta 180 días de batería en modo suave"
+    ],
+    "queryES": "Xiaomi Oscillation Electric Toothbrush cabezales",
+    "queryUS": "Xiaomi Oscillation Electric Toothbrush replacement heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Xiaomi Oscillation Electric Toothbrush no comparte cabezales con los clásicos Xiaomi Mi Electric Toothbrush T300, T500 ni T700. Aunque mantiene una estética minimalista similar, su nuevo motor de barrido oscilante de amplio ángulo utiliza un eje metálico y un cuello de encaje específicos para sus propios cabezales Cushion Clean (con parte trasera de goma amortiguadora), por lo que debes comprar recambios diseñados expresamente para la serie Oscillation.",
+  "sections": [
+    {
+      "heading": "Qué cambia en el sistema de barrido del Xiaomi Oscillation frente al T500",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, los cepillos eléctricos de Xiaomi (T100, T300, T500 y T700) utilizaron motores sónicos de alta frecuencia con una vibración lineal corta de unos 10 grados. Ese diseño limpiaba bien las caras planas, pero obligaba al usuario a hacer el movimiento vertical de barrido manual desde la encía hacia el diente (técnica de Bass modificada).",
+        "Con el lanzamiento del Xiaomi Oscillation Electric Toothbrush, la marca adoptó un motor sónico-oscilante capaz de alcanzar ángulos de oscilación mucho más amplios (similares al barrido de doble eje popularizado por Laifen Wave o los sistemas de barrido profundo). Para transmitir ese par de giro mayor sin holguras ni roturas de plástico, Xiaomi rediseñó tanto el vástago metálico superior como el sistema de anclaje interno del cabezal."
+      ],
+      "bullets": [
+        "Mayor amplitud de oscilación lateral para barrer desde el margen gingival.",
+        "Motor con control de ángulo que adapta el barrido en las caras oclusales y vestibulares.",
+        "Cabezal con dorso recubierto de elastómero blando para evitar golpes molestos contra los dientes."
+      ]
+    },
+    {
+      "heading": "Tabla de compatibilidad entre cepillos Xiaomi: T100, T300/T500, T700 y Oscillation",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de cepillos eléctricos de Xiaomi y Mijia puede resultar confuso porque varios modelos tienen un cuerpo blanco cilíndrico casi idéntico. Esta tabla aclara qué recambio corresponde exactamente a cada generación para evitar errores en Amazon."
+      ],
+      "table": {
+        "caption": "Compatibilidad cruzada de cabezales en cepillos Xiaomi / Mijia",
+        "headers": [
+          "Modelo de cepillo",
+          "Tipo de eje / anclaje",
+          "¿Compatible con T300/T500?",
+          "Recambio correcto"
+        ],
+        "rows": [
+          [
+            "Xiaomi Oscillation Electric Toothbrush",
+            "Vástago oscilante amplio (anclaje nuevo)",
+            "No",
+            "Cabezales específicos Xiaomi Oscillation (Cushion Clean / Whitening)"
+          ],
+          [
+            "Xiaomi Mijia T300 / T500",
+            "Vástago sónico estándar (D-shape antiguo)",
+            "Sí (entre T300 y T500)",
+            "MBS302 (Regular) / MBS304 (Mini)"
+          ],
+          [
+            "Xiaomi Mijia T700",
+            "Vástago plano más largo y estrecho",
+            "No (requiere eje largo T700)",
+            "Cabezales específicos Xiaomi T700 (MBS305)"
+          ],
+          [
+            "Xiaomi Mijia T100 / T200",
+            "Eje fino económico",
+            "No",
+            "Recambios específicos T100 / T200"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Características del cabezal Cushion Clean: implantación sin cobre y goma trasera",
+      "level": 2,
+      "paragraphs": [
+        "Los recambios diseñados para el Xiaomi Oscillation destacan por dos detalles constructivos orientados a la seguridad y la higiene. El primero es la implantación de filamentos sin lámina metálica de cobre (copper-free tufting): las cerdas se fijan térmicamente en la base plástica, evitando la aparición de óxido o manchas verdosas en la raíz de los mechones tras semanas de humedad en el baño.",
+        "El segundo detalle es el recubrimiento de goma blanda en la parte posterior y los bordes del cabezal. Como el brazo del cabezal oscila con mayor recorrido que un sónico convencional, ese escudo amortiguador impide que el plástico duro choque con los incisivos superiores o los molares al cambiar de cara."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Al igual que ocurre en Philips Sonicare, es completamente normal que quede un pequeño espacio de 0,5 a 1 mm entre la base del cabezal y el cuerpo del cepillo Xiaomi Oscillation para que el cabezal pueda vibrar y oscilar libremente sin rozar la carcasa."
+      }
+    },
+    {
+      "heading": "Qué ocurre si intentas forzar un cabezal T300/T500 o Sonicare",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista el grosor del vástago metálico pueda parecer próximo al de un T500 o un Philips Sonicare, la geometría de la muesca interna y la profundidad del encaje no coinciden. Forzar un cabezal incompatible provoca dos fallos inmediatos: o bien queda suelto y sale disparado con el movimiento oscilante, o bien bloquea la transmisión de par produciendo un traqueteo metálico muy ruidoso que acaba dañando el retén de goma del eje.",
+        "Tampoco son intercambiables los cabezales de Oral-B (anclaje hueco rotatorio) ni los de Oclean (anclaje sónico propio)."
+      ],
+      "bullets": [
+        "Verifica siempre en la caja o ficha de Amazon que figure el código del cepillo Oscillation (MES609 o denominación oficial Oscillation).",
+        "No compres packs antiguos etiquetados como 'MBS302' o 'MBS304' si tienes el modelo Oscillation."
+      ]
+    },
+    {
+      "heading": "Dónde encontrar recambios y cada cuánto sustituirlos",
+      "level": 2,
+      "paragraphs": [
+        "Al tratarse de una plataforma más reciente que la veterana serie T500, la disponibilidad de recambios de terceros en Amazon España es todavía más limitada que la de los clásicos MBS302. La recomendación más segura es adquirir los packs oficiales de Xiaomi (habitualmente en cajas de 3 unidades en versión suave Cushion Clean o blanqueamiento) aprovechando ofertas de reposición.",
+        "Estos cabezales incluyen filamentos indicadores de desgaste que pierden progresivamente su tono verde/azul tras unos 90 días de uso diario (dos cepillados de 2 minutos al día). En ese punto conviene sustituir el recambio para mantener intacta la capacidad de barrido en el surco gingival.",
+        "Para alargar la vida útil del vástago metálico y del propio recambio, retira el cabezal una vez por semana para aclarar con agua tibia los restos de dentífrico acumulados en la base del cuello y seca el eje antes de volver a encajarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los cabezales del Xiaomi T500 sirven para el Xiaomi Oscillation?",
+      "answer": "No. Los cabezales MBS302 y MBS304 del Xiaomi T300/T500 tienen una cavidad interna distinta y no encajan correctamente en el vástago oscilante del Xiaomi Oscillation. Debes comprar recambios específicos para el modelo Oscillation."
+    },
+    {
+      "question": "¿Sirven los cabezales de Philips Sonicare en el Xiaomi Oscillation?",
+      "answer": "No son compatibles. Aunque ambos utilizan un vástago metálico sobresaliente, el diámetro, la longitud y el ángulo de la cara plana del eje de Philips Sonicare son distintos a los del sistema Oscillation de Xiaomi."
+    },
+    {
+      "question": "¿Es normal que el cabezal del Xiaomi Oscillation tenga una pequeña separación con el mango?",
+      "answer": "Sí. Al encajarlo hasta el tope queda una rendija milimétrica intencionada entre el cabezal y el cuerpo del cepillo. Ese margen evita que el plástico choque contra el mango durante el movimiento de barrido oscilante."
+    },
+    {
+      "question": "¿Cada cuánto tiempo se cambian los cabezales del Xiaomi Oscillation?",
+      "answer": "Cada 3 meses aproximadamente, o antes si las cerdas indicadoras de color pierden su intensidad y las puntas empiezan a abrirse hacia los lados."
+    }
+  ],
+  "relatedSlugs": [
+    "compatibilidad-cabezales-fairywill-y-bitvae-modelos",
+    "como-identificar-modelo-philips-sonicare-codigo-hx",
+    "por-que-vibra-suelto-vastago-metalico-philips-sonicare",
+    "cerdas-dupont-tynex-vs-pedex-indicador-desgaste"
+  ],
+  "wordCount": 1107,
+  "readTime": "6 min de lectura"
+}

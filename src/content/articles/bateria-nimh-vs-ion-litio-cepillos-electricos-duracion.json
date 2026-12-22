@@ -1,0 +1,165 @@
+{
+  "id": 172,
+  "slug": "bateria-nimh-vs-ion-litio-cepillos-electricos-duracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Batería Ni-MH vs Ion-Litio en Cepillos Eléctricos: Vida Útil",
+  "metaDescription": "Por qué un Oral-B Vitality tarda 16–22 h en cargar mientras un Pro 3, iO o Sonicare de Ion-Litio dura semanas con potencia constante hasta el último día.",
+  "primaryKeyword": "bateria nimh vs litio cepillo electrico",
+  "secondaryKeywords": [
+    "tiempo carga oral b vitality",
+    "bateria litio cepillo electrico",
+    "cuanto dura bateria cepillo",
+    "efecto memoria nimh"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Pro 3 3500",
+    "Oclean Flow"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Celdas internas soldadas (Ni-MH vs. Li-Ion)",
+    "compatibleHandles": "Vitality/Pro 1 (Ni-MH) vs. Pro 3/iO/Sonicare (Li-Ion)",
+    "chargerCode": "Inducción lenta (Ni-MH) vs. Rápida/USB (Li-Ion)",
+    "bristleType": "No aplica (Arquitectura energética)"
+  },
+  "recommendedProduct": {
+    "badge": "🔋 Salto a Ion-Litio",
+    "title": "Oral-B Pro 3 3500 Cepillo Eléctrico con Batería de Ion-Litio",
+    "subtitle": "El salto más rentable desde un Vitality: incorpora batería de Ion-Litio para más de dos semanas de autonomía, sensor de presión visible 360° y carga completa en unas 12 horas.",
+    "features": [
+      "Batería de Ion-Litio con potencia de oscilación constante hasta el agotamiento",
+      "Sensor de presión luminoso en rojo que protege la encía",
+      "Incluye estuche de viaje y cabezal compatible con toda la gama EB"
+    ],
+    "queryES": "Oral-B Pro 3 3500 cepillo electrico",
+    "queryUS": "Oral-B Pro 3 3500 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cepillos económicos con batería Ni-MH (como Oral-B Vitality 100 o Pro 1 básico antiguo) tardan de 16 a 22 horas en cargarse, duran unos 7–10 días y pierden fuerza de oscilación conforme baja la carga. Los modelos con Ion-Litio (Oral-B Pro 3, serie iO, Philips Sonicare ProtectiveClean, Oclean) cargan en 3–12 horas, ofrecen de 2 semanas a 6 meses de autonomía y mantienen la potencia constante hasta el último cepillado.",
+  "sections": [
+    {
+      "heading": "Por qué la química de la batería cambia por completo tu cepillado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas un cepillo eléctrico de 25 euros con otro de 60 euros, la diferencia no está solo en el sensor de presión o el estuche de viaje. El componente que más condiciona la experiencia diaria y la longevidad del mango es la química de la celda interna recargable.",
+        "Las gamas de entrada siguen utilizando baterías de níquel-hidruro metálico (Ni-MH, habitualmente de 1,2V), una tecnología madura y barata pero con una densidad energética baja y una curva de descarga descendente. En cambio, la gama media y alta emplea celdas de Ion-Litio (Li-Ion de 3,6V o 3,7V), capaces de almacenar mucha más energía en el mismo cilindro de plástico."
+      ],
+      "bullets": [
+        "Densidad energética: el Ion-Litio almacena entre el doble y el triple de energía por gramo que el Ni-MH.",
+        "Autodescarga: una batería Ni-MH guardada en un cajón pierde hasta un 20–30 % de su carga en un mes; el Ion-Litio apenas pierde un 2–5 %.",
+        "Entrega de par motor: las celdas Li-Ion mantienen estable el voltaje bajo carga, evitando que el cabezal se frene al apoyarlo en los molares."
+      ]
+    },
+    {
+      "heading": "Comparativa técnica: Ni-MH frente a Ion-Litio en uso real",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria, la diferencia más evidente se nota al quinto o sexto día de uso sin pasar por la base de carga, así como en el tiempo necesario para recuperar el 100 % de autonomía cuando te quedas sin batería antes de un viaje."
+      ],
+      "table": {
+        "caption": "Diferencias operativas entre baterías Ni-MH y Ion-Litio en cepillos eléctricos",
+        "headers": [
+          "Parámetro",
+          "Batería Ni-MH (Gama entrada)",
+          "Batería Ion-Litio (Gama media/alta)"
+        ],
+        "rows": [
+          [
+            "Ejemplos habituales",
+            "Oral-B Vitality 100, Vitality Pro básico",
+            "Oral-B Pro 3, Oral-B iO, Philips Sonicare, Oclean"
+          ],
+          [
+            "Tiempo de carga 0–100 %",
+            "16 a 22 horas (inducción lenta)",
+            "3 horas (magnético/USB-C) a 12–16 horas (inducción)"
+          ],
+          [
+            "Autonomía (2 usos/día)",
+            "7 a 10 días (28–40 minutos)",
+            "14 días (Oral-B/Sonicare) hasta 180 días (Oclean Flow)"
+          ],
+          [
+            "Potencia al final de la carga",
+            "Decae progresivamente desde el día 4",
+            "Constante hasta el aviso de batería baja"
+          ],
+          [
+            "Vida útil estimada",
+            "2 a 3 años (sensible a ciclos cortos)",
+            "4 a 6 años con cuidado correcto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El mito de la pérdida de fuerza y el 'efecto memoria'",
+      "level": 2,
+      "paragraphs": [
+        "Con frecuencia se atribuye al llamado 'efecto memoria' el hecho de que un Oral-B Vitality dure cada vez menos. En rigor, las baterías Ni-MH modernas apenas sufren el efecto memoria clásico de las antiguas Ni-Cd, pero sí padecen degradación por sobrecarga térmica continua y cristalización cuando pasan años conectadas permanentemente a una base inductiva simple sin corte automático inteligente.",
+        "Lo que sí percibe cualquier usuario de Ni-MH desde la primera semana es la caída de tensión bajo carga. Al ir agotándose la celda, el motor gira más despacio y las oscilaciones pierden amplitud justo cuando apoyas el cabezal sobre el esmalte. En un cepillo de Ion-Litio, la electrónica reguladora mantiene la frecuencia nominal (por ejemplo, 31.000 movimientos/min en Sonicare o el par magnético en Oral-B iO) hasta el último minuto antes de encender el LED rojo."
+      ],
+      "callout": {
+        "label": "Dato Clave de Mantenimiento",
+        "text": "Si tienes un cepillo Ni-MH, no lo dejes enchufado las 24 horas del día los 365 días del año. Cárgalo durante una noche completa y desconéctalo o retíralo de la base hasta que notes que baja el ritmo, o realiza una descarga completa cada 2 meses."
+      }
+    },
+    {
+      "heading": "Por qué Oral-B y Sonicare tardan más en cargar que Oclean o Xiaomi",
+      "level": 2,
+      "paragraphs": [
+        "Incluso dentro de los cepillos con batería de Ion-Litio existen grandes diferencias en tiempos de recarga. Un Oral-B Pro 3 o un Philips Sonicare ProtectiveClean 4300 tardan entre 12 y 24 horas en completar un ciclo porque utilizan carga inductiva de baja potencia (entre 1W y 1,5W) a través de una carcasa totalmente sellada.",
+        "En cambio, modelos como el Oral-B iO 7/8/9/10 emplean un cargador magnético de mayor eficiencia que completa la carga en unas 3 horas. Por su parte, marcas como Oclean o Xiaomi recurren a puertos USB-C protegidos con tapón o bases de pines metálicos planos de 5V, logrando cargas rápidas en 2 a 5 horas y autonomías de varios meses gracias a baterías de gran capacidad (800 a 2.500 mAh) y motores brushless de bajo consumo."
+      ],
+      "bullets": [
+        "Carga inductiva sellada: más lenta, pero cero riesgo de oxidación en pines metálicos.",
+        "Carga magnética iO: combina estanqueidad total con carga rápida en 3 horas.",
+        "Carga USB-C directa: comodísima para viajar sin base, siempre que seques bien el tapón antes de cerrarlo."
+      ]
+    },
+    {
+      "heading": "Cómo alargar la vida útil de la batería (y qué hacer cuando muere)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si utilizas un cepillo Ni-MH como uno de Ion-Litio, el peor enemigo de la celda interna es el calor y la descarga profunda prolongada. No guardes el cepillo completamente agotado durante meses en un armario, ya que una batería de litio que cae por debajo de su voltaje mínimo de seguridad queda inutilizada de forma permanente.",
+        "Cuando un cepillo de marca reconocida empieza a apagarse a los 30 segundos de encenderlo tras 3 o 4 años de servicio, la batería suele estar agotada. Aunque existen tutoriales para abrir el mango inferior y soldar una celda de repuesto, la mayoría de mangos están sellados ultrasónicamente para garantizar la estanqueidad IPX7: abrirlos suele comprometer el sellado frente al agua, por lo que en gamas medias resulta más seguro y higiénico renovar el mango."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Oral-B Vitality tarda casi un día entero en cargarse?",
+      "answer": "Porque utiliza una batería interna de Ni-MH junto a una base inductiva de baja potencia diseñada para proteger la estanqueidad del mango. Una carga completa de 0 a 100 % requiere entre 16 y 22 horas."
+    },
+    {
+      "question": "¿Es malo dejar un cepillo de Ion-Litio siempre en su cargador?",
+      "answer": "No se sobrecarga porque la electrónica corta el flujo al llegar al 100 %, pero mantener una batería de litio continuamente al 100 % de carga acelera ligeramente su envejecimiento químico. Lo ideal es cargarlo cuando parpadee el indicador y retirarlo tras completarse."
+    },
+    {
+      "question": "¿Qué cepillo eléctrico tiene mayor duración de batería del mercado?",
+      "answer": "Los modelos sónicos con motor brushless y celdas de Ion-Litio de alta capacidad como Oclean Flow (hasta 180 días con un cepillado diario o unos 90–120 días con dos usos) y Oclean Endurance superan ampliamente las 2 semanas estándar de Oral-B y Philips Sonicare."
+    },
+    {
+      "question": "¿Puedo cambiar la batería interna de un cepillo eléctrico Oral-B o Sonicare?",
+      "answer": "Técnicamente es posible desoldando la celda Ni-MH o Li-Ion antigua, pero requiere abrir un cuerpo sellado de fábrica. Si las juntas tóricas se dañan al cerrarlo, entrará humedad en la placa base y dejará de funcionar."
+    }
+  ],
+  "relatedSlugs": [
+    "philips-sonicare-3100-vs-protectiveclean-4300",
+    "philips-sonicare-protectiveclean-4300-vs-oral-b-pro-3-3500",
+    "philips-sonicare-diamondclean-9000-vs-oral-b-io-9",
+    "oclean-x-pro-elite-vs-xiaomi-t700-comparativa"
+  ],
+  "wordCount": 1251,
+  "readTime": "6 min de lectura"
+}

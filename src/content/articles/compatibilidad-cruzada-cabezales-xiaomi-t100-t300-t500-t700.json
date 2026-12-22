@@ -1,0 +1,177 @@
+{
+  "id": 42,
+  "slug": "compatibilidad-cruzada-cabezales-xiaomi-t100-t300-t500-t700",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-sonicare-y-otras-marcas",
+  "title": "Compatibilidad de Cabezales Xiaomi: T100 vs T300/T500 vs T700",
+  "metaDescription": "Tabla exacta de compatibilidad cruzada entre cepillos Xiaomi Mijia para saber qué recambios comparten eje y cuáles son totalmente incompatibles.",
+  "primaryKeyword": "compatibilidad cabezales xiaomi t100 t300 t500 t700",
+  "secondaryKeywords": [
+    "sirven cabezales t500 en t300",
+    "cabezales xiaomi t100 compatibles",
+    "recambio xiaomi t700 mbs304",
+    "xiaomi oscillation cabezales"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi MBS302 T300/T500"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Eje D-Profile Xiaomi (No intercambiable entre gamas)",
+    "compatibleHandles": "Mijia T300, T500 y T500C comparten cabezal MBS302",
+    "chargerCode": "USB-C (T100/T300) / Inductivo (T500/T700)",
+    "bristleType": "DuPont Tynex sin cobre (implantación alta densidad)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Recambios Originales Xiaomi",
+    "title": "Pack Recambios Originales Xiaomi Mi Smart Electric Toothbrush (MBS302)",
+    "subtitle": "Cabezales oficiales sin cobre con filamentos DuPont de alta densidad compatibles con Xiaomi Mijia T300, T500 y T500C.",
+    "features": [
+      "Anclaje exacto para eje metálico de los modelos T300 y T500",
+      "Implantación sin piezas metálicas para evitar oxidación y bacterias",
+      "Cerdas DuPont redondeadas con un 40% más de densidad frente a cabezales básicos"
+    ],
+    "queryES": "recambios cabezales Xiaomi T500 T300 MBS302",
+    "queryUS": "Xiaomi Mijia T500 T300 replacement brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo los modelos Xiaomi Mijia T300, T500 y T500C comparten exactamente el mismo cabezal (código MBS302 o versión Mini MBS301). El Xiaomi T100 utiliza un eje mucho más estrecho e incompatible con el resto, el T700 emplea el recambio exclusivo MBS304 ultrafino y los nuevos Xiaomi Oscillation Electric Toothbrush usan un sistema específico que tampoco encaja en generaciones anteriores.",
+  "sections": [
+    {
+      "heading": "Por qué no todos los cabezales Xiaomi sirven entre sí",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar recambios para cepillos Xiaomi Mijia es asumir que la marca mantiene un único estándar como hace Philips con su sistema Click-On o Oral-B con su gama clásica. En el ecosistema Xiaomi conviven al menos cuatro arquitecturas de eje metálico distintas según la generación y el fabricante OEM que diseñó cada mango.",
+        "Aunque visualmente todos parecen cepillos sónicos alargados de color blanco mate o azul oscuro, cambian tanto el diámetro del vástago metálico como la profundidad del encaje y el grosor del collarín inferior. Intentar forzar un cabezal T500 en un T100 deja el recambio completamente suelto, mientras que intentar meter un cabezal T700 en un T300 puede doblar el eje o agrietar el plástico."
+      ],
+      "bullets": [
+        "Gama económica (T100): eje delgado exclusivo, sin anillos de goma complejos y con cabezal más corto.",
+        "Gama media clásica (T300 / T500 / T500C): plataforma compartida con eje metálico robusto y recambio MBS302.",
+        "Gama alta ultrafina (T700): cabezal de perfil muy fino (4 mm de grosor) con código propio MBS304.",
+        "Nueva serie Xiaomi Oscillation: mecanismo de oscilación + vibración con boquilla específica no retrocompatible."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de compatibilidad cruzada en Xiaomi Mijia",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un pack de recambios en Amazon o tiendas de electrónica, verifica el código grabado en la base de tu mango (por ejemplo, MES601, MES602 o MES604) y compáralo con esta tabla de correspondencias."
+      ],
+      "table": {
+        "caption": "Compatibilidad oficial de cabezales entre modelos Xiaomi Mijia y Xiaomi Oscillation",
+        "headers": [
+          "Modelo de cepillo",
+          "Código de mango",
+          "Cabezal oficial",
+          "¿Compatible con otros Xiaomi?"
+        ],
+        "rows": [
+          [
+            "Xiaomi Mijia T100",
+            "MES603",
+            "MBS303 / Cabezal T100",
+            "No. Solo compatible con T100."
+          ],
+          [
+            "Xiaomi Mijia T300",
+            "MES602",
+            "MBS302 (Regular) / MBS301 (Mini)",
+            "Sí, 100% intercambiable con T500 y T500C."
+          ],
+          [
+            "Xiaomi Mijia T500 / T500C",
+            "MES601",
+            "MBS302 (Regular) / MBS301 (Mini)",
+            "Sí, 100% intercambiable con T300."
+          ],
+          [
+            "Xiaomi Mijia T700",
+            "MES604",
+            "MBS304 (Ultrafino 4 mm)",
+            "No. Eje y cuello exclusivos del T700."
+          ],
+          [
+            "Xiaomi Mijia T302",
+            "MES608",
+            "Recambio específico T302",
+            "No compatible con T300 ni T500 antiguos."
+          ],
+          [
+            "Xiaomi Oscillation",
+            "MES610",
+            "Cabezal Oscillation específico",
+            "No. Sistema de doble movimiento exclusivo."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El bloque compartido: Xiaomi T300, T500 y T500C (código MBS302)",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un T300, un T500 o un T500C estás en el escenario más cómodo de toda la marca. Estos tres modelos comparten el mismo motor sónico de levitación magnética de 31.000 vibraciones por minuto y exactamente el mismo vástago metálico.",
+        "Para ellos existen dos variantes oficiales que encajan igual de bien: el recambio estándar MBS302 (con cerdas DuPont de densidad media-alta y perfil ligeramente ondulado) y el recambio Mini MBS301, pensado para bocas pequeñas, muelas del juicio de difícil acceso o usuarios con encías sensibles. Al igual que ocurre en Philips Sonicare, al colocar el cabezal en un T300 o T500 debe quedar un pequeño espacio de 0,5 a 1 mm respecto al mango para permitir la vibración."
+      ],
+      "callout": {
+        "label": "Consejo de Compra",
+        "text": "Si buscas recambios en Amazon para un T300 o T500, fíjate siempre en que el anuncio especifique el código MBS302 o MES601/MES602. Muchos vendedores listan erróneamente 'compatible con T100/T500/T700' en el mismo título, algo físicamente imposible."
+      }
+    },
+    {
+      "heading": "Por qué los cabezales de Philips Sonicare no sirven en Xiaomi (y viceversa)",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, el eje metálico de un Xiaomi T500 o T700 recuerda mucho al de un Philips Sonicare ProtectiveClean. Sin embargo, el diámetro del vástago en Xiaomi es ligeramente distinto y la posición del rebaje plano en 'D' no coincide con el clip de retención interno de los cabezales Philips (C1, C2, W2, G3).",
+        "Algunas personas logran introducir un cabezal Sonicare en un Xiaomi T500 aplicando mucha fuerza, pero el resultado es un encaje torcido que vibra con golpes secos, pierde potencia hidrodinámica y acaba rayando el metal o rompiendo el plástico en pocos días. Lo recomendable es usar siempre recambios específicos para el código exacto de tu mango."
+      ],
+      "bullets": [
+        "T100 (MES603): busca packs etiquetados exclusivamente como 'Xiaomi T100 MBS303'.",
+        "T700 (MES604): busca el código 'MBS304' con respaldo ultrafino de 4 mm.",
+        "T300 / T500: tanto los MBS302 originales como los packs compatibles certificados para MES601/MES602 funcionan sin holguras."
+      ]
+    },
+    {
+      "heading": "Diferencias en las cerdas entre generaciones Xiaomi",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del anclaje mecánico, Xiaomi ha ido mejorando la tecnología de implantación de filamentos en cada salto de gama. Mientras que el T100 monta cerdas de nailon más sencillas en menor densidad, el MBS302 de los T300/T500 utiliza tecnología de implantación sin cobre (copper-free), que evita la formación de óxido en la base de los mechones cuando el cepillo permanece en baños húmedos.",
+        "Por su parte, el MBS304 del T700 da un paso más al reducir el grosor de la pala plástica a solo 4 milímetros e incorporar cerdas DuPont ultrasuaves de doble sección, lo que facilita llegar a la cara vestibular de los últimos molares sin golpear el hueso de la mejilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los cabezales del Xiaomi T500 para el Xiaomi T100?",
+      "answer": "No. El Xiaomi T100 (modelo MES603) tiene un eje metálico más fino y corto que el de los T300 y T500. Si intentas poner un cabezal MBS302 en un T100 quedará bailando y se saldrá al encender el motor."
+    },
+    {
+      "question": "¿Puedo usar cabezales del Xiaomi T300 en el nuevo T700?",
+      "answer": "Tampoco son compatibles. El Xiaomi T700 utiliza un sistema de eje diferente y su cabezal oficial es el MBS304 ultrafino de 4 mm. Los recambios MBS302 de los T300/T500 no encajan correctamente en el vástago del T700."
+    },
+    {
+      "question": "¿Dónde miro qué modelo exacto de cepillo Xiaomi tengo?",
+      "answer": "Dale la vuelta al mango y mira la base inferior donde apoya para cargar. Verás serigrafiado un código que empieza por 'MES': MES603 corresponde al T100, MES602 al T300, MES601 al T500, MES604 al T700 y MES608 al T302."
+    },
+    {
+      "question": "¿Los cabezales Oclean o Soocas sirven en cepillos Xiaomi Mijia?",
+      "answer": "Aunque Oclean y Soocas pertenecen al ecosistema de marcas asociadas a Xiaomi, cada fabricante usa su propio molde de eje y carcasa. No son intercambiables con los recambios MBS302 o MBS304 de los modelos Mijia."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-compatibilidad-cabezales-philips-sonicare-click-on",
+    "como-funciona-chip-brushsync-philips-sonicare-y-reset",
+    "que-significan-letras-c-w-g-a-s-cabezales-philips-sonicare",
+    "por-que-queda-espacio-1mm-cabezal-philips-sonicare"
+  ],
+  "wordCount": 1126,
+  "readTime": "6 min de lectura"
+}

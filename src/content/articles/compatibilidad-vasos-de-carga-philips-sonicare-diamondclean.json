@@ -1,0 +1,164 @@
+{
+  "id": 270,
+  "slug": "compatibilidad-vasos-de-carga-philips-sonicare-diamondclean",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Compatibilidad de Vasos de Carga Philips Sonicare DiamondClean",
+  "metaDescription": "Qué mangos cargan en el vaso de cristal DiamondClean, diferencia entre la base cromada antigua y la nueva base USB de 9000/9900 y qué hacer si se rompe.",
+  "primaryKeyword": "compatibilidad vaso carga philips sonicare",
+  "secondaryKeywords": [
+    "se rompio vaso carga sonicare",
+    "cargar diamondclean en hx6100",
+    "base inductiva cristal philips",
+    "repuesto vaso diamondclean"
+  ],
+  "amazonBrandsModels": [
+    "Vaso Cristal Repuesto DiamondClean"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Carga inductiva por base plana (DiamondClean)",
+    "compatibleHandles": "DiamondClean HX93xx, Smart HX99xx, DiamondClean 9000 HX9911, Prestige HX9992",
+    "chargerCode": "Base cromada CBA1001 / Base USB-A / Base HX6100 (solo con adaptador/limitaciones)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Repuesto Original DiamondClean",
+    "title": "Vaso de Carga Inductiva Philips Sonicare DiamondClean (Cristal)",
+    "subtitle": "Vaso de cristal templado original diseñado para encajar sobre la base inductiva cromada o negra de la gama DiamondClean y Smart.",
+    "features": [
+      "Cristal grueso apto para lavavajillas tras retirar de la base",
+      "Alineación automática en el fondo para centrar el mango",
+      "Compatible con bases de carga DiamondClean y Smart Series"
+    ],
+    "queryES": "vaso carga philips sonicare diamondclean repuesto",
+    "queryUS": "philips sonicare diamondclean charging glass replacement",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vaso de cristal Philips Sonicare DiamondClean no contiene electrónica propia: es un soporte físico que centra el mango sobre la base inductiva inferior. Por eso es compatible con todos los mangos DiamondClean clásicos (HX93xx), DiamondClean Smart (HX99xx) y DiamondClean 9000 (HX9911), pero no sirve para el 9900 Prestige (cuya base es plana sin vaso) ni permite cargar modelos económicos (Series 3100/4300) salvo excepciones.",
+  "sections": [
+    {
+      "heading": "Cómo funciona realmente el vaso de carga DiamondClean",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios creen que el vaso de cristal incorpora una bobina metálica oculta o contactos eléctricos, pero en realidad el cristal es completamente pasivo. Toda la electrónica de inducción electromagnética reside en el disco o puck metálico inferior que va enchufado a la corriente.",
+        "La única función del vaso es mantener el cepillo inclinado en el punto exacto sobre el centro de la bobina inductiva, a una distancia aproximada de 4 a 6 milímetros del transmisor. Si el cristal se rompe, el puck inferior sigue funcionando si apoyas el cepillo directamente sobre él (o usando una base de goma/plástico adaptadora)."
+      ],
+      "bullets": [
+        "El vaso de cristal puede lavarse en el lavavajillas porque no tiene cables ni circuitos.",
+        "La base inductiva inferior NUNCA debe sumergirse en agua ni meterse en el lavavajillas.",
+        "Para cargar correctamente, el cepillo debe quedar apoyado en posición vertical o ligeramente inclinado sobre el centro del disco."
+      ]
+    },
+    {
+      "heading": "Tabla de compatibilidad entre mangos Sonicare y bases de cristal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Philips Sonicare utiliza carga inductiva en casi toda su gama, existen diferencias importantes en el diseño del fondo del mango y en la frecuencia de transmisión entre las gamas básicas (HX6100) y las gamas DiamondClean.",
+        "En la siguiente tabla resumimos qué mangos cargan correctamente con el vaso de cristal y qué diferencias existen entre la base cromada antigua de enchufe 220V y las bases USB más recientes."
+      ],
+      "table": {
+        "caption": "Compatibilidad de mangos y bases Philips Sonicare DiamondClean",
+        "headers": [
+          "Serie / Código de mango",
+          "¿Carga en vaso + base DiamondClean?",
+          "¿Carga en base estándar HX6100?"
+        ],
+        "rows": [
+          [
+            "DiamondClean clásico (HX9332 / HX9352 / HX9392)",
+            "Sí (base cromada 220V y puck 9000)",
+            "No (el fondo plano no encaja en el pivote HX6100)"
+          ],
+          [
+            "DiamondClean Smart (HX9903 / HX9924 / HX9954)",
+            "Sí (base cromada y puck con anillo)",
+            "No (fondo plano sin cavidad para pivote)"
+          ],
+          [
+            "DiamondClean 9000 (HX9911 / HX9912)",
+            "Sí (incluye puck plástico + vaso o puck USB)",
+            "No (fondo plano sin cavidad)"
+          ],
+          [
+            "Sonicare 9900 Prestige (HX9992)",
+            "No usa vaso (base exclusiva de aluminio/polipiel)",
+            "No compatible"
+          ],
+          [
+            "ProtectiveClean / Series 3100–6100",
+            "No (suelen tener base estrecha con hueco HX6100)",
+            "Sí (base estándar con pivote HX6100)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencias entre la base cromada antigua (220V) y la base USB de los 9000/9900",
+      "level": 2,
+      "paragraphs": [
+        "Los primeros DiamondClean (series HX93xx y primeros Smart) incluían una base de carga pesada acabada en cromo o negro brillante con cable fijo a enchufe de pared de 220V (código habitual CBA1001 o HX9100). En estas bases, el vaso de cristal asienta directamente sobre un anillo de goma antideslizante.",
+        "En las generaciones más recientes, especialmente en el DiamondClean 9000, Philips ha ido sustituyendo ese sistema por un disco (puck) de perfil más bajo con cable USB-A (requiere un adaptador de pared estándar de 5V) y una pequeña pieza plástica o vaso ligero. Aunque ambos transmiten energía por inducción a los mangos DiamondClean, no conviene mezclar el adaptador de pared de baja potencia con bases antiguas ni forzar vasos de diámetros distintos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tienes un DiamondClean 9000 (HX9911) que venía solo con el puck plano sin vaso de cristal, puedes colocar el vaso de cristal original sobre un puck compatible o comprar el adaptador plástico de soporte para mantener el cepillo erguido sin riesgo de caídas."
+      }
+    },
+    {
+      "heading": "Qué hacer si se rompe el vaso de cristal DiamondClean",
+      "level": 2,
+      "paragraphs": [
+        "La rotura accidental del vaso es una de las incidencias más comunes en baños con encimeras de mármol o cerámica. Si te ocurre, no necesitas comprar un cepillo nuevo ni tirar la base inductiva.",
+        "Mientras llega el recambio, puedes cargar tu mango DiamondClean apoyándolo directamente en el centro de la base metálica (manteniendo el mango estable contra la pared para que no vuelque). Otra opción muy práctica es sustituir el vaso de cristal por una base adaptadora de plástico rígido o silicona específica para el puck DiamondClean, que evita futuras roturas si hay niños en casa."
+      ],
+      "bullets": [
+        "No uses vasos de cristal comunes de cocina demasiado gruesos: si el fondo supera los 6 mm, la carga inductiva fallará o calentará la base.",
+        "Comprueba antes de pedir el repuesto que el diámetro exterior de la base del vaso coincida con tu anillo cromado (aprox. 64 mm).",
+        "Si viajas, recuerda que puedes cargar muchos DiamondClean directamente en su estuche de viaje mediante cable micro-USB o USB-C sin llevar el vaso."
+      ]
+    },
+    {
+      "heading": "Problemas habituales de carga en el vaso y cómo solucionarlos",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones el cepillo deja de parpadear al colocarlo dentro del vaso de cristal. Antes de dar por averiada la batería, verifica que no se haya acumulado una capa gruesa de cal o pasta de dientes seca en el fondo del vaso o sobre el disco metálico inferior, ya que la suciedad puede descentrar el mango.",
+        "Asimismo, ten en cuenta que algunos modelos DiamondClean antiguos entran en modo de reposo o muestran una carga muy lenta si la batería se descargó por completo. Déjalo centrado en la base al menos 30 minutos antes de comprobar si el indicador LED vuelve a parpadear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cargar un Philips Sonicare DiamondClean en el cargador estándar HX6100 de un ProtectiveClean?",
+      "answer": "No. Los cargadores estándar HX6100 tienen un pivote vertical que debe introducirse en el hueco inferior del mango. Los DiamondClean tienen la base completamente plana de aluminio o plástico liso, por lo que no encajan físicamente ni reciben carga estable."
+    },
+    {
+      "question": "¿Sirve cualquier vaso de cristal normal de cocina sobre la base DiamondClean?",
+      "answer": "Generalmente no. Los vasos convencionales suelen tener un fondo mucho más grueso (de 10 a 15 mm) que aleja demasiado las bobinas de inducción, además de no tener el diámetro exacto para encajar en la base antideslizante sin deslizarse."
+    },
+    {
+      "question": "¿El vaso de carga del DiamondClean Smart sirve para un DiamondClean antiguo (HX9332)?",
+      "answer": "Sí. El vaso de cristal en sí es idéntico en geometría y función, y tanto los mangos HX93xx como los Smart HX99xx comparten el mismo principio de carga inductiva plana."
+    },
+    {
+      "question": "¿Es seguro dejar el cepillo dentro del vaso de carga todo el tiempo?",
+      "answer": "Sí, el sistema de carga inductiva corta la transferencia de energía cuando la batería de ion-litio alcanza el 100 %. No obstante, para prolongar la vida útil de la batería a largo plazo, es buena práctica dejarlo descargar hasta el 20 % una vez al mes."
+    }
+  ],
+  "relatedSlugs": [
+    "joseph-joseph-easystore-organizador-cepillos-electricos-analisis",
+    "cargador-usb-viaje-compatible-vs-base-original-220v",
+    "capuchon-cerrado-vs-esterilizador-uv-vs-secado-al-aire",
+    "como-cargar-cepillo-electrico-si-olvidaste-cargador-viaje"
+  ],
+  "wordCount": 1179,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,298 @@
+{
+  "id": 245,
+  "slug": "oral-b-io-radiant-white-blanqueamiento-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cabezales-oral-b",
+  "title": "Oral-B iO Radiant White: Análisis de Pétalos Pulidores",
+  "metaDescription": "Ponemos a prueba los cabezales Oral-B iO Radiant White: cómo funcionan sus pétalos pulidores, seguridad en uso diario y diferencias frente a Ultimate Clean.",
+  "primaryKeyword": "oral b io radiant white",
+  "secondaryKeywords": [
+    "cabezales blanqueadores oral b io",
+    "io radiant white opiniones",
+    "recambios io manchas",
+    "radiant white pack"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO Radiant White",
+    "Oral-B iO Ultimate Clean",
+    "Oral-B 3D White EB18"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Acople magnético exclusivo Oral-B iO (Type 3758 / 3768)",
+    "compatibleHandles": "Oral-B iO Series 3, 4, 5, 6, 7, 8, 9 y 10",
+    "chargerCode": "Base magnética iO / Cargador iO estándar",
+    "bristleType": "Filamentos angulados + pétalos pulidores centrales de elastómero"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Mejor Cabezal Blanqueador Oral-B iO",
+    "title": "Oral-B iO Radiant White (Pack de 4)",
+    "subtitle": "Recambio original con pétalos pulidores para eliminar manchas superficiales en cepillos magnéticos iO.",
+    "features": [
+      "Pétalos pulidores centrales que retienen la pasta dentífrica sobre el esmalte",
+      "Corona redonda con filamentos angulados para limpiar el margen gingival",
+      "Exclusivo para todos los mangos Oral-B iO Series 3 a 10"
+    ],
+    "queryES": "Oral-B iO Radiant White recambios",
+    "queryUS": "Oral-B iO Radiant White replacement brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Oral-B iO Radiant White es el recambio más eficaz dentro del ecosistema iO para eliminar manchas superficiales de café, té o vino tinto sin recurrir a pastas muy abrasivas. Sus pétalos pulidores centrales trabajan mejor que la copa rígida del antiguo EB18, aunque ofrece algo menos de suavidad que el Gentle Care y es exclusivo para mangos magnéticos iO.",
+  "comparisonTable": {
+    "caption": "Oral-B iO Radiant White frente a otros cabezales Oral-B",
+    "headers": [
+      "Modelo",
+      "Anclaje / Sistema",
+      "Elemento central",
+      "Perfil ideal",
+      "Gama"
+    ],
+    "rows": [
+      [
+        "Oral-B iO Radiant White",
+        "Magnético Oral-B iO",
+        "Pétalos pulidores de goma",
+        "Manchas extrínsecas y pulido",
+        "Especializada iO"
+      ],
+      [
+        "Oral-B iO Ultimate Clean",
+        "Magnético Oral-B iO",
+        "Mechones angulados 16°",
+        "Limpieza diaria profunda",
+        "Estándar iO"
+      ],
+      [
+        "Oral-B iO Gentle Care",
+        "Magnético Oral-B iO",
+        "4.000 filamentos ultrasuaves",
+        "Encías sensibles y recesión",
+        "Suave iO"
+      ],
+      [
+        "Oral-B 3D White (EB18)",
+        "Rotatorio clásico Pro/Genius",
+        "Copa pulidora amarilla",
+        "Mangos no iO con presupuesto bajo",
+        "Clásica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oral-B iO Radiant White",
+      "badge": "Protagonista / Mejor para Manchas en iO",
+      "bestFor": "Usuarios de Oral-B iO que toman café, té o vino y buscan recuperar el tono natural del esmalte",
+      "compatibility": "Compatible exclusivamente con todos los mangos Oral-B iO (Series 3, 4, 5, 6, 7, 8, 9 y 10). Incompatible con Oral-B Pro, Vitality, Smart y Genius.",
+      "priceRange": "24–32 € / 27–35 $ (pack 4)",
+      "keySpecs": [
+        "Anillo exterior con filamentos angulados en mechones cruzados",
+        "Centro con pétalos pulidores flexibles de elastómero",
+        "Transmisión por microvibraciones lineales magnéticas",
+        "Disponible en color blanco y negro"
+      ],
+      "pros": [
+        "Pule manchas superficiales de forma notable en 2–3 semanas",
+        "Los pétalos flexibles se adaptan mejor al diente que la copa del antiguo EB18",
+        "Mantiene una buena limpieza del surco gingival gracias a su corona exterior"
+      ],
+      "cons": [
+        "Precio por unidad elevado frente a recambios rotatorios clásicos",
+        "Algo menos suave en cuellos expuestos que el iO Gentle Care"
+      ],
+      "analysis": "El Oral-B iO Radiant White adapta el concepto clásico de pulido dental a la mecánica de microvibraciones del motor magnético iO. En lugar de montar una copa circular cerrada y rígida como la del veterano EB18, integra en el centro un grupo de pétalos de goma flexibles dispuestos en estrella. Esta geometría cumple dos funciones reales durante el cepillado: primero, retiene la pasta dentífrica en contacto directo con la cara vestibular del diente en lugar de dispersarla hacia los lados; segundo, aplica una fricción elástica uniforme que levanta pigmentos de café, té o tabaco sin golpear la encía. Si lo combinas con el modo Blanqueamiento de tu mango iO y una pasta de abrasividad moderada (RDA inferior a 100), notarás un esmalte más liso y brillante sin la sensación agresiva de los cabezales blanqueadores antiguos.",
+      "queryES": "Oral-B iO Radiant White pack 4",
+      "queryUS": "Oral-B iO Radiant White brush heads"
+    },
+    {
+      "name": "Oral-B iO Ultimate Clean",
+      "badge": "Mejor para Uso Diario",
+      "bestFor": "Quienes buscan máxima eliminación de placa bacteriana en todo el arco dental",
+      "compatibility": "Todos los mangos Oral-B iO (Series 3 a 10).",
+      "priceRange": "22–30 € / 25–33 $ (pack 4)",
+      "keySpecs": [
+        "Cerdas en mechones dispuestos en ángulo de 16 grados",
+        "Estructura 'cerda en cerda' de distinta longitud",
+        "Corona redonda inspirada en instrumental odontológico",
+        "Disponible en blanco y negro"
+      ],
+      "pros": [
+        "Mayor penetración interproximal que el Radiant White",
+        "Suele encontrarse en packs de 6 u 8 unidades más económicos",
+        "Equilibrio sobresaliente para higiene cotidiana"
+      ],
+      "cons": [
+        "No incorpora elementos de elastómero para pulido específico",
+        "Puede sentirse firme si se tiene sensibilidad dental aguda"
+      ],
+      "analysis": "El iO Ultimate Clean es el cabezal de referencia que viene de serie en la mayoría de cajas de Oral-B iO. Al sustituir los pétalos centrales de goma por mechones de nailon de doble longitud angulados a 16 grados, ofrece un barrido más profundo en fisuras oclusales y espacios entre dientes. Frente al Radiant White, el Ultimate Clean es ligeramente superior controlando la placa diaria, pero menos efectivo borrando tinciones oscuras en los incisivos. Muchos usuarios alternan ambos: Ultimate Clean por la noche para una limpieza exhaustiva y Radiant White por la mañana.",
+      "queryES": "Oral-B iO Ultimate Clean pack 4",
+      "queryUS": "Oral-B iO Ultimate Clean brush heads"
+    },
+    {
+      "name": "Oral-B iO Gentle Care",
+      "badge": "Opción para Encías Sensibles",
+      "bestFor": "Personas con sensibilidad al frío, retracción gingival o post-blanqueamiento clínico",
+      "compatibility": "Todos los mangos Oral-B iO (Series 3 a 10).",
+      "priceRange": "23–30 € / 26–34 $ (pack 4)",
+      "keySpecs": [
+        "Hasta 4.000 filamentos ultrasuaves de diámetro fino",
+        "Anillo exterior acolchado para proteger la encía",
+        "Diseño cóncavo que abraza la corona dental",
+        "Compatible con sensor de presión iO"
+      ],
+      "pros": [
+        "Máximo confort en zonas sensibles y carillas",
+        "Evita molestias cuando se busca pulir con pasta blanqueadora suave",
+        "No irrita encías propensas al sangrado"
+      ],
+      "cons": [
+        "Menor capacidad de arrastre sobre manchas rebeldes de café",
+        "Las cerdas finas pierden forma antes si se presiona en exceso"
+      ],
+      "analysis": "Si quieres mejorar el aspecto de tus dientes pero notas pinchazos con el Radiant White, el iO Gentle Care es la alternativa segura. Sus cerca de 4.000 filamentos ultrafinos amortiguan la oscilación del motor magnético y protegen los cuellos dentales expuestos. Aunque no tiene pétalos pulidores, es el compañero ideal durante las semanas posteriores a un blanqueamiento profesional en clínica, cuando el esmalte queda temporalmente más sensible.",
+      "queryES": "Oral-B iO Gentle Care pack 4",
+      "queryUS": "Oral-B iO Gentle Care brush heads"
+    },
+    {
+      "name": "Oral-B 3D White (EB18)",
+      "badge": "Alternativa Sistema Clásico",
+      "bestFor": "Quienes tienen un mango rotatorio Oral-B Pro, Vitality o Genius (no compatible con iO)",
+      "compatibility": "Compatible con Oral-B Vitality, Pro, Smart y Genius. Incompatible con Oral-B iO.",
+      "priceRange": "14–19 € / 18–24 $ (pack 4)",
+      "keySpecs": [
+        "Copa pulidora central amarilla de goma cerrada",
+        "Acople rotatorio mecánico clásico",
+        "Filamentos exteriores indicadores de desgaste",
+        "Precio económico en packs grandes"
+      ],
+      "pros": [
+        "Muy barato por unidad frente a la gama iO",
+        "Efectivo contra manchas en mangos rotatorios convencionales"
+      ],
+      "cons": [
+        "Inservible para mangos Oral-B iO",
+        "Copa central más rígida y ruidosa que los pétalos del Radiant White"
+      ],
+      "analysis": "Incluimos el Oral-B 3D White (EB18) para evitar confusiones frecuentes al comprar por internet. Aunque comparte el objetivo blanqueador, pertenece a la generación rotatoria clásica y su anclaje mecánico no encaja en absoluto en el eje magnético de un Oral-B iO. En comparación técnica, los pétalos abiertos del Radiant White permiten que el agua y la espuma circulen mejor, evitando el efecto ventosa y reduciendo el desgaste localizado en comparación con la copa cerrada del EB18.",
+      "queryES": "Oral-B 3D White EB18 recambios",
+      "queryUS": "Oral-B 3D White replacement brush heads"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funcionan los pétalos pulidores sin rayar el esmalte",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un blanqueamiento químico con peróxido en clínica —que aclara el tono interno de la dentina—, un cabezal blanqueador actúa exclusivamente sobre las tinciones extrínsecas adheridas a la superficie del esmalte. Los pétalos de elastómero del Oral-B iO Radiant White tienen una dureza Shore calibrada muy inferior a la del esmalte dental, por lo que no pueden rayarlo por sí mismos.",
+        "El verdadero riesgo de desgaste viene de combinar un cabezal pulidor con pastas dentífricas altamente abrasivas (carbón activado o pastas blanqueadoras con RDA superior a 150) y presionar fuerte."
+      ],
+      "bullets": [
+        "Usa siempre el indicador luminoso verde de tu Oral-B iO: nunca pases al rojo.",
+        "Combina el Radiant White con pastas de abrasividad baja o media (RDA entre 50 y 90).",
+        "Evita frotar en seco: moja ligeramente el cabezal y deja que los pétalos retengan la espuma."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "En carillas de composite o porcelana, utiliza el Radiant White con pastas sin sílice gruesa (RDA < 70) para mantener el brillo del glaseado sin microarañazos."
+      }
+    },
+    {
+      "heading": "Radiant White vs Ultimate Clean: cuál elegir según tu boca",
+      "level": 2,
+      "paragraphs": [
+        "Si tu prioridad es eliminar placa bacteriana y prevenir caries o sarro en molares posteriores, el Ultimate Clean ofrece una ventaja clara porque toda la superficie de su corona está cubierta por cerdas activas anguladas.",
+        "El Radiant White sacrifica una pequeña fracción de cerdas centrales para alojar los pétalos de goma. Por eso funciona de maravilla en la cara visible de incisivos y caninos, pero requiere dedicar unos segundos extra a las muelas."
+      ],
+      "table": {
+        "caption": "Comparativa de rendimiento práctico en Oral-B iO",
+        "headers": [
+          "Criterio",
+          "iO Radiant White",
+          "iO Ultimate Clean"
+        ],
+        "rows": [
+          [
+            "Eliminación de manchas de café/té",
+            "Muy alta",
+            "Media"
+          ],
+          [
+            "Arrastre de placa interdental",
+            "Media-Alta",
+            "Muy alta"
+          ],
+          [
+            "Tacto sobre encías sensibles",
+            "Firme",
+            "Firme-Medio"
+          ],
+          [
+            "Ruido de funcionamiento",
+            "Ligero roce elástico de pétalos",
+            "Silencioso (microvibración)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Compatibilidad exacta: blanco o negro, todos valen para iO 3 a 10",
+      "level": 2,
+      "paragraphs": [
+        "Oral-B comercializa el iO Radiant White en acabado blanco y en negro mate para hacer juego estético con tu mango. Ambos colores comparten exactamente las mismas dimensiones, materiales y anclaje magnético.",
+        "Encajan en toda la familia iO lanzada hasta la fecha: desde el iO Series 3 y 4 hasta los tope de gama iO Series 9 y 10. Si tienes un Oral-B Pro, Smart o Genius, estos recambios no entran en el eje."
+      ]
+    },
+    {
+      "heading": "Estrategia de uso diario o alterno para ahorrar y cuidar el esmalte",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el fabricante aprueba el uso diario del Radiant White, muchos odontólogos y usuarios experimentados prefieren alternarlo. Puedes utilizar el Radiant White por la mañana —especialmente si tomas café— y emplear el Ultimate Clean o el Gentle Care por la noche para garantizar la higiene profunda del surco gingival.",
+        "De este modo, cada cabezal te durará cerca de seis meses al repartir la carga de trabajo entre dos recambios, manteniendo los pétalos elásticos en óptimo estado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: qué revisar antes de comprar Oral-B iO Radiant White",
+    "paragraphs": [
+      "Lo primero e innegociable es confirmar que tu cepillo pertenece a la línea Oral-B iO. Fíjate en la etiqueta o en la base del mango: debe poner Type 3758 o Type 3768 y tener un eje grueso con orificios laterales de ventilación y acople magnético. Si tu cepillo tiene un vástago metálico fino y el cuerpo pone Type 3756, 3757 o 3767, necesitas el modelo rotatorio clásico 3D White (EB18) y no el Radiant White.",
+      "Valora si necesitas un pack completo de 4 unidades o uno mixto. El Radiant White suele venderse en packs de 2 y 4 cabezales a un precio ligeramente superior al Ultimate Clean. Si buscas blanqueamiento suave tras el café, el pack de 4 sale mucho más económico por unidad; si solo quieres probar cómo responden tus encías a los pétalos pulidores, empieza por una caja de 2 unidades.",
+      "Por último, desconfía de recambios compatibles genéricos para Oral-B iO que imitan el Radiant White a mitad de precio. El sistema magnético iO requiere una tolerancia milimétrica en el mecanismo interior de transmisión lineal: un cabezal no original mal ajustado genera vibraciones ruidosas, pierde potencia de microvibración y puede desgastar el eje del mango."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Oral-B iO Radiant White blanquea los dientes por dentro?",
+      "answer": "No. Ningún cabezal ni pasta de dientes modifica el color interno de la dentina; eso solo se logra con peróxidos en clínica o férulas supervisadas. El Radiant White elimina manchas superficiales externas (café, té, vino, tabaco) para devolver al diente su blanco natural."
+    },
+    {
+      "question": "¿Sirve el cabezal iO Radiant White para un Oral-B Pro 3 o Vitality?",
+      "answer": "No, son sistemas mecánicos incompatibles. Los mangos Oral-B Pro, Vitality, Smart y Genius utilizan un eje clásico donde encajan los cabezales EB18 (3D White) o EB50 (CrossAction). El Radiant White solo sirve para la serie magnética Oral-B iO."
+    },
+    {
+      "question": "¿Se puede usar el Radiant White todos los días sin dañar el esmalte?",
+      "answer": "Sí, siempre que no presiones en exceso (guíate por el anillo LED verde del cepillo iO) y uses una pasta dentífrica convencional de abrasividad baja o media. Los pétalos de goma son flexibles y están diseñados para uso diario seguro."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre los cabezales blancos y negros de iO Radiant White?",
+      "answer": "Únicamente el color del cuerpo plástico para combinar con el diseño de tu mango Oral-B iO. La dureza de los filamentos, la disposición de los pétalos pulidores y el precio oficial suelen ser exactamente iguales."
+    }
+  ],
+  "relatedSlugs": [
+    "que-cabezal-oral-b-usar-con-retenedores-fijos-linguales",
+    "como-detectar-cabezales-oral-b-falsos-o-imitaciones",
+    "diferencia-oral-b-cabezales-blancos-y-negros-io",
+    "se-puede-compartir-mango-oral-b-en-pareja-o-familia"
+  ],
+  "wordCount": 1870,
+  "readTime": "9 min de lectura"
+}

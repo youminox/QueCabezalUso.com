@@ -1,0 +1,183 @@
+{
+  "id": 34,
+  "slug": "tabla-compatibilidad-cabezales-oral-b-todos-los-modelos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Tabla de Compatibilidad de Cabezales Oral-B: Todos los Modelos",
+  "metaDescription": "Consulta qué cabezales sirven en cada mango Oral-B (Vitality, Pro 1/2/3, Smart, Genius, iO 2–10, Pulsonic y Kids) y evita compras incompatibles.",
+  "primaryKeyword": "compatibilidad cabezales oral b",
+  "secondaryKeywords": [
+    "que cabezal sirve para mi oral b",
+    "guia compatibilidad oral b",
+    "cabezales compatibles oral b pro",
+    "oral b estandar vs io"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50",
+    "Oral-B iO Ultimate Clean"
+  ],
+  "dentalBadge": {
+    "mountSystem": "3 ecosistemas: Estándar EB, Magnético iO y Pulsonic SR",
+    "compatibleHandles": "Vitality, Pro, Smart, Genius, iO 2-10, Pulsonic, Kids",
+    "chargerCode": "Type 3757 / 3766 (clásico) vs Base iO",
+    "bristleType": "EB50 / EB60 / EB20 / EB18 / iO / SR32"
+  },
+  "recommendedProduct": {
+    "badge": "📦 Recambio Universal Clásico",
+    "title": "Oral-B CrossAction EB50 CleanMaximiser (Compatible Vitality, Pro, Smart y Genius)",
+    "subtitle": "Si tu mango no es iO ni Pulsonic, este cabezal encaja en el 100 % de la gama clásica oscilante-rotatoria.",
+    "features": [
+      "Encaje universal estándar Oral-B (eje clásico)",
+      "Filamentos inclinados a 16 grados de eficacia probada",
+      "Indicador de cambio CleanMaximiser de verde a amarillo"
+    ],
+    "queryES": "Oral-B CrossAction EB50 recambios originales",
+    "queryUS": "Oral-B CrossAction EB50 replacement brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todos los cepillos eléctricos Oral-B se dividen en tres sistemas incompatibles entre sí: el eje estándar clásico (Vitality, Pro 1/2/3, Smart, Genius, Triumph y Kids, que usan cabezales EB50, EB60, EB20, EB18, EB25 o EB10), la plataforma magnética Oral-B iO (modelos iO 2 al 10, que solo aceptan cabezales iO) y la gama sónica Pulsonic (recambios SR32). Comprobar el nombre del mango antes de comprar evita el 100 % de errores.",
+  "sections": [
+    {
+      "heading": "Tabla maestra de compatibilidad por gama de cepillo Oral-B",
+      "level": 2,
+      "paragraphs": [
+        "Braun Oral-B ha mantenido durante décadas una gran retrocompatibilidad en su línea oscilante-rotatoria tradicional, lo que permite usar un cabezal moderno CrossAction EB50 en un mango comprado hace diez años. Sin embargo, la llegada de la serie iO y la existencia de la línea sónica Pulsonic obligan a distinguir claramente tres familias mecánicas."
+      ],
+      "table": {
+        "caption": "Compatibilidad oficial entre mangos y cabezales Oral-B",
+        "headers": [
+          "Familia / Mango Oral-B",
+          "Código Type habitual",
+          "Cabezales compatibles",
+          "Incompatibles"
+        ],
+        "rows": [
+          [
+            "Oral-B Vitality / Vitality Pro / 100",
+            "3710, 3709, 3757",
+            "EB50, EB60, EB20, EB18, EB25, OD17, EB10",
+            "Cabezales iO y Pulsonic SR32"
+          ],
+          [
+            "Oral-B Pro 1, Pro 2, Pro 3 (500–3900)",
+            "3756, 3757, 3766",
+            "EB50, EB60, EB20, EB18, EB25, OD17, IP17",
+            "Cabezales iO y Pulsonic SR32"
+          ],
+          [
+            "Oral-B Smart 4, 5, 6 / Genius 8000, 9000, X",
+            "3765, 3767, 3771",
+            "Todos los estándar (EB50, EB60, EB20, EB18, etc.)",
+            "Cabezales iO y Pulsonic SR32"
+          ],
+          [
+            "Oral-B iO (iO 2, 3, 4, 5, 6, 7, 8, 9, 10)",
+            "3758, 3776, serie iO",
+            "iO Ultimate Clean, iO Gentle Care, iO Radiant White",
+            "Todos los EB (EB50, EB60, EB20...) y SR32"
+          ],
+          [
+            "Oral-B Pulsonic / Pulsonic Slim",
+            "3716, 3737",
+            "Pulsonic Clean / Sensitive (SR32)",
+            "Todos los cabezales redondos (EB e iO)"
+          ],
+          [
+            "Oral-B Kids / Stages Power (3+ años)",
+            "3710, 3709",
+            "EB10 Kids (Frozen, Spider-Man, etc.) y EB60",
+            "Cabezales iO y Pulsonic SR32"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo identificar tu mango si se ha borrado el nombre frontal",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los años, la serigrafía frontal del cepillo puede borrarse por la humedad del baño y el contacto con la pasta dentífrica. Por suerte, todos los mangos Braun Oral-B llevan moldeado en relieve en la base inferior un código de cuatro dígitos precedido por la palabra 'Type'.",
+        "Además, basta con mirar la punta metálica o plástica donde encaja el cabezal: un eje fino con una muesca plana en la punta pertenece al sistema clásico EB; un cuello más grueso y corto con un imán central rodeado de goma corresponde a la serie iO; y un vástago estrecho ovalado para cabezal alargado identifica a los Pulsonic."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "Si tu cepillo usa una base cargadora blanca pequeña con un pivote cilíndrico vertical donde se clava el mango (Type 3757), es sistema clásico y acepta EB50, EB60, EB20 y EB18."
+      }
+    },
+    {
+      "heading": "Diferencia entre cabezales estándar EB (EB50, EB60, EB20, EB18, EB25)",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del ecosistema clásico, todos los códigos que empiezan por 'EB', 'OD' o 'IP' comparten exactamente el mismo anillo de acoplamiento. Puedes combinar libremente varios tipos sobre el mismo mango según tu necesidad del momento o compartir el cargador en casa.",
+        "La elección entre ellos depende exclusivamente de la dureza de los filamentos y de su geometría de corte:"
+      ],
+      "bullets": [
+        "EB50 (CrossAction): cerdas inclinadas a 16°, mejor equilibrio diario para encías sanas.",
+        "EB60 (Sensitive Clean / antes Sensi UltraThin): anillo exterior ultrafino de 0,01 mm para encías sensibles o sangrantes.",
+        "EB20 (Precision Clean): cerdas rectas en copa tradicional, la opción más económica.",
+        "EB18 (3D White): incluye copa central de goma para pulir manchas superficiales.",
+        "EB25 (FlossAction): integra láminas Micropulse de goma entre los penachos para barrido interdental.",
+        "OD17 / IP17 (Ortho Care e Interspace): pensados para brackets, implantes o puentes fijos."
+      ]
+    },
+    {
+      "heading": "Compatibilidad dentro de la gama Oral-B iO (del iO 2 al iO 10)",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual es si los cabezales de un Oral-B iO básico (como el iO 2 o el iO 3) son distintos a los de un tope de gama como el iO 9 o el iO 10. La respuesta es no: toda la familia iO comparte el mismo acoplamiento magnético.",
+        "Eso significa que cualquier recambio oficial etiquetado como Oral-B iO (Ultimate Clean, Gentle Care, Radiant White o Targeted Clean) encaja por igual en todos los modelos de la serie iO, independientemente de si llevan pantalla OLED o anillos LED."
+      ]
+    },
+    {
+      "heading": "¿Se pueden usar cabezales infantiles EB10 en mangos de adulto (y viceversa)?",
+      "level": 2,
+      "paragraphs": [
+        "Sí. Los cepillos infantiles Oral-B Kids y Stages Power utilizan exactamente el mismo eje mecánico que los modelos Vitality y Pro de adulto. Por eso, cuando un niño crece y pasa a dentición mixta o definitiva, puede seguir usando su mango infantil con un cabezal suave de adulto como el Sensitive Clean EB60.",
+        "A la inversa, algunos adultos con boca muy pequeña, reflejo nauseoso acusado o dificultad para alcanzar las muelas del juicio utilizan cabezales infantiles EB10 o el cabezal específico Interspace IP17 sobre un mango Pro o Smart, aprovechando la potencia del motor adulto con una cabeza más compacta."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes que provocan holguras o roturas de eje",
+      "level": 2,
+      "paragraphs": [
+        "Intentar forzar un cabezal estándar EB sobre un mango iO —o al revés— es físicamente imposible sin romper los plásticos internos. Sin embargo, sí ocurren problemas reales cuando se utilizan copias genéricas mal calibradas en mangos potentes como los Smart o Genius.",
+        "Un encaje con holgura excesiva genera vibraciones ruidosas, reduce la amplitud de oscilación real de las cerdas y puede acabar desgastando la pestaña de retención del eje metálico. Si notas que un cabezal nuevo baila lateralmente nada más colocarlo, conviene retirarlo antes de dañar la transmisión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué cabezal sirve para mi cepillo Oral-B Pro 1, Pro 2 o Pro 3?",
+      "answer": "Todos los Oral-B Pro utilizan el sistema clásico estándar. Puedes montar sin problema los cabezales CrossAction EB50, Sensitive Clean EB60, Precision Clean EB20, 3D White EB18, FlossAction EB25, Ortho Care OD17 y los infantiles EB10."
+    },
+    {
+      "question": "¿Los cabezales de Oral-B Vitality valen para Oral-B Genius?",
+      "answer": "Sí. Tanto la gama básica Vitality como las gamas medias y altas Pro, Smart y Genius comparten el mismo eje metálico y acoplamiento estándar. Cualquier recambio original tipo EB encaja en todos ellos."
+    },
+    {
+      "question": "¿Por qué mis cabezales antiguos EB50 no entran en mi nuevo Oral-B iO?",
+      "answer": "Porque la serie Oral-B iO sustituyó el eje metálico clásico por una transmisión magnética lineal con un cuello más ancho. Los modelos iO 2 al 10 requieren obligatoriamente cabezales específicos Oral-B iO (Ultimate Clean, Gentle Care o Radiant White)."
+    },
+    {
+      "question": "¿Qué cabezal usa el Oral-B Pulsonic?",
+      "answer": "La línea sónica Oral-B Pulsonic utiliza cabezales alargados exclusivos con referencia SR32 (Pulsonic Clean o Pulsonic Sensitive). Ningún cabezal redondo de Oral-B (ni EB ni iO) es compatible con Pulsonic."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-io-ultimate-clean-vs-gentle-care",
+    "guia-recambios-braun-oral-b-gamas-packs-ahorro",
+    "mejores-cabezales-oral-b-encias-sensibles-sangrantes",
+    "oral-b-sensi-ultrathin-eb60-sensitive-clean-analisis"
+  ],
+  "wordCount": 1162,
+  "readTime": "6 min de lectura"
+}

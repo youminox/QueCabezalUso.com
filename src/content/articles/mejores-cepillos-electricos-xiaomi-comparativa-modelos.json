@@ -1,0 +1,332 @@
+{
+  "id": 63,
+  "slug": "mejores-cepillos-electricos-xiaomi-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cepillos-electricos",
+  "title": "Mejores Cepillos Eléctricos Xiaomi: T100, T300, T500 y T700",
+  "metaDescription": "Analizamos todos los cepillos eléctricos Xiaomi en Amazon (T100, T300, T500, T700 y Oscillation) comparando motor sónico, app Mi Home y recambios.",
+  "primaryKeyword": "mejores cepillos electricos xiaomi",
+  "secondaryKeywords": [
+    "que cepillo xiaomi comprar",
+    "xiaomi t500 vs t700",
+    "cepillo electrico xiaomi opiniones",
+    "mijia cepillo electrico"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi T500",
+    "Xiaomi T700",
+    "Xiaomi T300",
+    "Xiaomi T100",
+    "Xiaomi Oscillation"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Eje plano Xiaomi Mijia (NO intercambiable entre T100, T500 y T700)",
+    "compatibleHandles": "Cada gama Xiaomi usa su propio código de cabezal específico",
+    "chargerCode": "Base inductiva (T500/T700) o USB-C/Micro-USB directo (T100/T300)",
+    "bristleType": "DuPont StaClean libres de óxido / Cerdas suaves de 0,127 mm"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Mejor relación prestaciones-precio Xiaomi",
+    "title": "Xiaomi Mi Smart Electric Toothbrush T500",
+    "subtitle": "Motor sónico magnético de 31.000 vibraciones/min, sensor de sobrepresión luminoso, carga inductiva inalámbrica y sincronización con Xiaomi Home.",
+    "features": [
+      "Motor sónico de levitación magnética de 2ª generación (31.000 rpm)",
+      "Sensor de sobrepresión que parpadea y reduce potencia al apretar",
+      "Anillos de color intercambiables y cabezales DuPont sin metal"
+    ],
+    "queryES": "Xiaomi Mi Smart Electric Toothbrush T500",
+    "queryUS": "Xiaomi Mi Smart Electric Toothbrush T500",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Xiaomi T500 es el modelo más equilibrado de la marca para la mayoría de usuarios: incluye motor sónico magnético de 31.000 vibraciones/min, sensor de sobrepresión y carga inalámbrica inductiva por unos 30-40 €. Si buscas cerdas ultrasuaves, pantalla LED integrada y control fino de potencia, da el salto al Xiaomi T700. El T100 y el T300 quedan reservados para viajes o presupuestos mínimos, teniendo muy en cuenta que los recambios no siempre son compatibles entre series.",
+  "comparisonTable": {
+    "caption": "Comparativa de los cepillos eléctricos Xiaomi Mijia disponibles",
+    "headers": [
+      "Modelo",
+      "Anclaje / Sistema",
+      "Punto fuerte",
+      "Perfil ideal",
+      "Gama"
+    ],
+    "rows": [
+      [
+        "Xiaomi T500",
+        "Eje T500 / Sónico 31.000 vib/min",
+        "Sensor de presión + App Mi Home + carga Qi",
+        "Compra inteligente todo terreno",
+        "Media-Baja (30–42 €)"
+      ],
+      [
+        "Xiaomi T700",
+        "Eje T700 / Sónico 39.600 vib/min",
+        "Pantalla LED + dial continuo + cerdas 0,127 mm",
+        "Encías sensibles y diseño premium",
+        "Media-Alta (55–75 €)"
+      ],
+      [
+        "Xiaomi Oscillation",
+        "Eje Oscillation / Sónico oscilante",
+        "Doble ángulo de barrido y 180 días de batería",
+        "Quienes buscan técnica Bass automatizada",
+        "Media (35–50 €)"
+      ],
+      [
+        "Xiaomi T300",
+        "Eje T300 / Sónico 31.000 vib/min",
+        "Carga directa por USB-C y cuerpo compacto",
+        "Estudiantes y viajeros",
+        "Baja (20–28 €)"
+      ],
+      [
+        "Xiaomi T100",
+        "Eje T100 / Sónico 16.500 vib/min",
+        "Ligero (46 g) y muy barato como segundo cepillo",
+        "Niños mayores o cepillo de emergencia",
+        "Entrada (10–16 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mi Smart Electric Toothbrush T500",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Usuarios diarios que quieren sensor de presión y recambios fáciles de encontrar",
+      "compatibility": "Cabezales Xiaomi T500 / T300 (código NUN4010GL / DDYST01SKS; NO compatible con T700 ni T100)",
+      "priceRange": "30–42 € / $35–$45",
+      "keySpecs": [
+        "Motor sónico de levitación magnética de 31.000 vibraciones/min",
+        "Sensor de sobrepresión con aviso LED rojo y reducción automática",
+        "Carga inalámbrica inductiva en base (autonomía ~18 días)",
+        "Cabezal con inserción sin lámina metálica (libre de óxido)"
+      ],
+      "pros": [
+        "Excelente disponibilidad de recambios originales y compatibles en Amazon",
+        "El sensor de presión protege el esmalte y evita la retracción gingival",
+        "Base de carga sin contactos expuestos con protección IPX7"
+      ],
+      "cons": [
+        "Autonomía modesta de unas 2 semanas frente a los 60-180 días de rivales sónicos",
+        "La app Xiaomi Home resulta básica y exige activar ubicación para emparejar"
+      ],
+      "analysis": "El Xiaomi T500 es el superventas histórico de la marca y el modelo con mejor ecosistema de recambios. Su motor magnético de segunda generación genera 31.000 vibraciones por minuto manteniendo un ángulo de oscilación constante de 10 grados, suficiente para movilizar fluidos en el margen gingival sin vibrar en exceso en la mano. El gran acierto frente al T300 inferior es la incorporación de un sensor de presión real: cuando aprietas demasiado contra el diente, el LED inferior parpadea en rojo y el motor baja la frecuencia al instante. Además, su cabezal utiliza tecnología de implantación de cerdas sin metal (no usa grapas de cobre internas), eliminando la posibilidad de oxidación en la base de los penachos. Aunque su batería de 700 mAh obliga a apoyarlo en su base inductiva cada dos semanas y media, es el Xiaomi más seguro para comprar recambios sin sorpresas.",
+      "queryES": "Xiaomi Mi Smart Electric Toothbrush T500",
+      "queryUS": "Xiaomi Mi Smart Electric Toothbrush T500"
+    },
+    {
+      "name": "Xiaomi Electric Toothbrush T700",
+      "badge": "Gama Alta Xiaomi",
+      "bestFor": "Encías delicadas que requieren ajuste fino de potencia y cabezal ultrafino",
+      "compatibility": "Exclusivo cabezales Xiaomi T700 (código MBS302, paquete de 2 unidades)",
+      "priceRange": "55–75 € / $60–$80",
+      "keySpecs": [
+        "Motor sónico brushless de 39.600 vibraciones/min",
+        "Pantalla LED inteligente con iconos, batería y puntuación",
+        "Ajuste continuo de potencia mediante botones + / - en el mango",
+        "Cabezal ultrafino de 4 mm con cerdas DuPont ultrasuaves de 0,127 mm"
+      ],
+      "pros": [
+        "Cabezal muy delgado y cómodo para llegar a terceros molares o bocas pequeñas",
+        "Regulación gradual de velocidad directamente desde el mango sin usar la app",
+        "Funcionamiento más silencioso (~55 dB) que el T500"
+      ],
+      "cons": [
+        "Usa cabezales propios (MBS302) incompatibles con el T500 y más caros",
+        "La autonomía ronda los 24 días, correcta pero no sobresaliente"
+      ],
+      "analysis": "El Xiaomi T700 da un salto notable en ergonomía y refinamiento mecánico respecto al T500. Su motor sónico sin escobillas sube hasta las 39.600 vibraciones por minuto reduciendo el ruido y la vibración transmitida al mango. Donde realmente brilla en boca es en el diseño del cabezal MBS302: tiene un grosor reducido de apenas 4 mm que facilita el acceso a la cara vestibular de los últimos molares sin chocar contra la mejilla, y monta filamentos DuPont StaClean ultrasuaves con doble densidad en el centro y los bordes. Su pantalla LED frontal muestra el modo elegido, el porcentaje exacto de batería y un emoji de valoración al concluir los dos minutos. También permite subir o bajar la intensidad progresivamente desde los botones físicos para adaptar la fuerza en dientes sensibles. Su único punto débil es que los recambios MBS302 son específicos para este modelo y cuestan más que los del T500.",
+      "queryES": "Xiaomi Electric Toothbrush T700",
+      "queryUS": "Xiaomi Electric Toothbrush T700"
+    },
+    {
+      "name": "Xiaomi Oscillation Electric Toothbrush",
+      "badge": "Más Innovador",
+      "bestFor": "Quienes buscan limpieza tipo técnica Bass y máxima autonomía",
+      "compatibility": "Cabezales Xiaomi Oscillation específicos con amortiguación trasera",
+      "priceRange": "35–50 € / $39–$55",
+      "keySpecs": [
+        "Motor sónico oscilante con doble ángulo de barrido en zonas difíciles",
+        "Autonomía extrema de hasta 180 días en modo suave (100 días estándar)",
+        "Indicador de zonas no cepilladas en el anillo luminoso del mango",
+        "Puerto USB-C directo en la base con certificación IPX8"
+      ],
+      "pros": [
+        "Batería sobresaliente de varios meses con carga directa por USB-C",
+        "Cabezal con dorso amortiguado en goma que evita golpes en los dientes",
+        "Indicador luminoso de áreas olvidadas sin depender de aplicaciones"
+      ],
+      "cons": [
+        "Recambios más recientes con menor oferta de compatibles económicos",
+        "Sin conexión a la app Xiaomi Home"
+      ],
+      "analysis": "El Xiaomi Oscillation representa la renovación más reciente del catálogo de higiene bucal de la marca, alejándose de la dependencia del Bluetooth para centrarse en la mecánica de limpieza y la autonomía. A diferencia de los sónicos tradicionales de vibración lineal corta, su motor combina la vibración de alta frecuencia con un arco de oscilación ampliado que imita el movimiento de barrido desde la encía hacia el diente. Incorpora un sensor de orientación capaz de iluminar un anillo naranja si has dejado cuadrantes sin tiempo suficiente, y un cabezal con recubrimiento de goma blanda en la parte posterior para que no vibre contra las piezas opuestas si rozas sin querer. Con certificación IPX8 y hasta 180 días de autonomía cargando por USB-C, compite directamente contra el Oclean Flow ofreciendo un extra de guía luminosa.",
+      "queryES": "Xiaomi Oscillation Electric Toothbrush",
+      "queryUS": "Xiaomi Oscillation Electric Toothbrush"
+    },
+    {
+      "name": "Xiaomi Mijia T300",
+      "badge": "Mejor para Viaje USB-C",
+      "bestFor": "Viajeros que buscan USB-C directo en un cuerpo ligero y barato",
+      "compatibility": "Comparte recambios con Xiaomi T500 (eje compatible T300/T500)",
+      "priceRange": "20–28 € / $22–$30",
+      "keySpecs": [
+        "Motor sónico de 31.000 vibraciones/min con 2 modos",
+        "Puerto de carga USB-C protegido en la base (25 días de batería)",
+        "Incluye anillos intercambiables de colores para identificar el mango",
+        "Temporizador de 2 minutos con recordatorio cada 30 segundos"
+      ],
+      "pros": [
+        "Carga con el mismo cable USB-C del teléfono sin llevar base de viaje",
+        "Compatible con los recambios económicos y abundantes del T500",
+        "Muy ligero en mano y resistente IPX7"
+      ],
+      "cons": [
+        "No tiene sensor de sobrepresión ni conectividad con la app",
+        "Solo ofrece dos modos (Estándar y Suave) sin ajuste intermedio"
+      ],
+      "analysis": "El Xiaomi T300 es esencialmente la versión simplificada y viajera del T500. Mantiene exactamente el mismo motor de 31.000 vibraciones por minuto y utiliza los mismos cabezales DuPont sin metal que su hermano mayor, pero elimina el módulo Bluetooth, el sensor de sobrepresión y la base inalámbrica para sustituirlos por un puerto USB-C directo bajo una tapa estanca. Esta decisión lo convierte en un excelente cepillo para llevar en la mochila o para parejas que buscan algo directo y barato, aunque obliga a vigilar manualmente la presión ejercida sobre las encías para no desgastar los cuellos dentales. Si la diferencia de precio respecto al T500 en oferta es menor de 10 euros, suele compensar dar el salto al T500 por el sensor de presión.",
+      "queryES": "Xiaomi Mijia T300 cepillo electrico",
+      "queryUS": "Xiaomi Mijia T300 electric toothbrush"
+    },
+    {
+      "name": "Xiaomi Mijia T100",
+      "badge": "Básico de Entrada",
+      "bestFor": "Segundo cepillo para la oficina, vacaciones cortas o niños mayores",
+      "compatibility": "Exclusivo cabezales Xiaomi T100 (eje más fino y pequeño, NO sirve para T300/T500)",
+      "priceRange": "10–16 € / $12–$18",
+      "keySpecs": [
+        "Motor sónico suave de 16.500 vibraciones/min",
+        "Peso ultraligero de 46 gramos",
+        "2 intensidades (Estándar y Suave) con pausa cada 30 s",
+        "Autonomía de 30 días con puerto de carga Micro-USB"
+      ],
+      "pros": [
+        "Precio mínimo que lo hace ideal como cepillo portátil de oficina",
+        "Muy silencioso y suave gracias a su menor frecuencia de vibración",
+        "Tamaño reducido fácil de guardar en cualquier neceser"
+      ],
+      "cons": [
+        "Usa conector antiguo Micro-USB en lugar de USB-C",
+        "Potencia de arrastre limitada frente a modelos de 31.000 vib/min"
+      ],
+      "analysis": "Con un precio que a menudo ronda los 12 euros, el Xiaomi T100 juega en la liga de los cepillos sónicos de entrada o de respaldo. Pesa apenas 46 gramos y su motor gira a 16.500 vibraciones por minuto, aproximadamente la mitad que un T500 o un Sonicare estándar. Eso significa que su capacidad para generar dinámica de fluidos es modesta, pero resulta suficiente si se acompaña de un buen movimiento manual o si se busca un primer cepillo eléctrico suave para adolescentes o para llevar al trabajo después de comer. Su principal inconveniente técnico hoy en día es mantener un puerto Micro-USB antiguo y requerir cabezales propios de eje estrecho que no encajan en ningún otro modelo de la marca.",
+      "queryES": "Xiaomi Mijia T100 cepillo electrico",
+      "queryUS": "Xiaomi Mijia T100 electric toothbrush"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El problema oculto de Xiaomi: compatibilidad de cabezales entre T100, T500 y T700",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de Oral-B (donde casi toda la gama clásica comparte el eje redondo) o Philips Sonicare (donde el sistema click-on es universal), Xiaomi fabrica ejes de distinto grosor y longitud según la serie. Comprar un pack de recambios sin comprobar el código exacto suele terminar en cabezales que no encajan.",
+        "Solo el T300 y el T500 comparten anclaje y recambios intercambiables. Tanto el económico T100 como el avanzado T700 o el reciente Oscillation requieren sus propios cabezales dedicados."
+      ],
+      "table": {
+        "caption": "Tabla de compatibilidad real de recambios Xiaomi",
+        "headers": [
+          "Modelo de Mango",
+          "Código de Cabezal Oficial",
+          "¿Compatible con otros Xiaomi?"
+        ],
+        "rows": [
+          [
+            "Xiaomi T500 / T300",
+            "NUN4010GL / DDYST01SKS (Pack 3)",
+            "Sí, T300 y T500 usan el mismo cabezal"
+          ],
+          [
+            "Xiaomi T700",
+            "MBS302 (Pack 2 ultrafino)",
+            "No, eje exclusivo más delgado"
+          ],
+          [
+            "Xiaomi T100",
+            "MES603 / Cabezal T100",
+            "No, eje estrecho exclusivo"
+          ],
+          [
+            "Xiaomi Oscillation",
+            "Cabezal Xiaomi Oscillation",
+            "No, acople específico con goma trasera"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué los cabezales sin metal (DuPont sin grapas) importan en higiene",
+      "level": 2,
+      "paragraphs": [
+        "En muchos cepillos económicos, los penachos de cerdas se sujetan dentro de la cabeza plástica mediante pequeñas grapas metálicas de cobre o acero. Con la humedad continua del baño y los restos de pasta dentífrica, esas grapas pueden oxidarse con el paso de los meses o acumular suciedad en las hendiduras.",
+        "Xiaomi emplea en los modelos T300, T500 y T700 una técnica de fundición térmica de alta densidad libre de metal. Las cerdas quedan soldadas directamente en la base plástica, eliminando el riesgo de óxido y reduciendo los puntos de retención bacteriana en la base de los filamentos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si compras recambios compatibles de terceros en Amazon para tu Xiaomi T500, revisa en las reseñas que mantengan las puntas redondeadas y el ajuste firme al eje: un cabezal genérico con holgura pierde hasta un 30 % de vibración útil."
+      }
+    },
+    {
+      "heading": "Xiaomi Home vs uso sin app: qué aporta realmente el Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el T500 como el T700 se conectan mediante Bluetooth a la aplicación Xiaomi Home. Desde ella puedes consultar el historial de cepillados, comprobar el desgaste estimado del cabezal y configurar un modo personalizado con duración ampliada (hasta 2,5 minutos) o arranque progresivo anti-salpicaduras.",
+        "Conviene aclarar que ninguno de estos modelos incluye giroscopio de alta precisión comparable al de Oclean X Pro Elite o Oral-B iO; la puntuación que muestra la app se basa principalmente en el tiempo total de cepillado y en los eventos de sobrepresión registrados, no en un rastreo exacto de cada diente."
+      ],
+      "bullets": [
+        "Útil para ajustar el tiempo total si llevas ortodoncia (2 min 30 s).",
+        "Práctico para activar el modo de 10 segundos anti-salpicaduras al encender.",
+        "Prescindible en el día a día tras la configuración inicial."
+      ]
+    },
+    {
+      "heading": "Xiaomi vs Oclean vs Philips Sonicare: dónde encaja cada marca",
+      "level": 2,
+      "paragraphs": [
+        "Xiaomi destaca en la franja económica de 25 a 45 euros gracias al T500 y al Oscillation, ofreciendo sensores de presión y acabados cuidados a precio de modelo básico de farmacia. Sin embargo, cuando subimos hacia los 70 euros del T700, competidores como el Philips Sonicare ProtectiveClean 4300 ofrecen recambios mucho más fáciles de encontrar en cualquier tienda física y mayor potencia de fluido, mientras que Oclean aporta mejores pantallas con mapa real de 8 zonas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: qué revisar antes de comprar un cepillo Xiaomi",
+    "paragraphs": [
+      "El primer filtro de compra en Xiaomi debe ser siempre el coste y la disponibilidad de los recambios a dos años vista. El Xiaomi T500 gana claramente esta batalla porque sus cabezales de tres unidades se encuentran con facilidad tanto en versión original como en compatibles fiables por poco dinero. Si eliges el T700 por su cabezal ultrafino de 4 mm y sus cerdas suaves, asume de antemano que cada recambio oficial MBS302 cuesta más y hay menos stock alternativo.",
+      "En segundo lugar, evalúa si necesitas sensor de presión. Quienes tienen encías finas, antecedentes de retracción gingival o tienden a apretar el cepillo manual como si frotaran una mancha deberían descartar el T100 y el T300 para ir directamente al T500 o al T700. El aviso luminoso acompañado de la bajada automática de revoluciones evita lesiones en el cuello del diente que luego requieren injertos o empastes.",
+      "Por último, comprueba el tipo de conector de carga si viajas con frecuencia. El T500 y el T700 dependen de su base inductiva propietaria (aunque el T700 dura algo más de tres semanas), mientras que el T300 y el Xiaomi Oscillation incorporan puerto USB-C directo en el mango, permitiéndote viajar semanas o meses con el mismo cable del móvil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven los cabezales del Xiaomi T500 en el Xiaomi T700?",
+      "answer": "No. El Xiaomi T700 utiliza un eje más estrecho y cabezales propios con código MBS302 de 4 mm de grosor. Los cabezales del T500 (código NUN4010GL) únicamente son compatibles entre el Xiaomi T500 y el Xiaomi T300."
+    },
+    {
+      "question": "¿Cuál es mejor entre el Xiaomi T500 y el Xiaomi T700?",
+      "answer": "El T700 es superior en comodidad si tienes encías sensibles o boca pequeña gracias a su cabezal ultrafino, su ajuste continuo de potencia y su pantalla LED. No obstante, el T500 ofrece mejor relación calidad-precio y recambios mucho más económicos y fáciles de conseguir."
+    },
+    {
+      "question": "¿Los cepillos Xiaomi son resistentes al agua para usarlos en la ducha?",
+      "answer": "Sí, los modelos T100, T300, T500 y T700 cuentan con certificación IPX7 (y el Oscillation con IPX8), lo que permite aclararlos bajo el grifo y usarlos en la ducha. En los modelos con puerto USB-C directo como el T300, asegúrate de cerrar bien la tapa estanca inferior antes de mojarlo."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el cabezal en un cepillo Xiaomi?",
+      "answer": "La recomendación estándar es sustituirlo cada 3 meses (90 días). En los modelos conectados a la app Xiaomi Home puedes visualizar un contador de vida útil estimada, aunque la señal definitiva es comprobar si las puntas de las cerdas empiezan a abrirse hacia fuera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cepillos-electricos-philips-sonicare-guia-gamas",
+    "oral-b-vs-philips-sonicare-rotatorio-vs-sonico",
+    "como-cepillarse-con-cepillo-electrico-rotatorio-vs-sonico",
+    "tecnologia-2d-3d-magnetica-io-y-sonica-diferencias"
+  ],
+  "wordCount": 2497,
+  "readTime": "12 min de lectura"
+}

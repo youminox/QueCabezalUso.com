@@ -1,0 +1,152 @@
+{
+  "id": 202,
+  "slug": "por-que-pierde-agua-el-deposito-del-irrigador-por-abajo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Por Qué Pierde Agua el Depósito del Irrigador por la Base",
+  "metaDescription": "Cómo recolocar o sustituir la pequeña válvula de goma inferior del depósito Waterpik u Oral-B cuando gotea sobre la encimera del lavabo.",
+  "primaryKeyword": "irrigador waterpik pierde agua por abajo",
+  "secondaryKeywords": [
+    "valvula goma deposito waterpik",
+    "goteo base irrigador",
+    "reparar fuga deposito waterpik",
+    "junta deposito irrigador"
+  ],
+  "amazonBrandsModels": [
+    "Waterpik WP-660EU",
+    "Waterpik WP-100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Válvula antirretorno inferior de silicona / goma",
+    "compatibleHandles": "Waterpik WP-100, WP-660, WP-670, Oral-B Oxyjet MD20 y portátiles",
+    "bristleType": "Mantenimiento preventivo de juntas y depósitos"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Irrigador de Sobremesa Fiable",
+    "title": "Waterpik Ultra Professional WP-660EU",
+    "subtitle": "Irrigador bucal de sobremesa con depósito de 650 ml y válvulas de repuesto fáciles de limpiar o sustituir.",
+    "features": [
+      "10 ajustes de presión continua de 10 a 100 PSI",
+      "Depósito extraíble de 650 ml apto para la bandeja superior del lavavajillas",
+      "Amplia disponibilidad de válvulas de goma y mangueras de repuesto"
+    ],
+    "queryES": "Waterpik WP-660EU Ultra Professional",
+    "queryUS": "Waterpik Aquarius Water Flosser WP-660",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En casi el 90 % de los casos, el goteo bajo el depósito de un irrigador Waterpik u Oral-B se debe a que la pequeña válvula antirretorno de goma naranja o negra situada en el fondo del tanque se ha desplazado al fregarlo, o bien acumula cal que le impide cerrar al levantar el depósito. Recolocarla o limpiarla con vinagre resuelve la fuga en dos minutos.",
+  "sections": [
+    {
+      "heading": "Cómo funciona la válvula inferior del depósito",
+      "level": 2,
+      "paragraphs": [
+        "Para poder retirar el depósito de agua del irrigador, llenarlo bajo el grifo y llevarlo hasta la base motora sin que se derrame todo el líquido por el camino, el fondo del tanque incorpora una pequeña válvula mecánica de silicona o goma flexible. En modelos clásicos como Waterpik WP-100 y WP-660 suele ser una pieza redonda de color naranja con una pequeña cruz o membrana en el centro.",
+        "Cuando el depósito está vacío o lo sostienes en la mano, la gravedad y la elasticidad de esa goma mantienen cerrado el orificio inferior. Al encajar el tanque sobre la base del irrigador, un pequeño vástago plástico de la carcasa empuja la válvula hacia arriba unos milímetros, abriendo el paso para que la bomba succione el agua."
+      ]
+    },
+    {
+      "heading": "Las cuatro causas habituales de fuga en la base",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pensar que la bomba interna está rota o que el plástico del depósito tiene una fisura, conviene revisar los puntos críticos de estanqueidad en orden de probabilidad:",
+        "En la mayoría de hogares, el problema aparece justo después de lavar el depósito a mano o en el lavavajillas, o tras varios meses usando agua dura con alta concentración de carbonato cálcico."
+      ],
+      "bullets": [
+        "Válvula invertida o mal asentada: al secar el depósito con un paño, es muy fácil empujar la goma naranja fuera de su asiento o volver a colocarla del revés.",
+        "Incrustaciones de cal en el borde del asiento: una mínima escama calcárea impide que la membrana cierre plana, provocando un goteo lento pero constante.",
+        "Goma reseca o cuarteada por colutorios: añadir enjuagues con alcohol o aceites esenciales al depósito endurece el elastómero antes de tiempo.",
+        "Fuga en la junta de unión cuerpo-bomba (O-ring): si solo pierde agua cuando enciendes el motor y el depósito fuera de la base no gotea, el problema está en la junta tórica que recibe el tanque en la carcasa."
+      ]
+    },
+    {
+      "heading": "Diagnóstico rápido paso a paso sin herramientas",
+      "level": 2,
+      "paragraphs": [
+        "Para localizar exactamente dónde falla la estanqueidad en menos de un minuto, realiza la prueba del papel absorbente sobre la encimera del lavabo:",
+        "Llena el depósito con agua hasta la mitad y apóyalo fuera de la base del irrigador, directamente sobre una hoja de papel de cocina seco. Si el papel se moja al instante por debajo, la fuga está en la válvula inferior del propio tanque. Si el depósito en la mano no pierde ni una gota pero al encajarlo en el irrigador aparece un charco alrededor de la base, el fallo está en el asiento receptor del cuerpo o en la manguera interna."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de fugas según el momento del goteo",
+        "headers": [
+          "Síntoma observado",
+          "Pieza responsable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Gotea al llevarlo del grifo a la base",
+            "Válvula de goma del depósito",
+            "Recolocar válvula con la pestaña hacia arriba"
+          ],
+          [
+            "Gotea estando apoyado y apagado",
+            "Cal o goma deformada en la válvula",
+            "Remojo en vinagre blanco o cambio de válvula"
+          ],
+          [
+            "Solo pierde al pulsar el interruptor",
+            "Junta receptora o tubo de succión",
+            "Limpiar alojamiento o sustituir junta/manguera"
+          ],
+          [
+            "Gotea por el lateral del mango",
+            "Manguera agrietada o botón pausa",
+            "Cambiar kit completo de manguera + mango"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo limpiar, recolocar o sustituir la válvula de goma",
+      "level": 2,
+      "paragraphs": [
+        "Vacía por completo el depósito y mira el fondo por el interior. Verás la válvula de goma encajada en el orificio de salida. Extráela suavemente tirando con los dedos desde el interior (nunca uses cuchillos ni destornilladores que puedan rasgar el borde).",
+        "Sumérgela durante 15 minutos en un vaso con agua tibia y un chorro de vinagre blanco de limpieza para disolver cualquier resto invisible de cal tanto en la goma como en el aro plástico del depósito. Aclara bien con agua limpia y vuelve a colocarla presionando todo el perímetro hasta que quede completamente plana. Recuerda que en los modelos Waterpik WP-100 y WP-660, el lado liso con la hendidura debe orientarse correctamente según la pestaña guía del fondo."
+      ],
+      "callout": {
+        "label": "Repuesto Económico",
+        "text": "Si la válvula de goma está endurecida o rota, no hace falta comprar un irrigador nuevo: los packs de 2 o 4 válvulas de silicona compatibles para Waterpik cuestan entre 5 € y 8 € y se instalan en segundos."
+      }
+    },
+    {
+      "heading": "Prevención para que no vuelva a gotear",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar cada sesión de irrigación, vacía el agua sobrante del depósito en lugar de dejarlo lleno toda la noche. El agua estancada acelera el depósito de minerales sobre la membrana de goma y favorece la aparición de biopelícula viscosa que impide un cierre hermético.",
+        "Si vives en una zona con agua muy calcárea, realiza una limpieza descalcificadora del circuito cada 4 o 6 semanas pasando medio depósito de agua tibia con dos cucharadas de vinagre blanco y aclarando después con un depósito entero de agua limpia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que quede un poco de agua en el hueco de la base tras quitar el depósito?",
+      "answer": "Sí, es normal encontrar unas gotas residuales en el alojamiento donde encaja el tanque, porque al levantarlo se libera el agua contenida entre la válvula y el conducto de entrada de la bomba. Lo que no es normal es un goteo continuo que desborde la base hacia la encimera."
+    },
+    {
+      "question": "¿Dónde se compran las válvulas de repuesto para depósitos Waterpik?",
+      "answer": "Se venden en paquetes económicos de 2, 4 o 6 unidades en tiendas online como Amazon buscando 'válvula depósito Waterpik WP-100 WP-660'. Verifica visualmente que la forma y el diámetro coinciden con la goma original de tu modelo antes de pedirla."
+    },
+    {
+      "question": "¿Puedo pegar la válvula con silicona si sigue goteando?",
+      "answer": "No. La válvula debe moverse libremente arriba y abajo cada vez que colocas o retiras el depósito. Si la sellas o la pegas, bloquearás el paso de agua hacia la bomba y el motor trabajará en vacío hasta quemarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-irrigadores-bucales-portatiles-viaje",
+    "mejores-boquillas-recambio-waterpik-jt100-od100-ps100",
+    "waterpik-ultra-professional-wp-660-aquarius-analisis",
+    "mejores-irrigadores-bucales-waterpik-guia-modelos"
+  ],
+  "wordCount": 1093,
+  "readTime": "6 min de lectura"
+}

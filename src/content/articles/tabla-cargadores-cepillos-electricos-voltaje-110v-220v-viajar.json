@@ -1,0 +1,183 @@
+{
+  "id": 52,
+  "slug": "tabla-cargadores-cepillos-electricos-voltaje-110v-220v-viajar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Voltaje de Cargadores de Cepillos Eléctricos (110V vs 220V) al Viajar",
+  "metaDescription": "Tabla de voltajes de Oral-B (3757/3768), Philips Sonicare (HX6100), Waterpik y Xiaomi para evitar quemar tu cargador al viajar entre España y EE. UU./Latam.",
+  "primaryKeyword": "voltaje cargador cepillo electrico viajar 110v 220v",
+  "secondaryKeywords": [
+    "enchufar oral b espana en estados unidos",
+    "cargador braun 3757 110v 220v",
+    "adaptador voltaje cepillo electrico",
+    "viajar con sonicare america"
+  ],
+  "amazonBrandsModels": [
+    "Base Carga USB Viaje Compatible Oral-B",
+    "Cargador Philips HX6100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Inductivo 220–240V vs Multivoltaje",
+    "compatibleHandles": "Oral-B 3757, iO 3768, Sonicare HX6100",
+    "chargerCode": "Type 3757 / 3768 / HX6100"
+  },
+  "recommendedProduct": {
+    "badge": "🔌 Solución Multivoltaje USB 5V",
+    "title": "Base de Carga USB de Viaje Compatible con Oral-B (5V Universal)",
+    "subtitle": "Alternativa compacta que funciona por puerto USB 5V en cualquier país (100–240V mediante el cargador del móvil) sin riesgo de quemar la bobina.",
+    "features": [
+      "Alimentación USB 5V compatible con adaptadores mundiales",
+      "Compatible con mangos Oral-B Pro, Vitality, Smart y Genius",
+      "Peso pluma y cable desmontable ideal para equipaje de mano"
+    ],
+    "queryES": "cargador usb viaje compatible oral b",
+    "queryUS": "usb travel charger for oral b toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No todos los cargadores de cepillos eléctricos son multivoltaje. La clásica base inductiva Oral-B Braun Type 3757 europea es estrictamente monovoltaje (220–240V): cargará muy lento o nada en países de 110–120V (EE. UU., México, Colombia) y un modelo americano de 110V se quemará en España. En cambio, el cargador magnético Oral-B iO (Type 3768), el Philips Sonicare HX6100 y los cepillos USB-C (Oclean, Xiaomi, Laifen) soportan 100–240V.",
+  "sections": [
+    {
+      "heading": "Cómo leer la etiqueta de tu cargador en 5 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter la base de carga en la maleta, da la vuelta al cargador y busca la línea impresa en relieve bajo el código de modelo (habitualmente junto a los símbolos de doble aislamiento cuadrado y CE/UL). El dato clave no es el tipo de clavija sino el rango de entrada (Input).",
+        "Si ves «100–240V ~ 50/60Hz», tu cargador integra una fuente conmutada universal: podrás enchufarlo en cualquier parte del mundo usando únicamente un adaptador físico de clavija barato. Si por el contrario indica un único valor como «220–240V ~ 50-60Hz» o «110–130V ~ 60Hz», se trata de una bobina inductiva pasiva diseñada para una sola tensión de red."
+      ],
+      "callout": {
+        "label": "Regla de Oro para Viajeros",
+        "text": "Un adaptador de enchufe de 3 euros NO transforma el voltaje; solo cambia la forma de las patillas. Si tu base marca 220–240V, en EE. UU. recibirá la mitad de tensión, y si una base americana marca 120V, en Europa se fundirá."
+      }
+    },
+    {
+      "heading": "Tabla maestra de voltajes por marca y modelo de cargador",
+      "level": 2,
+      "paragraphs": [
+        "Esta referencia cubre los cargadores de cepillos eléctricos e irrigadores más comunes en Europa, Norteamérica y Latinoamérica:"
+      ],
+      "table": {
+        "caption": "Voltaje soportado según el código del cargador",
+        "headers": [
+          "Marca y modelo de cargador",
+          "Dispositivos compatibles",
+          "Voltaje de entrada",
+          "¿Sirve para 110V y 220V sin transformador?"
+        ],
+        "rows": [
+          [
+            "Oral-B Braun Type 3757 (versión EU)",
+            "Vitality, Pro 1/2/3, Smart, Genius",
+            "220–240V ~ 50/60Hz",
+            "No (monovoltaje europeo)"
+          ],
+          [
+            "Oral-B Braun Type 3757 (versión US/Latam)",
+            "Vitality, Pro, Smart americanos",
+            "110–130V ~ 60Hz",
+            "No (monovoltaje americano; se quema en 220V)"
+          ],
+          [
+            "Oral-B iO Cargador Magnético (Type 3768)",
+            "Oral-B iO Series 4, 5, 6, 7, 8, 9, 10",
+            "100–240V ~ 50/60Hz",
+            "Sí (multivoltaje universal)"
+          ],
+          [
+            "Philips Sonicare Base HX6100",
+            "ProtectiveClean 4100/5100/6100, Serie 1100–4100",
+            "100–240V ~ 50/60Hz",
+            "Sí (multivoltaje universal)"
+          ],
+          [
+            "Philips Sonicare DiamondClean Vaso / USB",
+            "DiamondClean 9000 / Prestige 9900",
+            "100–240V ~ 50/60Hz",
+            "Sí (multivoltaje universal)"
+          ],
+          [
+            "Waterpik Sobremesa WP-660EU / WP-100EU",
+            "Irrigadores de cable fijo europeos",
+            "220–240V ~ 50/60Hz",
+            "No (motor monovoltaje; no llevar a EE. UU.)"
+          ],
+          [
+            "Waterpik Inalámbrico WP-560 / WP-450",
+            "Cargador magnético o adaptador externo",
+            "100–240V ~ 50/60Hz",
+            "Sí (multivoltaje universal)"
+          ],
+          [
+            "Oclean, Xiaomi, Laifen (USB-C / USB-A)",
+            "Oclean X Pro/Flow, Xiaomi T500/T700",
+            "5V DC (vía USB)",
+            "Sí (depende del cargador de móvil 100–240V)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencia entre llevar un cargador europeo a 110V y uno americano a 220V",
+      "level": 2,
+      "paragraphs": [
+        "Existe una asimetría muy importante cuando viajas entre España/Argentina/Chile (220–230V) y Estados Unidos/México/Colombia/Perú (110–120V). Si te llevas tu cargador estándar Oral-B Type 3757 europeo (220–240V) a Nueva York o Ciudad de México, el aparato no se quemará porque recibe la mitad de voltaje del nominal. Sin embargo, el campo magnético generado por la bobina será tan débil que el cepillo no cargará o necesitará más de 40 horas para recuperar algo de batería.",
+        "El caso inverso sí es destructivo: si compras un Oral-B en EE. UU. o México (base 120V) y lo enchufas en España o Argentina (230V) con un simple adaptador de patillas planas a redondas, duplicarás la tensión sobre una bobina sin electrónica reguladora. En cuestión de minutos la resina se recalentará, olerá a plástico quemado y el cargador quedará inservible."
+      ]
+    },
+    {
+      "heading": "Alternativas prácticas para viajar sin complicaciones eléctricas",
+      "level": 2,
+      "paragraphs": [
+        "Para viajes de menos de 10 días con un cepillo moderno de batería de Ion-Litio (Oral-B Pro 3, Genius, Philips Sonicare o cualquier Oclean/Xiaomi), la solución más cómoda es cargarlo al 100 % la noche antes de salir y dejar la base en casa. La mayoría ofrece entre 14 y 30 días de autonomía real para una sola persona.",
+        "Si viajas más de dos semanas o compartes el mango en pareja, tienes dos opciones limpias y económicas:"
+      ],
+      "bullets": [
+        "Para Oral-B clásicos (Type 3757): compra una base de carga USB de viaje compatible. Funciona a 5V DC conectada al mismo cargador multivoltaje de tu teléfono móvil o a una batería externa (power bank).",
+        "Para usuarios de estuche con carga USB: modelos como Oral-B Genius, iO 7/8/9 o Philips DiamondClean incluyen estuches rígidos de viaje con puerto USB o conector universal 100–240V.",
+        "Para irrigadores: deja el Waterpik WP-660 de sobremesa en casa (es monovoltaje y voluminoso) y utiliza un irrigador portátil con carga USB-C o adaptador 100–240V como el WP-560."
+      ]
+    },
+    {
+      "heading": "Cuidado con los enchufes «Shaver Only» de los baños de hotel",
+      "level": 2,
+      "paragraphs": [
+        "En muchos hoteles de Europa, Reino Unido y Norteamérica verás una toma específica en el baño rotulada como «Shavers Only» que suele ofrecer doble salida (115V y 230V) limitada a 20 VA de potencia. Aunque en teoría sirve para un cepillo eléctrico de bajo consumo (1–2 W), su diseño con transformador de aislamiento antiguo a veces provoca zumbidos o cortes por sobretemperatura si dejas el cepillo conectado toda la noche.",
+        "Siempre que sea posible, y especialmente si usas un cargador USB 5V o una base multivoltaje Oral-B iO / Sonicare HX6100, es preferible cargar el cepillo en un enchufe estándar de la habitación fuera de la zona húmeda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cargador del Oral-B iO (3768) funciona en Estados Unidos y España sin transformador?",
+      "answer": "Sí. A diferencia del cargador blanco clásico 3757, la base magnética negra o blanca del Oral-B iO (Type 3768) es multivoltaje 100–240V 50/60Hz. Solo necesitas un adaptador físico para la clavija del país."
+    },
+    {
+      "question": "¿Puedo usar el cargador USB de un iPhone o Android con una base USB para Oral-B?",
+      "answer": "Sí, siempre que la base de viaje USB sea de buena calidad. Los cargadores de móvil modernos aceptan 100–240V y entregan 5V constantes por el puerto USB, eliminando cualquier problema de voltaje entre países."
+    },
+    {
+      "question": "¿Qué pasa si enchufo un Waterpik WP-660 europeo en México o EE. UU.?",
+      "answer": "El Waterpik WP-660EU es un equipo de sobremesa monovoltaje de 220–240V. En redes de 110–120V el motor vibrará muy débilmente o no tendrá fuerza suficiente para bombear el agua, y no es recomendable forzarlo."
+    },
+    {
+      "question": "¿Los mangos Oral-B europeos y americanos son iguales?",
+      "answer": "Sí. La batería interna y el receptor inductivo del mango funcionan con el mismo principio magnético. Lo único que cambia por país es la base de carga externa (220–240V vs 110–120V) cuando se trata del modelo clásico Type 3757."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-repuesto-oral-b-3757-usb-viaje",
+    "por-que-no-enchufar-cargador-oral-b-110v-en-220v",
+    "como-saber-si-falla-cargador-o-bateria-cepillo-electrico",
+    "llevar-cepillo-electrico-e-irrigador-en-avion-equipaje-mano"
+  ],
+  "wordCount": 1152,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,161 @@
+{
+  "id": 192,
+  "slug": "como-cepillar-implantes-dentales-y-coronas-con-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Cómo Cepillar Implantes Dentales y Coronas con Cepillo Eléctrico",
+  "metaDescription": "Protocolo diario para mantener limpia la zona periimplantaria sin arañar el pilar ni inflamar la encía alrededor de puentes e implantes.",
+  "primaryKeyword": "cepillar implantes dentales cepillo electrico",
+  "secondaryKeywords": [
+    "higiene implantes dentales",
+    "cepillo electrico coronas",
+    "prevenir mucositis periimplantaria",
+    "cuidado protesis fija"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO Specialised Clean",
+    "Waterpik WP-660EU"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oscilante-rotacional suave o Sónico con sensor de presión",
+    "compatibleHandles": "Oral-B iO / PRO 3 (con cabezal suave) o Philips Sonicare",
+    "chargerCode": "Complemento obligatorio: irrigador bucal a baja/media presión",
+    "bristleType": "Filamentos ultrasuaves redondeados + pasta de bajo RDA (<70)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Cabezal Específico para Implantes",
+    "title": "Oral-B iO Specialised Clean (Recambios para Implantes y Ortodoncia)",
+    "subtitle": "Cabezal de precisión con penacho central concentrado y cerdas exteriores en ángulo para limpiar alrededor de pilares, coronas y zonas estrechas.",
+    "features": [
+      "Diseñado específicamente para implantes, ortodoncia y dientes desalineados",
+      "Compatible con todos los mangos Oral-B iO Series 2 a 10",
+      "Limpieza precisa del margen entre la corona y la encía"
+    ],
+    "queryES": "oral b io specialised clean recambios",
+    "queryUS": "oral b io specialized clean brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes y debes usar cepillo eléctrico con implantes dentales y coronas fijas una vez completada la cicatrización quirúrgica. La clave para prevenir la mucositis periimplantaria sin rayar el titanio ni dañar la encía es combinar un mango con sensor de presión activo, un cabezal de filamentos suaves o específicos (como Oral-B Gentle Care / Specialised Clean o Sonicare Sensitive), una pasta poco abrasiva (RDA menor de 70) y un ángulo de 45 grados sobre la unión corona-encía.",
+  "sections": [
+    {
+      "heading": "Por qué los implantes son más vulnerables que un diente natural",
+      "level": 2,
+      "paragraphs": [
+        "Un implante dental no tiene caries, pero la encía y el hueso que lo rodean son más delicados que los de una pieza natural. Alrededor de un diente propio existen fibras periodontales insertadas perpendicularmente en el cemento radicular que actúan como barrera defensiva frente a las bacterias; alrededor de un implante, en cambio, la encía forma un sellado mucoso paralelo con menos aporte sanguíneo.",
+        "Cuando la placa bacteriana se acumula en el cuello de la corona sobre implante, desencadena con rapidez una inflamación llamada mucositis periimplantaria (enrojecimiento y sangrado). Si no se controla a tiempo con una higiene precisa, puede progresar hacia una periimplantitis con pérdida ósea irreversible."
+      ],
+      "bullets": [
+        "El sellado gingival de un implante ofrece menor resistencia mecánica a presiones bruscas.",
+        "Las coronas sobre implante suelen tener un cuello más estrecho en la base, creando un pequeño escalón retentivo de placa.",
+        "El titanio expuesto del pilar puede rayarse si se usan pastas blanqueadoras muy abrasivas, favoreciendo mayor adhesión bacteriana."
+      ]
+    },
+    {
+      "heading": "Qué cepillo eléctrico y qué cabezal elegir para implantes y coronas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la tecnología oscilante-rotacional (Oral-B) como la sónica (Philips Sonicare, Vitis Sonic) son seguras y eficaces en pacientes con implantes y prótesis fijas, siempre que el mango cuente con sensor de presión visual o acústico y un modo suave.",
+        "En Oral-B, evita los cabezales con copas de goma pulidora agresiva (como el 3D White EB18) y opta por cabezales suaves como el EB60 Sensi UltraThin, el iO Gentle Care o el iO Specialised Clean para rodear pilares individuales. En cepillos sónicos, los cabezales Sensitive o Encías permiten que las microvibraciones barran el surco periimplantario sin golpear la cerámica."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de cepillado eléctrico según el tipo de prótesis",
+        "headers": [
+          "Situación clínica",
+          "Cabezal recomendado",
+          "Modo del cepillo",
+          "Complemento indispensable"
+        ],
+        "rows": [
+          [
+            "Corona unitaria sobre implante",
+            "Gentle Care / EB60 / Sonicare S",
+            "Sensible o Diario suave",
+            "Hilo grueso Superfloss o interdental sin metal expuesto"
+          ],
+          [
+            "Puente fijo sobre implantes",
+            "Specialised Clean / Medio suave",
+            "Diario con sensor de presión",
+            "Irrigador bucal (40–60 PSI) bajo pónticos"
+          ],
+          [
+            "Prótesis híbrida / All-on-4",
+            "Cabezal compacto suave + penacho",
+            "Sensible (sin apretar)",
+            "Irrigador diario + cepillos interdentales recubiertos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Técnica exacta de cepillado paso a paso alrededor de implantes",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente tras recibir un implante es cepillar con miedo, dejando la línea de la encía sin tocar, o por el contrario frotar con demasiada fuerza pensando que la porcelana es indestructible. La técnica eléctrica correcta exige dejar que el motor haga el trabajo mientras tú guías el ángulo.",
+        "Dedica al menos 5 segundos extra en cada implante o corona de puente, prestando especial atención a la cara interna (lingual o palatina), donde suele acumularse más sarro por la cercanía de las glándulas salivales."
+      ],
+      "bullets": [
+        "Paso 1: Aplica una pequeña cantidad (tamaño guisante) de pasta dentífrica con RDA bajo (menor de 70) y sin microgránulos blanqueadores.",
+        "Paso 2: Inclina el cabezal en un ángulo de 45 grados apuntando hacia el surco donde la corona entra en la encía.",
+        "Paso 3: Desliza el cepillo lentamente pieza por pieza sin hacer movimientos de sierra; vigila que el sensor de presión no se ilumine en rojo.",
+        "Paso 4: En implantes posteriores o zonas de difícil acceso, gira ligeramente el cabezal en vertical para rodear la cara trasera del pilar."
+      ],
+      "callout": {
+        "label": "Precaución Quirúrgica",
+        "text": "Justo después de la cirugía de colocación del implante o tras el descubrimiento del pilar, NO uses el cepillo eléctrico sobre los puntos de sutura. Durante esas primeras semanas sigue las pautas de cepillo quirúrgico manual ultrasuave y gel de clorhexidina que indique tu implantólogo."
+      }
+    },
+    {
+      "heading": "Cuidado con los cepillos interdentales y el irrigador en implantes",
+      "level": 2,
+      "paragraphs": [
+        "El cepillo eléctrico limpia las caras externas, internas y oclusales de las coronas, pero deja sin higienizar los espacios laterales entre el implante y los dientes vecinos. Ahí es obligatorio usar herramientas interproximales adaptadas.",
+        "Si utilizas cepillos interdentales (como TePe o Interprox), asegúrate de que el alambre central esté recubierto de plástico para no rayar el pilar de titanio. Completa la rutina nocturna con un irrigador bucal a presión suave o media (30–50 PSI) dirigido en ángulo oblicuo al margen gingival, nunca clavado directamente hacia el fondo de la encía a máxima potencia."
+      ]
+    },
+    {
+      "heading": "Señales de alerta que requieren revisión en clínica",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una rutina eléctrica impecable, las prótesis sobre implantes requieren mantenimiento profesional periódico para desmontar o limpiar zonas subgingivales inaccesibles en casa. Acude a revisión antes de tu cita anual si detectas cualquiera de estos síntomas:",
+        "Sangrado persistente al cepillar la corona del implante tras varios días de higiene cuidadosa, supuración o mal sabor localizado, sensación de movimiento mínimo en la corona (puede ser simplemente un tornillo protésico aflojado que se reaprieta en minutos) o aparición de rojez e inflamación dolorosa en la mucosa circundante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las vibraciones del cepillo eléctrico pueden aflojar un implante dental?",
+      "answer": "No. Un implante osteointegrado está fusionado al hueso alveolar y soporta fuerzas masticatorias muy superiores a las microvibraciones de un cepillo eléctrico. Si notas movimiento en la corona tras cepillarte, suele deberse a un aflojamiento del tornillo que une la funda al implante, no del implante en sí."
+    },
+    {
+      "question": "¿Es mejor un cepillo Oral-B o un Philips Sonicare para implantes?",
+      "answer": "Ambos son excelentes y clínicamente seguros para implantes siempre que utilices cabezales suaves y respetes el sensor de presión. Muchas clínicas recomiendan los cabezales redondos pequeños de Oral-B (Gentle Care o Specialised Clean) porque rodean con facilidad pilares unitarios estrechos."
+    },
+    {
+      "question": "¿Qué pasta de dientes es mejor para cepillar coronas e implantes?",
+      "answer": "Elige una pasta fluorada de uso diario con índice de abrasividad bajo (RDA por debajo de 70) y evita pastas blanqueadoras con carbón activado, bicarbonato grueso o sílice altamente abrasiva, ya que pueden rayar el glaseado de la porcelana o el titanio."
+    },
+    {
+      "question": "¿Puedo usar irrigador bucal todos los días si tengo implantes?",
+      "answer": "Sí, el uso diario del irrigador bucal por la noche es uno de los mejores hábitos para prevenir la mucositis periimplantaria, siempre que regules la presión en un nivel medio-bajo (30–50 PSI) y dirijas el chorro en ángulo suave hacia el borde de la encía."
+    }
+  ],
+  "relatedSlugs": [
+    "philips-sonicare-protectiveclean-4300-hx6807-analisis",
+    "oral-b-io-3-vs-oral-b-pro-3-comparativa",
+    "mejores-cepillos-electricos-oral-b-guia-gamas",
+    "mejores-cepillos-electricos-philips-sonicare-guia-gamas"
+  ],
+  "wordCount": 1164,
+  "readTime": "6 min de lectura"
+}

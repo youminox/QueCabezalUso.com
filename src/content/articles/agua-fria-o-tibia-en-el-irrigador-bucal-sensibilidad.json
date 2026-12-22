@@ -1,0 +1,159 @@
+{
+  "id": 82,
+  "slug": "agua-fria-o-tibia-en-el-irrigador-bucal-sensibilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "¿Agua Fría o Tibia en el Irrigador Bucal? Temperatura Ideal",
+  "metaDescription": "Por qué el agua templada (~35 °C) elimina los calambres de sensibilidad dental al irrigar y por qué el agua muy caliente deforma válvulas y juntas.",
+  "primaryKeyword": "agua tibia o fria en irrigador bucal",
+  "secondaryKeywords": [
+    "temperatura agua waterpik",
+    "duele dientes agua fria irrigador",
+    "agua caliente estropea irrigador",
+    "sensibilidad dental irrigador"
+  ],
+  "amazonBrandsModels": [
+    "Waterpik WP-660EU"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Irrigador de sobremesa y portátil",
+    "compatibleHandles": "Waterpik WP-660 / WP-100 / WP-560, Oral-B Oxyjet, Oclean W10",
+    "chargerCode": "N/A (rango térmico seguro: 25 °C – 40 °C)",
+    "bristleType": "Boquillas estándar JT-100E / sensibles PS-100E"
+  },
+  "recommendedProduct": {
+    "badge": "💧 Irrigador con Control de Presión",
+    "title": "Waterpik Aquarius Professional WP-660EU",
+    "subtitle": "Irrigador de sobremesa con 10 niveles de presión (10 a 100 PSI) y depósito de 650 ml ideal para regular chorro suave con agua tibia en dientes sensibles.",
+    "features": [
+      "Rango amplio de 10 a 100 PSI para empezar suavemente si hay sensibilidad",
+      "Depósito amplio de 650 ml con válvula de sellado resistente hasta 40 °C",
+      "Incluye 7 boquillas entre ellas JT-100E, OD-100E y PS-100E periodontal"
+    ],
+    "queryES": "waterpik wp-660eu irrigador bucal",
+    "queryUS": "waterpik wp-660 aquarius water flosser",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal para usar en cualquier irrigador bucal es agua tibia entre 30 °C y 38 °C (templada al tacto, similar a la temperatura corporal). El agua fría del grifo dispara calambres dolorosos en cuellos dentales expuestos y encías inflamadas, mientras que el agua muy caliente por encima de 45 °C puede quemar la mucosa oral y deformar las válvulas de silicona y juntas internas de la bomba.",
+  "sections": [
+    {
+      "heading": "Por qué el agua fría provoca pinchazos agudos al irrigar",
+      "level": 2,
+      "paragraphs": [
+        "Quien prueba un irrigador bucal por primera vez llenando el tanque directamente con agua fría del grifo suele llevarse una sorpresa desagradable: un dolor punzante y eléctrico en molares o incisivos inferiores. Esto ocurre por la teoría hidrodinámica de la sensibilidad dentinaria. El esmalte dental actúa como aislante térmico, pero en la zona cercana a la encía es mucho más fino y, si existe ligera retracción gingival, deja al descubierto túbulos dentinarios microscópicos conectados directamente con el nervio pulpar.",
+        "Al proyectar un chorro pulsátil a 50-80 PSI con agua a 12-16 °C, el cambio brusco de temperatura contrae el fluido dentro de esos túbulos y dispara una señal inmediata de dolor. Al igualar la temperatura del agua con la de la boca (unos 35 °C), el estímulo térmico desaparece y solo sientes el masaje hidráulico del chorro."
+      ],
+      "bullets": [
+        "En invierno, el agua de red puede bajar de los 10 °C en zonas frías, multiplicando la molestia.",
+        "Las encías con gingivitis o recién sometidas a limpieza dental toleran mucho mejor el agua templada.",
+        "El agua tibia también ayuda a disolver ligeramente restos grasos de comida retenidos entre coronas o puentes."
+      ]
+    },
+    {
+      "heading": "El peligro oculto del agua demasiado caliente para el irrigador",
+      "level": 2,
+      "paragraphs": [
+        "Si el agua fría duele, el extremo opuesto tampoco es inocuo. Fabricantes como Waterpik u Oral-B especifican en sus manuales técnicos que la temperatura máxima del líquido no debe superar los 40 °C (en algunos modelos portátiles el límite estricto es 40-45 °C).",
+        "El interior de la bomba de un irrigador alberga piezas críticas de elastómero y polímeros ligeros: la válvula antirretorno naranja del depósito, los retenes del pistón, la membrana de bombeo y el tubo flexible hacia el mango. Someter estos componentes a agua casi hirviendo de forma diaria acelera la pérdida de elasticidad de la silicona, provoca fugas por la base del depósito y puede deformar la carcasa interna de plástico ABS."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Comprueba siempre la temperatura con el dorso de la muñeca o los dedos antes de encajar el depósito: si la notas caliente, está demasiado alta. Debe sentirse neutra o suavemente tibia."
+      }
+    },
+    {
+      "heading": "Tabla de temperaturas recomendadas según tu caso clínico",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar unos grados arriba o abajo marca la diferencia entre abandonar el irrigador en un cajón o convertirlo en un hábito cómodo cada noche."
+      ],
+      "table": {
+        "caption": "Guía térmica para el depósito del irrigador bucal",
+        "headers": [
+          "Rango de temperatura",
+          "Sensación al tacto",
+          "Efecto en dientes y equipo"
+        ],
+        "rows": [
+          [
+            "Menos de 18 °C (fría)",
+            "Fresca o fría del grifo",
+            "Provoca calambres en cuellos expuestos y empastes metálicos"
+          ],
+          [
+            "30 °C – 38 °C (tibia ideal)",
+            "Templada, cercana a temperatura corporal",
+            "Cero choque térmico, máxima comodidad y segura para la bomba"
+          ],
+          [
+            "40 °C – 45 °C (límite superior)",
+            "Caliente pero soportable en piel",
+            "Riesgo leve para encías sensibles; límite máximo del fabricante"
+          ],
+          [
+            "Más de 50 °C (muy caliente)",
+            "Quema al mantener el dedo",
+            "Riesgo de quemadura en mucosa y deformación de juntas y manguera"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo preparar el agua tibia sin esperar a que salga caliente del grifo",
+      "level": 2,
+      "paragraphs": [
+        "En muchos baños, abrir el grifo de agua caliente tarda medio minuto en calentar la tubería y desperdicia varios litros de agua cada noche. Existen dos trucos sencillos para tener el depósito a 35 °C en segundos.",
+        "El primero consiste en llenar tres cuartas partes del depósito con agua del tiempo o fría y completar el último cuarto con agua recién templada de un hervidor (nunca hirviendo directamente dentro del plástico del tanque). El segundo, muy habitual en portátiles de 200-300 ml, es llenar el tanque con agua del grifo y mezclarlo con un chorro pequeño de agua caliente ya disponible si tu termo es instantáneo, agitando suavemente antes de encender."
+      ]
+    },
+    {
+      "heading": "Temperatura y colutorios o aditivos en el depósito",
+      "level": 2,
+      "paragraphs": [
+        "Si añades un tapón de enjuague bucal sin alcohol o clorhexidina prescrita por tu dentista al depósito, la regla térmica sigue siendo la misma: agua tibia a unos 35 °C. No calientes el colutorio en el microondas ni uses agua muy caliente para diluir sal marina, ya que algunos principios activos antisépticos (como la clorhexidina o ciertos aceites esenciales) pueden degradarse o resultar más irritantes para las papilas gustativas y el paladar.",
+        "Recuerda que, uses agua fría o tibia, tras emplear cualquier solución distinta al agua pura debes pasar un tanque corto de agua tibia limpia para enjuagar la bomba y evitar que los residuos cristalicen dentro de la boquilla."
+      ],
+      "bullets": [
+        "Empieza siempre por un nivel de presión bajo (nivel 2 o 3 de 10, unos 25-35 PSI) si tienes sensibilidad reciente.",
+        "Apunta el chorro a la línea de la encía en ángulo de 90°, sin proyectarlo directamente sobre una carie abierta o un cuello muy retraído.",
+        "Combina agua tibia con boquillas de punta blanda o flujo suavizado si estás en postoperatorio periodontal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua tibia limpia mejor que el agua fría en el irrigador?",
+      "answer": "La eficacia mecánica contra la placa depende de la presión en PSI y de la pulsación del chorro, no del calor. Sin embargo, el agua tibia permite tolerar mejor presiones adecuadas (50-70 PSI) sin encogerte por el dolor y ayuda a arrastrar mejor restos grasos de comida."
+    },
+    {
+      "question": "¿Puedo usar agua caliente del grifo directamente en mi Waterpik?",
+      "answer": "Solo si la regulas para que salga templada (entre 30 °C y 38 °C). Si la caldera o termo entrega agua por encima de 45-50 °C y la viertes sin mezclar con fría, acabarás dañando las juntas de silicona y la válvula del depósito."
+    },
+    {
+      "question": "¿Por qué me siguen doliendo los dientes aunque use agua tibia?",
+      "answer": "Si ya usas agua a ~35 °C y sigue doliendo, la causa es mecánica, no térmica: probablemente tienes la presión demasiado alta para tus encías o estás enfocando el chorro sobre una zona con recesión gingival, fisura o caries. Baja a nivel 2-3 y consulta a tu dentista."
+    },
+    {
+      "question": "¿Se puede usar agua destilada o embotellada tibia si el agua del grifo tiene mucha cal?",
+      "answer": "Sí, es una práctica excelente en zonas con agua muy dura. Usar agua embotellada de mineralización débil templada protege la bomba de incrustaciones calcáreas y alarga la vida útil de las boquillas."
+    }
+  ],
+  "relatedSlugs": [
+    "que-nivel-de-presion-psi-usar-en-el-irrigador-bucal",
+    "como-usar-irrigador-bucal-sin-salpicar-el-espejo",
+    "cada-cuanto-cambiar-boquillas-irrigador-bucal",
+    "por-que-mi-irrigador-enciende-pero-no-saca-agua-solucion"
+  ],
+  "wordCount": 1178,
+  "readTime": "6 min de lectura"
+}

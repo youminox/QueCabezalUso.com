@@ -1,0 +1,156 @@
+{
+  "id": 57,
+  "slug": "indice-rda-pasta-de-dientes-para-cepillo-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Qué Índice de Abrasividad RDA Debe Tener tu Pasta con Eléctrico",
+  "metaDescription": "Tabla de valores RDA (0 a 250), por qué el cepillo eléctrico multiplica la fricción y por qué conviene evitar pastas de carbón activado o muy abrasivas.",
+  "primaryKeyword": "indice rda pasta dientes cepillo electrico",
+  "secondaryKeywords": [
+    "abrasividad pastas dentales tabla rda",
+    "pasta carbon activado cepillo electrico",
+    "rda bajo esmalte sensible",
+    "desgaste dental pasta blanqueadora"
+  ],
+  "amazonBrandsModels": [
+    "Sensodyne Repair & Protect",
+    "Elmex Sensitive Professional"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Escala ADA / ISO 11609 (RDA 0–250)",
+    "compatibleHandles": "Cepillos oscilantes-rotatorios y sónicos",
+    "chargerCode": "RDA recomendado: 30–70 con eléctrico",
+    "bristleType": "Combinar con filamentos suaves (EB60 / HX9054)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Baja Abrasividad Segura",
+    "title": "Sensodyne Repair & Protect Pasta Dentífrica con Flúor",
+    "subtitle": "Fórmula con NovaMin y baja abrasividad diseñada para proteger la dentina expuesta y el esmalte frente a la fricción del cepillado eléctrico diario.",
+    "features": [
+      "Abrasividad controlada ideal para uso con cepillo oscilante o sónico",
+      "1450 ppm de flúor para remineralización diaria del esmalte",
+      "Alivia la sensibilidad térmica formando una capa protectora"
+    ],
+    "queryES": "sensodyne repair and protect pasta dientes",
+    "queryUS": "sensodyne repair and protect toothpaste",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si usas cepillo eléctrico, lo ideal es elegir una pasta dentífrica con un índice de abrasividad RDA entre 30 y 70 (abrasividad baja). Aunque la norma ISO 11609 fija el límite legal seguro en 250, la alta velocidad de oscilación o vibración sónica (hasta 62.000 movimientos/min) multiplica la fricción mecánica sobre el esmalte y el cuello gingival respecto al cepillado manual.",
+  "sections": [
+    {
+      "heading": "Qué mide exactamente el índice RDA (Relative Dentin Abrasivity)",
+      "level": 2,
+      "paragraphs": [
+        "El índice RDA —Abrasividad Relativa de la Dentina, estandarizado bajo la norma ISO 11609 y supervisado por la Asociación Dental Americana (ADA)— cuantifica cuánto tejido dentinario desgasta una pasta dentífrica bajo condiciones de laboratorio controladas. Cuanto más alto es el número (en una escala de 0 a 250), mayor es la capacidad de los abrasivos de la pasta (como sílice hidratada, carbonato cálcico o alúmina) para pulir manchas superficiales, pero también mayor es el desgaste acumulativo.",
+        "La dentina es mucho más blanda que el esmalte: su dureza en la escala de Mohs ronda el 2,5 frente al 5 del esmalte sano. Cuando existe retracción de encías —algo habitual a partir de los 30 años o por cepillado agresivo—, la raíz queda expuesta y una pasta con RDA alto excava literalmente surcos en forma de cuña (lesiones cervicales no cariosas) en la base del diente."
+      ]
+    },
+    {
+      "heading": "Por qué el cepillo eléctrico cambia las reglas del desgaste",
+      "level": 2,
+      "paragraphs": [
+        "En un estudio clínico habitual, una persona con cepillo manual realiza entre 200 y 300 pasadas por minuto con presión irregular. En cambio, un cepillo eléctrico Oral-B con cabezal rotatorio realiza unas 8.800 oscilaciones y hasta 40.000 pulsaciones por minuto, mientras que un Philips Sonicare alcanza los 62.000 movimientos de cerdas por minuto.",
+        "Esa energía mecánica ya desprende el biofilm y las manchas blandas con enorme eficacia incluso usando poca pasta. Si añades una pasta blanqueadora muy abrasiva (RDA 120–200) y además presionas con fuerza, sumas dos factores erosivos que adelgazan el esmalte translúcido y dejan traslucir el tono amarillento natural de la dentina subyacente."
+      ],
+      "bullets": [
+        "Usa solo una cantidad del tamaño de un guisante: más pasta no limpia mejor, solo genera exceso de espuma y abrasión innecesaria.",
+        "Si tu cepillo tiene sensor de presión (Oral-B Pro 3, Smart, iO o Sonicare ProtectiveClean), respeta siempre el aviso luminoso rojo/ámbar.",
+        "Combina pastas de RDA bajo con cabezales ultrasuaves como Oral-B Sensi UltraThin (EB60) o Philips Sonicare G3 Premium Gum Care (HX9054) si tienes encías retraídas."
+      ]
+    },
+    {
+      "heading": "Tabla de referencia de valores RDA según tipo de pasta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los fabricantes no siempre imprimen el número RDA exacto en la caja comercial en Europa, las fichas técnicas odontológicas permiten clasificar las fórmulas en cuatro grandes tramos según su potencial abrasivo."
+      ],
+      "table": {
+        "caption": "Clasificación de abrasividad RDA y recomendación con cepillo eléctrico",
+        "headers": [
+          "Rango RDA",
+          "Nivel de abrasividad",
+          "Ejemplos habituales",
+          "Uso con cepillo eléctrico"
+        ],
+        "rows": [
+          [
+            "0 – 70",
+            "Baja",
+            "Elmex Sensitive, Sensodyne Repair & Protect, pastas infantiles",
+            "Óptimo para uso diario (mañana y noche)"
+          ],
+          [
+            "71 – 100",
+            "Media",
+            "Pastas anticaries estándar con flúor de supermercado",
+            "Seguro si el esmalte está sano y no hay retracción"
+          ],
+          [
+            "101 – 150",
+            "Alta",
+            "Pastas blanqueadoras de uso diario, control de sarro intenso",
+            "Limitar a 2-3 veces por semana o alternar"
+          ],
+          [
+            "151 – 250",
+            "Muy alta (límite legal)",
+            "Pastas para fumadores, polvos y pastas de carbón activado",
+            "Desaconsejado con cepillo eléctrico por riesgo de desgaste"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El problema de las pastas de carbón activado con cabezales eléctricos",
+      "level": 2,
+      "paragraphs": [
+        "Las pastas negras de carbón activado se promocionan como blanqueadores naturales rápidos, pero presentan dos inconvenientes serios cuando se combinan con un cepillo eléctrico. Primero, muchas carecen de flúor (o el carbón poroso adsorbe el flúor disponible reduciendo su efecto anticaries). Segundo, las partículas irregulares de carbón producen una microabrasión agresiva que raya el esmalte a nivel microscópico.",
+        "Paradójicamente, al volver más rugosa la superficie del diente, el café, el té y el vino se adhieren con mayor facilidad semanas después, obligando al usuario a frotar aún más. Además, el pigmento negro tiñe de forma permanente los filamentos claros y la goma del cabezal."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si acabas de tomar café, vino o cítricos (pH ácido), espera al menos 30 minutos antes de cepillarte con cepillo eléctrico. El ácido reblandece temporalmente los cristales de hidroxiapatita del esmalte y el cepillado inmediato multiplica el desgaste hasta 5 veces."
+      }
+    },
+    {
+      "heading": "Qué buscar en la etiqueta si el fabricante no indica el RDA",
+      "level": 2,
+      "paragraphs": [
+        "Ante la ausencia del dato numérico en la caja, revisa el orden de los ingredientes (INCI): las pastas suaves suelen emplear Hydrated Silica (sílice hidratada) de grano fino o calcio carbonatado en baja proporción junto a agentes desensibilizantes como nitrato potásico, arginina o fluoruro de estaño. Evita fórmulas que incluyan polvo de carbón, bicarbonato grueso sin tamponar o alúmina en los primeros puestos si tu prioridad es conservar el esmalte íntegro a largo plazo.",
+        "También conviene vigilar la combinación de pasta y dureza del cabezal. Muchos usuarios notan sensibilidad en los cuellos dentales tras cambiar a un cepillo eléctrico, y culpan al motor cuando el verdadero problema es sumar un cabezal de filamentos medios o duros (como un Oral-B Precision Clean antiguo o un CrossAction usado con demasiada presión) a una pasta blanqueadora de RDA superior a 120. Cambiar a un cabezal suave (EB60 Sensi UltraThin o Philips HX9054) junto a una pasta de RDA bajo resuelve la mayoría de las molestias en dos semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las marcas no ponen el número RDA en el tubo de pasta?",
+      "answer": "La normativa europea y estadounidense solo exige que el producto no supere el umbral máximo de 250 RDA para considerarse seguro, pero no obliga a imprimir el valor exacto en el envase. Muchas marcas farmacéuticas (Elmex, Sensodyne, Lacer, Vitis) sí facilitan el dato en sus fichas para dentistas."
+    },
+    {
+      "question": "¿Una pasta con RDA bajo limpia peor la placa bacteriana?",
+      "answer": "No. La placa bacteriana (biofilm blando) se elimina mediante el barrido mecánico de los filamentos del cepillo y la acción tensioactiva de la pasta, no por raspado abrasivo. El RDA alto solo sirve para arrancar manchas extrínsecas adheridas, a costa de pulir también esmalte sano."
+    },
+    {
+      "question": "¿Qué cantidad de flúor debe tener la pasta para compensar el desgaste?",
+      "answer": "Para adultos, la odontología basada en evidencia recomienda entre 1.450 y 1.500 ppm (partes por millón) de flúor (como fluoruro sódico o fluoruro de estaño) para favorecer la remineralización constante del esmalte tras el cepillado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cepillos-interdentales-tepe-interprox-calibres-iso",
+    "orden-exacto-rutina-higiene-dental-nocturna-fluor",
+    "codigo-colores-iso-16409-cepillos-interdentales-medir-espacio",
+    "como-limpiar-ferula-descarga-o-alineadores-sin-rayarlos"
+  ],
+  "wordCount": 1130,
+  "readTime": "6 min de lectura"
+}

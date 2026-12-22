@@ -1,0 +1,212 @@
+{
+  "id": 275,
+  "slug": "oral-b-crossaction-vs-sensi-ultrathin",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cabezales-oral-b",
+  "title": "Oral-B CrossAction vs Sensi UltraThin (Sensitive Clean): Duelo",
+  "metaDescription": "Comparamos CrossAction EB50 frente a Sensitive Clean EB60 en eficacia antiplaca, cuidado gingival y desgaste para saber cuál conviene a tu sensibilidad dental.",
+  "primaryKeyword": "oral b crossaction vs sensi ultrathin",
+  "secondaryKeywords": [
+    "eb50 vs eb60",
+    "crossaction o sensitive clean",
+    "cabezal suave o normal oral b",
+    "encias sensibles crossaction"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50",
+    "Oral-B Sensitive Clean EB60",
+    "Oral-B Precision Clean EB20"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Anclaje rotatorio estándar Oral-B (NO iO)",
+    "compatibleHandles": "Vitality, Pro, Smart, Genius (Type 3756/3757/3767)",
+    "chargerCode": "No aplica (cabezales de recambio)",
+    "bristleType": "CrissCross firme 16° (EB50) vs Ultrafina + X (EB60)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Mejor para Encías Delicadas",
+    "title": "Oral-B Sensitive Clean (EB60 / ex Sensi UltraThin) Pack Original",
+    "subtitle": "Cerdas ultrafinas combinadas con filamentos en forma de X para limpiar sin sangrado ni molestias en cuellos sensibles o implantes.",
+    "features": [
+      "Pétalo exterior de filamentos ultrafinos de 0,01 mm",
+      "Núcleo central con cerdas en X para mantener arrastre antiplaca",
+      "Indicador CleanMaximiser de cambio de color al desgastarse"
+    ],
+    "queryES": "Oral-B Sensitive Clean EB60 recambios originales",
+    "queryUS": "Oral-B Sensitive Gum Care EB60 brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige Oral-B CrossAction (EB50) si tienes encías sanas y buscas la máxima potencia antiplaca y desincrustación de manchas gracias a sus cerdas inclinadas a 16°. Opta por Oral-B Sensitive Clean / Sensi UltraThin (EB60) si sufres sensibilidad al frío, encías retraídas, sangrado o llevas implantes dentales, ya que sus filamentos ultrafinos limpian sin traumatizar el margen gingival.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Oral-B CrossAction EB50 vs Sensitive Clean EB60",
+    "headers": [
+      "Modelo",
+      "Tipo de filamento",
+      "Punto fuerte",
+      "Perfil ideal",
+      "Gama"
+    ],
+    "rows": [
+      [
+        "Oral-B CrossAction (EB50)",
+        "Cerdas estándar inclinadas 16°",
+        "Máxima eficacia mecánica y durabilidad de forma",
+        "Encías sanas, tendencia a sarro o manchas de café",
+        "Referencia diaria"
+      ],
+      [
+        "Oral-B Sensitive Clean (EB60)",
+        "Ultrafinas (0,01 mm) + núcleo en X",
+        "Suavidad extrema en margen gingival sin perder limpieza",
+        "Encías sensibles, recesión gingival, implantes o posoperatorio",
+        "Cuidado gingival"
+      ],
+      [
+        "Oral-B Precision Clean (EB20)",
+        "Cerdas rectas de dureza media",
+        "Precio económico en multipacks",
+        "Uso general estándar sin necesidades específicas",
+        "Básica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oral-B Sensitive Clean (EB60 / Sensi UltraThin)",
+      "badge": "Mejor Cuidado Gingival",
+      "bestFor": "Usuarios con sensibilidad dental, encías inflamadas, retracción o implantes",
+      "compatibility": "Compatible con todos los cepillos Oral-B oscilantes-rotatorios (Vitality, Pro, Smart, Genius). No compatible con iO ni Pulsonic",
+      "priceRange": "17–25 € (pack 4 uds) / 20–28 $",
+      "keySpecs": [
+        "Filamentos exteriores ultrafinos de 0,01 mm en diseño de pétalo",
+        "Cerdas centrales en forma de X con mayor superficie de contacto",
+        "Cabezal redondo compacto de baja rigidez lateral",
+        "Fibras indicadoras CleanMaximiser"
+      ],
+      "pros": [
+        "Reduce drásticamente el sangrado y la molestia al rozar la encía",
+        "Seguro para cuellos dentales con dentina expuesta",
+        "Mucha mejor limpieza que la antigua generación Sensitive (EB17)"
+      ],
+      "cons": [
+        "Los filamentos ultrafinos se deforman antes si aprietas demasiado",
+        "Menor capacidad de pulido frente a manchas extrínsecas intensas"
+      ],
+      "analysis": "Oral-B renombró el clásico Sensi UltraThin como Sensitive Clean (código EB60) al actualizarlo con cerdas en forma de X en el centro y tecnología CleanMaximiser, manteniendo su rasgo distintivo: una corona exterior de filamentos cónicos ultrafinos de 0,01 mm. Esa combinación resuelve el problema clásico de los cabezales suaves antiguos (como el EB17), que acariciaban la encía pero dejaban restos de placa blanda en la cara vestibular. Al usar el EB60 en un mango Pro 3 o Smart con el modo sensible activado, la sensación sobre los cuellos dentales descubiertos es casi sedosa, sin perder la capacidad de barrer el surco gingival. Su único punto débil aparece si el usuario aplica fuerza excesiva: los filamentos finos acusan antes la fatiga mecánica y pueden abrirse a las 8–10 semanas.",
+      "queryES": "Oral-B Sensitive Clean EB60 Sensi UltraThin",
+      "queryUS": "Oral-B Sensitive Clean EB60 Sensi UltraThin"
+    },
+    {
+      "name": "Oral-B CrossAction (EB50)",
+      "badge": "Máxima Eficacia Antiplaca",
+      "bestFor": "Adultos sin sensibilidad que priorizan la limpieza profunda y la duración del cabezal",
+      "compatibility": "Compatible con todos los cepillos Oral-B oscilantes-rotatorios (Vitality, Pro, Smart, Genius). No compatible con iO ni Pulsonic",
+      "priceRange": "18–26 € (pack 4–6 uds) / 22–30 $",
+      "keySpecs": [
+        "Mechones dispuestos en ángulo de 16 grados (CrissCross)",
+        "Filamentos de calibre estándar con puntas redondeadas",
+        "Tecnología CleanMaximiser verde a amarillo",
+        "Anillo inferior de color intercambiable"
+      ],
+      "pros": [
+        "Barrido mecánico superior en espacios interproximales",
+        "Aguanta 3 meses completos manteniendo firmeza estructural",
+        "Más eficaz eliminando pigmentaciones de té, café o tabaco"
+      ],
+      "cons": [
+        "Puede resultar demasiado intenso en encías recién inflamadas o con recesión",
+        "En mangos Vitality sin sensor de presión exige vigilar no apretar"
+      ],
+      "analysis": "El Oral-B CrossAction (EB50) representa la apuesta opuesta: firmeza controlada y geometría angular agresiva contra la placa. Sus mechones cruzados a 16 grados levantan y desprenden el biofilm adherido en la línea de la encía con notable rapidez, siendo el favorito de quienes acumulan sarro lingual con facilidad. Frente al EB60, la diferencia al tacto es inmediata: el CrossAction transmite una vibración más seca y firme sobre el esmalte. Si tus encías están sanas, esa firmeza se traduce en una sensación de pulido profesional tras cada cepillado; si tienes sensibilidad al frío o mucositis alrededor de un implante, esa misma energía puede irritar el tejido blando.",
+      "queryES": "Oral-B CrossAction EB50 cabezales",
+      "queryUS": "Oral-B CrossAction EB50 brush heads"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sensi UltraThin vs Sensitive Clean: aclarando el cambio de nombre de Oral-B",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar en Amazon es habitual encontrar anuncios con el nombre Sensi UltraThin junto a cajas nuevas etiquetadas como Sensitive Clean. No se trata de dos líneas incompatibles: Oral-B unificó la nomenclatura bajo la etiqueta Sensitive Clean (código de molde EB60) al introducir las cerdas centrales en forma de X y los filamentos indicadores CleanMaximiser.",
+        "Ambos modelos mantienen el mismo diámetro de cabeza redonda, la misma altura de mechón y la suavidad de 0,01 mm en el perímetro exterior, por lo que puedes comprar cualquiera de los dos packs con la seguridad de obtener la misma experiencia en boca."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Si encuentras un blíster muy antiguo etiquetado simplemente como 'Sensitive' (código EB17) sin 'UltraThin' ni 'Clean', evítalo: es la generación previa, más blanda y con menor densidad de cerdas."
+      }
+    },
+    {
+      "heading": "Impacto en el esmalte, cuellos sensibles y encías retraídas",
+      "level": 2,
+      "paragraphs": [
+        "La recesión gingival deja al descubierto el cemento radicular y la dentina cervical, dos tejidos muchísimo más blandos que el esmalte de la corona dental. Cuando se cepilla esa zona con cerdas estándar firmes o con demasiada presión, se producen con el tiempo abrasiones en forma de cuña conocidas como lesiones cervicales no cariosas.",
+        "Aquí es donde el EB60 Sensitive Clean marca una diferencia clínica real frente al EB50 CrossAction: el grosor reducido de sus puntas se flexiona ante la mínima resistencia, evitando el efecto de limado sobre la raíz expuesta mientras sigue limpiando el margen entre diente y encía."
+      ],
+      "bullets": [
+        "Si sientes pinchazos al cepillar los caninos o premolares superiores, cambia al EB60 durante al menos dos ciclos de 3 meses.",
+        "Combina el cabezal Sensitive Clean con una pasta de dientes desensibilizante de bajo RDA (nitrato potásico o arginina).",
+        "Activa el modo 'Sensible' o 'Cuidado de encías' si tu mango Oral-B Pro 3, Smart o Genius dispone de él."
+      ]
+    },
+    {
+      "heading": "Estrategia híbrida: alternar CrossAction por la noche y Sensitive Clean por la mañana",
+      "level": 2,
+      "paragraphs": [
+        "No tienes por qué casarte con un único cabezal todo el año. Muchos pacientes con sensibilidad localizada o implantes en un solo cuadrante utilizan el anillo de color de la base para identificar dos cabezales distintos en el mismo soporte.",
+        "Por ejemplo, puedes emplear el Sensitive Clean (EB60) en el cepillado matutino —más rápido y cuando la encía suele estar más reactiva— y reservar el CrossAction (EB50) tres o cuatro noches por semana para una limpieza profunda de la cara lingual de los molares, siempre sin apretar el mango."
+      ]
+    },
+    {
+      "heading": "Duración real y señal de reemplazo en ambos modelos",
+      "level": 2,
+      "paragraphs": [
+        "La recomendación estándar sigue siendo sustituir el cabezal cada 3 meses (90 días). Sin embargo, en la práctica el CrossAction EB50 aguanta con facilidad esas 12 semanas gracias al mayor diámetro de cada filamento, mientras que el Sensitive Clean EB60 suele mostrar signos de apertura en el pétalo exterior alrededor de la semana 8 o 9 si el usuario no tiene sensor de presión en su mango.",
+        "En cuanto las puntas se abran hacia los lados y dejen de envolver el diente en vertical, el cabezal pierde eficacia de barrido y empieza a raspar la encía con los flancos del plástico y las fibras dobladas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: cómo decidir entre EB50 y EB60 sin equivocarte",
+    "paragraphs": [
+      "Hazte primero una pregunta sencilla: ¿te sangran las encías al cepillarte o notas calambre al beber agua fría? Si la respuesta es afirmativa, empieza directamente con el Oral-B Sensitive Clean (EB60). Una vez que la inflamación gingival remita tras varias semanas de higiene correcta y uso de seda o interdentales, podrás valorar si necesitas volver al CrossAction.",
+      "Comprueba también qué mango utilizas. En cepillos básicos como el Oral-B Vitality 100, que carecen de sensor de presión Luminoso, es muy fácil apretar de más; en esos mangos, el EB60 aporta un colchón de seguridad adicional para no dañar la encía.",
+      "Por último, verifica la compatibilidad: ambos recambios funcionan en toda la familia clásica rotatoria de Oral-B (Vitality, Pro 1, Pro 2, Pro 3, Smart, Genius), pero no son compatibles con los cepillos Oral-B iO ni con los sónicos Pulsonic."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El cabezal Sensitive Clean EB60 limpia igual de bien que el CrossAction EB50?",
+      "answer": "Elimina muy bien la placa bacteriana blanda diaria gracias a sus cerdas centrales en forma de X, aunque el CrossAction EB50 sigue siendo algo superior retirando manchas superficiales y placa en dientes muy apiñados."
+    },
+    {
+      "question": "¿Son lo mismo Oral-B Sensi UltraThin y Sensitive Clean?",
+      "answer": "Sí, en esencia pertenecen a la misma gama. Oral-B actualizó el nombre comercial de Sensi UltraThin a Sensitive Clean (EB60) añadiendo filamentos en X en el centro y el indicador de desgaste CleanMaximiser."
+    },
+    {
+      "question": "¿Qué cabezal es mejor si llevo implantes dentales o coronas?",
+      "answer": "El Sensitive Clean (EB60) es la opción más recomendable para implantes, coronas y carillas porque sus filamentos ultrafinos limpian la unión entre la prótesis y la encía sin riesgo de microabrasiones en el tejido periimplantario."
+    },
+    {
+      "question": "¿Puedo usar estos cabezales en un cepillo Oral-B Pro 3 3000?",
+      "answer": "Sí. Tanto el CrossAction EB50 como el Sensitive Clean EB60 son 100 % compatibles con el Oral-B Pro 3 3000 y aprovechan perfectamente su sensor de presión luminoso de 360 grados."
+    }
+  ],
+  "relatedSlugs": [
+    "compatibilidad-cabezales-oral-b-advance-power-pilas",
+    "cuanto-dura-un-cabezal-oral-b-en-realidad-desgaste",
+    "que-cabezal-oral-b-es-mejor-para-implantes-y-coronas",
+    "como-guardar-y-secar-cabezales-oral-b-en-bano-humedo"
+  ],
+  "wordCount": 1521,
+  "readTime": "8 min de lectura"
+}

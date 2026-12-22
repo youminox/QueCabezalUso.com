@@ -1,0 +1,166 @@
+{
+  "id": 208,
+  "slug": "como-elegir-irrigador-bucal-por-capacidad-deposito-ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Cuántos Mililitros (ml) Necesita tu Irrigador para Una Boca Completa",
+  "metaDescription": "Calculamos cuántos segundos reales de irrigación dan depósitos de 150 ml, 200 ml, 300 ml y 650 ml para que sepas si tendrás que rellenar a mitad.",
+  "primaryKeyword": "cuantos ml debe tener un irrigador bucal",
+  "secondaryKeywords": [
+    "deposito 150 ml vs 300 ml",
+    "tiempo irrigacion 60 segundos",
+    "capacidad tanque waterpik",
+    "irrigador sin rellenar"
+  ],
+  "amazonBrandsModels": [
+    "Bitvae C2",
+    "Waterpik WP-660EU"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Depósito portátil vs Sobremesa",
+    "compatibleHandles": "Waterpik WP-660 / WP-560 / Bitvae C2",
+    "chargerCode": "Red 220V o USB-C",
+    "bristleType": "Caudal aprox. 250–350 ml/min"
+  },
+  "recommendedProduct": {
+    "badge": "💧 Autonomía Sin Rellenar",
+    "title": "Waterpik Ultra Professional WP-660EU (Depósito de 650 ml)",
+    "subtitle": "Irrigador de sobremesa con tanque de 650 ml que ofrece más de 90 segundos de chorro continuo a máxima presión para toda la boca sin pausas.",
+    "features": [
+      "Depósito de 650 ml válido para una limpieza completa en implantes o brackets",
+      "10 niveles de presión regulables de 10 a 100 PSI",
+      "Incluye boquillas estándar JT-100E, ortodóntica OD-100E y placa PS-100E"
+    ],
+    "queryES": "Waterpik Ultra Professional WP-660EU",
+    "queryUS": "Waterpik Aquarius WP-660 water flosser",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una boca completa siguiendo la técnica recomendada (unos 60 segundos de chorro continuo), necesitas un depósito mínimo de 300 ml si buscas no rellenar a mitad. Los irrigadores portátiles de 150 a 200 ml se vacían en apenas 30 a 40 segundos a presión media-alta, obligando a recargar agua una vez. Para ortodoncia, puentes o implantes (90 segundos), solo los de sobremesa de 600–650 ml como el Waterpik WP-660EU evitan pausas.",
+  "sections": [
+    {
+      "heading": "La matemática real del caudal: cuántos segundos dura cada depósito",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad en mililitros de un irrigador bucal no dice nada por sí sola si no la cruzas con el caudal de su bomba. Un irrigador estándar trabajando a presión media-alta (entre 60 y 85 PSI) expulsa aproximadamente entre 300 y 360 mililitros de agua por minuto, es decir, unos 5 a 6 ml por segundo.",
+        "Esto explica la frustración habitual de quienes compran un modelo portátil compacto de 150 ml pensando que será suficiente: al pulsar el botón, el tanque se vacía en apenas 25 o 30 segundos. Para recorrer la cara externa e interna de ambas arcadas deteniéndose un segundo en cada espacio interdental hacen falta entre 55 y 65 segundos reales de flujo."
+      ],
+      "table": {
+        "caption": "Duración real estimada según capacidad del depósito (a presión media-alta)",
+        "headers": [
+          "Capacidad del tanque",
+          "Tipo de irrigador habitual",
+          "Tiempo real de chorro",
+          "¿Requiere rellenar?"
+        ],
+        "rows": [
+          [
+            "130 – 150 ml",
+            "Ultracompacto de viaje (telescópico)",
+            "25 – 32 segundos",
+            "Sí (1 o 2 veces por sesión)"
+          ],
+          [
+            "200 – 210 ml",
+            "Portátil clásico (ej. Waterpik WP-560)",
+            "40 – 45 segundos",
+            "Sí, salvo que vayas muy rápido"
+          ],
+          [
+            "300 ml",
+            "Portátil gran capacidad (ej. Bitvae C2)",
+            "58 – 65 segundos",
+            "No en boca estándar (justo en brackets)"
+          ],
+          [
+            "600 – 650 ml",
+            "Sobremesa estándar (ej. Waterpik WP-660)",
+            "90 – 110 segundos",
+            "Nunca (sobra para ortodoncia o dos pasadas)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Depósitos de 150–200 ml: cuándo tienen sentido y cuándo desesperan",
+      "level": 2,
+      "paragraphs": [
+        "Los depósitos pequeños de 150 a 200 ml nacen con un objetivo claro: reducir peso en la muñeca y caber en un neceser de viaje. Un irrigador con 300 ml de agua pesa casi medio kilo en la mano, mientras que un modelo de 150 ml resulta mucho más manejable para niños o personas con poca fuerza en la muñeca.",
+        "El problema surge si lo usas como irrigador principal en casa. Tener que abrir el tapón, volver a llenar bajo el grifo con agua tibia y retomar el recorrido a mitad de la arcada inferior rompe el hábito. Al cabo de dos semanas, muchos usuarios terminan haciendo pasadas de 30 segundos demasiado rápidas y dejando placa atrás en los molares posteriores."
+      ],
+      "bullets": [
+        "Adecuado si viajas con frecuencia y priorizas tamaño compacto sobre comodidad.",
+        "Recomendable si solo irrigas una zona concreta (por ejemplo, un puente o un implante unitario tras el hilo dental).",
+        "Poco práctico si llevas ortodoncia fija o enfermedad periodontal que exige irrigación pausada."
+      ]
+    },
+    {
+      "heading": "El punto dulce portátil: depósitos de 300 ml",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes enchufe cerca del lavabo o no quieres ocupar espacio fijo en la encimera, el estándar mínimo recomendable para uso diario es un portátil con depósito de 300 ml, como el Bitvae C2 o el Waterpik Ion portátil en gamas equivalentes.",
+        "Con 300 ml dispones de unos 60 segundos ininterrumpidos a presión media. Eso permite dividir la boca en los cuatro cuadrantes clásicos dedicando 15 segundos a cada uno sin apagar el motor. Como contrapartida, recuerda que la ergonomía cambia: sujeta el cuerpo con firmeza al inicio porque el peso completo del agua está en el mango."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Si tu irrigador portátil tiene 200 o 300 ml y notas que no llegas al final, utiliza el botón de pausa en el mango mientras cambias de la arcada superior a la inferior para no desperdiciar agua en el lavabo."
+      }
+    },
+    {
+      "heading": "Sobremesa de 600–650 ml: imprescindibles para brackets, implantes y puentes",
+      "level": 2,
+      "paragraphs": [
+        "Quienes llevan brackets metálicos o de zafiro, retenedores linguales fijos o varios implantes dentales necesitan más tiempo por diente. La boquilla ortodóntica OD-100E incorpora un pequeño cepillo en la punta que requiere rodear cada bracket durante dos o tres segundos, elevando el tiempo total de sesión a 90 segundos.",
+        "En estos casos, un irrigador de sobremesa con tanque de 600 a 650 ml (como el Waterpik WP-660EU o WP-100) ofrece una experiencia muy superior: el mango pesa menos de 100 gramos porque el agua se queda en la base, dispones de 90 segundos largos de autonomía continua y puedes trabajar con boquillas de alto flujo sin interrupciones."
+      ]
+    },
+    {
+      "heading": "Tres errores al dimensionar el depósito (y cómo evitar desperdiciar agua)",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es encender el irrigador antes de introducir la boquilla en la boca: en apenas tres segundos de ajuste frente al espejo ya has perdido 20 ml de un depósito pequeño. Introduce siempre la punta primero, inclínate sobre el lavabo, cierra ligeramente los labios para evitar salpicaduras y acciona el interruptor.",
+        "También es habitual elegir la presión máxima (90–100 PSI) pensando que limpia mejor. Además de poder irritar encías sensibles, disparar al máximo multiplica el consumo de agua por segundo y vacía un depósito de 200 ml en menos de 35 segundos. Trabajar entre 50 y 75 PSI ofrece el mejor equilibrio entre eficacia de arrastre y autonomía del tanque."
+      ],
+      "bullets": [
+        "Error 1: Encender el motor fuera de la boca y perder los primeros 20–30 ml.",
+        "Error 2: Usar boquillas de chorro ancho o cepillo a máxima presión con tanque de 150 ml.",
+        "Error 3: Comprar un portátil de 300 ml para compartir en pareja sin considerar que requiere rellenarse entre usuario y usuario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos segundos se tarda en irrigar toda la boca correctamente?",
+      "answer": "En una boca sana sin ortodoncia ni prótesis complejas, el tiempo estándar para recorrer ambos arcos dentales por cara externa e interna es de unos 60 segundos. Con brackets, puentes o implantes múltiples, la sesión suele alargarse hasta los 90 segundos."
+    },
+    {
+      "question": "¿Es suficiente un irrigador portátil de 200 ml para no tener que rellenar?",
+      "answer": "En la mayoría de casos no. A presión media o media-alta, 200 ml se consumen en unos 40 segundos, por lo que si realizas una limpieza pausada diente a diente te quedarás sin agua en el último cuadrante y tendrás que rellenar."
+    },
+    {
+      "question": "¿Puedo mezclar colutorio en el depósito de un irrigador de 300 o 650 ml?",
+      "answer": "Sí, en proporción diluida (habitualmente 1 parte de colutorio sin alcohol por cada 3 o 4 de agua tibia), salvo contraindicación del fabricante. Después de usar colutorio o aditivos, pasa siempre medio depósito de agua limpia para evitar que los residuos obstruyan la bomba."
+    },
+    {
+      "question": "¿Un depósito más grande significa mayor presión de agua?",
+      "answer": "No necesariamente. La presión en PSI depende del motor y la bomba interna, no del tamaño del tanque. Sin embargo, los modelos de sobremesa con depósitos de 600–650 ml suelen montar bombas más potentes y estables con 10 niveles de ajuste frente a los 3 niveles de un portátil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-boquillas-recambio-waterpik-jt100-od100-ps100",
+    "waterpik-ultra-professional-wp-660-aquarius-analisis",
+    "mejores-irrigadores-bucales-waterpik-guia-modelos",
+    "oral-b-oxyjet-md20-irrigador-microburbujas-analisis"
+  ],
+  "wordCount": 1232,
+  "readTime": "6 min de lectura"
+}

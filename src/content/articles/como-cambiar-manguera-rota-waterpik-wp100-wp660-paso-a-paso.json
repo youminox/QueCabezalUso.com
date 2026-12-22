@@ -1,0 +1,164 @@
+{
+  "id": 180,
+  "slug": "como-cambiar-manguera-rota-waterpik-wp100-wp660-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Cómo Cambiar la Manguera Rota de un Waterpik WP-100 o WP-660",
+  "metaDescription": "Tutorial paso a paso con destornillador de estrella para desmontar la base, sustituir el tubo y el mango en 10 minutos y recuperar el 100% de presión.",
+  "primaryKeyword": "cambiar manguera waterpik wp 100 wp 660",
+  "secondaryKeywords": [
+    "reparar tubo agrietado waterpik",
+    "desmontar waterpik wp 660",
+    "fuga agua manguera irrigador",
+    "cambio mango waterpik"
+  ],
+  "amazonBrandsModels": [
+    "Kit Manguera + Mango Repuesto Waterpik WP-100/WP-660"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Kit Mango + Manguera con abrazadera interna",
+    "compatibleHandles": "Waterpik WP-100, WP-112, WP-660, WP-662, WP-670",
+    "chargerCode": "Alimentación AC 220V (desenchufar antes)",
+    "bristleType": "Reparación hidráulica en 10 minutos"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Kit de repuesto compatible",
+    "title": "Kit Mango + Manguera de Repuesto para Waterpik WP-100 / WP-660",
+    "subtitle": "Conjunto completo premontado con mango ergonómico, interruptor deslizante On/Off, tubo espiral flexible y tornillería de fijación.",
+    "features": [
+      "Compatible directo con Waterpik Ultra WP-100 y Aquarius WP-660",
+      "Incluye tubo flexible resistente y mecanismo de bloqueo de boquilla",
+      "Se instala con un destornillador de estrella en menos de 10 minutos"
+    ],
+    "queryES": "kit manguera mango repuesto waterpik wp 100 wp 660",
+    "queryUS": "Waterpik WP-100 WP-660 replacement hose handle kit",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar la manguera agrietada de un Waterpik WP-100 o WP-660 lleva menos de 10 minutos con un destornillador de estrella (Phillips #1). Solo debes desenchufar el equipo, retirar el depósito, desatornillar la tapa inferior, liberar la abrazadera de la salida de la bomba e insertar el kit nuevo de manguera y mango completo.",
+  "sections": [
+    {
+      "heading": "Por qué se agrieta la manguera y por qué conviene cambiar el kit completo",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de 2 a 4 años de uso diario, el tubo flexible en espiral de los irrigadores Waterpik de sobremesa sufre fatiga mecánica justo en los dos extremos donde más se dobla: la entrada inferior al mango y la salida de la carcasa. El plástico se vuelve rígido por la cal del agua y los cambios térmicos, apareciendo pequeñas fisuras que escupen agua sobre la encimera y hacen caer la presión en la boquilla.",
+        "Intentar cortar el trozo dañado y empalmarlo con cinta aislante o pegamento rara vez aguanta más de dos días, porque la bomba interna trabaja a impulsos de hasta 90–100 PSI. La solución definitiva y económica es sustituir el conjunto completo de mango + manguera premontado, que cuesta una fracción de un irrigador nuevo y deja el sistema hidráulico como recién estrenado."
+      ],
+      "bullets": [
+        "Fuga en la base del mango: suele deberse a rotura del tubo justo bajo el collarín de goma.",
+        "Pérdida brusca de presión sin fuga exterior: puede indicar obstrucción por cal en el interruptor deslizante del mango.",
+        "El kit completo ya trae sellada la unión entre la manguera y el mango, evitando fugas en esa zona crítica."
+      ]
+    },
+    {
+      "heading": "Herramientas necesarias y precauciones de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas conocimientos avanzados de electrónica para realizar esta reparación, ya que no vas a manipular el motor ni la placa eléctrica, sino únicamente el conducto de salida de agua situado en la parte inferior. Aun así, trabajarás cerca de un aparato conectado a 220V/110V, por lo que la seguridad es prioritaria.",
+        "Prepara un paño seco sobre la mesa para no rayar el cuerpo del Waterpik al darle la vuelta y ten a mano un recipiente pequeño para no perder los tornillos de la base."
+      ],
+      "table": {
+        "caption": "Material necesario para sustituir la manguera en WP-100 y WP-660",
+        "headers": [
+          "Elemento",
+          "Especificación",
+          "Función en el proceso"
+        ],
+        "rows": [
+          [
+            "Kit mango + manguera",
+            "Compatible WP-100 / WP-660 / WP-670",
+            "Sustituye tubo agrietado, mango e interruptor"
+          ],
+          [
+            "Destornillador de estrella",
+            "Punta Phillips #1 (largo mínimo 8 cm)",
+            "Retirar tornillos profundos de la base y soporte"
+          ],
+          [
+            "Alicates de punta fina",
+            "Estándar",
+            "Comprimir o retirar la abrazadera metálica del tubo"
+          ],
+          [
+            "Paño absorbente",
+            "Microfibra o toalla",
+            "Secar restos de agua en la bomba y proteger la carcasa"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso 1 y 2: Desmontaje de la base inferior (WP-100 vs WP-660)",
+      "level": 2,
+      "paragraphs": [
+        "Desenchufa el Waterpik de la toma de corriente, retira el depósito superior de agua y dale la vuelta sobre la toalla. En el fondo verás cuatro patas de goma antideslizantes o cuatro orificios profundos según la versión. En muchos WP-100 y WP-660, dos de los tornillos quedan ocultos bajo las patas de goma delanteras: levántalas con cuidado usando la punta de un destornillador plano.",
+        "Desatornilla los cuatro tornillos perimetrales y retira la tapa inferior de plástico. En el modelo WP-100, la manguera entra a la base a través de una pequeña pieza guía fijada con dos tornillos adicionales; en el WP-660, suele salir por un canal lateral sujeto por el propio cierre de la carcasa."
+      ],
+      "callout": {
+        "label": "Precaución Eléctrica",
+        "text": "Asegúrate de que el cable de alimentación esté desenchufado y el depósito completamente vacío antes de abrir la tapa inferior."
+      }
+    },
+    {
+      "heading": "Paso 3 y 4: Desconexión de la manguera vieja e instalación del kit nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez abierta la base, localiza el racor blanco de plástico donde termina el tubo viejo. Verás una pequeña abrazadera metálica o anillo de presión que sujeta la manguera al espárrago de la bomba. Aprieta las pestañas de la abrazadera con los alicates de punta fina, deslízala hacia atrás y tira del tubo viejo girándolo suavemente para sacarlo.",
+        "Introduce el extremo de la manguera nueva en el mismo espárrago blanco asegurándote de que entre hasta el tope, y vuelve a colocar la abrazadera en su posición original para garantizar la estanqueidad. Si el kit incluye un pequeño tope de plástico o pieza guía en la salida de la carcasa, colócalo en su ranura antes de cerrar."
+      ],
+      "bullets": [
+        "No fuerces el espárrago plástico blanco hacia los lados al tirar del tubo viejo; si está muy pegado, haz un corte longitudinal de 1 cm en el extremo del tubo viejo con un cúter.",
+        "Comprueba que la manguera no quede pellizcada al volver a encajar la tapa inferior.",
+        "Aprieta los cuatro tornillos sin pasarte de rosca para no agrietar los alojamientos plásticos."
+      ]
+    },
+    {
+      "heading": "Paso 5: Prueba de estanqueidad y verificación de presión",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por terminada la reparación, coloca el irrigador en posición normal sobre el lavabo, llena el depósito con agua tibia, inserta una boquilla en el mango nuevo y conecta el cable a la corriente. Selecciona el nivel de presión 3 o 4 y enciende el equipo durante 15 segundos manteniendo el interruptor del mango en posición abierta.",
+        "Observa la parte inferior de la base para confirmar que no gotea agua por las juntas y sube progresivamente la presión hasta el nivel 10. Notarás de inmediato que el chorro recupera su fuerza original al eliminarse la fuga."
+      ],
+      "callout": {
+        "label": "Consejo de Mantenimiento",
+        "text": "Para que la nueva manguera dure el doble, evita dejar el tubo tenso o doblado en ángulo recto cuando apoyes el mango en su soporte lateral."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El kit de manguera del Waterpik WP-100 sirve para el WP-660?",
+      "answer": "En la mayoría de repuestos actuales sí son compatibles entre sí (WP-100, WP-112, WP-660, WP-662 y WP-670), ya que utilizan el mismo diámetro de tubo y racor de salida. No obstante, verifica siempre que la ficha del kit liste tu modelo exacto."
+    },
+    {
+      "question": "¿Se puede cambiar solo la manguera sin cambiar el mango?",
+      "answer": "En teoría es posible desmontando el mango con tornillos muy pequeños, pero en la práctica la unión interna entre el tubo y la válvula del mango suele venir termosellada o con casquillos de un solo uso. Cambiar el kit completo es más rápido y seguro."
+    },
+    {
+      "question": "¿Por qué sigue saliendo poca presión después de cambiar la manguera?",
+      "answer": "Si ya no hay fugas pero la presión sigue baja, el problema suele ser acumulación de cal en la válvula interna de la bomba o un desgaste del pistón tras muchos años. Prueba a realizar un ciclo de limpieza con agua y vinagre blanco diluido al 10 %."
+    },
+    {
+      "question": "¿Sirven mis boquillas antiguas en el mango de repuesto nuevo?",
+      "answer": "Sí. Los mangos de repuesto para WP-100 y WP-660 mantienen el mismo collarín superior y mecanismo de botón eyector, por lo que todas tus boquillas Waterpik originales (JT-100E, OD-100E, PS-100E) seguirán encajando igual."
+    }
+  ],
+  "relatedSlugs": [
+    "estuche-viaje-rigido-universal-oral-b-pro-vitality-io-analisis",
+    "mejores-estuches-viaje-cepillo-electrico-oral-b-sonicare",
+    "cargador-oral-b-3757-vs-base-magnetica-io-3768",
+    "mejores-cargadores-repuesto-oral-b-3757-usb-viaje"
+  ],
+  "wordCount": 1203,
+  "readTime": "6 min de lectura"
+}

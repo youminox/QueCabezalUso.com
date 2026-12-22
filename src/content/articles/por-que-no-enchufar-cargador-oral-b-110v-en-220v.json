@@ -1,0 +1,158 @@
+{
+  "id": 53,
+  "slug": "por-que-no-enchufar-cargador-oral-b-110v-en-220v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Qué Pasa si Enchufas un Cargador Oral-B 110V en 220V (o Viceversa)",
+  "metaDescription": "Por qué un adaptador de clavija simple NO convierte voltaje, qué ocurre dentro de la bobina inductiva Braun 3757 y la alternativa USB 5V sin riesgos.",
+  "primaryKeyword": "cargador oral b 110v en 220v se quema",
+  "secondaryKeywords": [
+    "queme cargador oral b viaje",
+    "braun 3757 monovoltaje",
+    "transformador cepillo electrico",
+    "cargar cepillo europa america"
+  ],
+  "amazonBrandsModels": [
+    "Base Carga USB Viaje Compatible Oral-B"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Bobina inductiva sellada",
+    "compatibleHandles": "Braun Oral-B Type 3757 (110V / 220V)",
+    "chargerCode": "Type 3757 vs USB 5V"
+  },
+  "recommendedProduct": {
+    "badge": "🔌 Repuesto Seguro Multivoltaje",
+    "title": "Cargador USB Portátil Compatible con Oral-B Braun (5V)",
+    "subtitle": "Evita quemar bases monovoltaje en viajes internacionales conectando tu cepillo Oral-B a cualquier cargador de móvil 100–240V.",
+    "features": [
+      "Compatible con Oral-B Vitality, Pro, Smart y Genius (no iO)",
+      "Entrada 5V USB segura en Europa, EE. UU. y Latinoamérica",
+      "Diseño sellado resistente a salpicaduras del baño"
+    ],
+    "queryES": "cargador usb oral b viaje",
+    "queryUS": "oral b usb travel charger",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si enchufas un cargador clásico Oral-B de 110–120V (comprado en EE. UU., México o Colombia) en una toma de 220–240V (España, Argentina, Chile) con un simple adaptador de patillas, la bobina inductiva interna recibirá el doble de tensión, se sobrecalentará en pocos minutos y se quemará de forma irreversible. En el caso inverso (base europea de 220–240V en red de 110V), no se quema, pero apenas carga.",
+  "sections": [
+    {
+      "heading": "Qué hay dentro de un cargador Braun Type 3757 y por qué falla",
+      "level": 2,
+      "paragraphs": [
+        "Para garantizar que el cargador del baño sea completamente estanco al agua y no tenga contactos metálicos expuestos que puedan dar calambre, Oral-B utiliza desde hace décadas la carga por inducción electromagnética en su famosa base blanca Type 3757. En el interior de ese pequeño bloque de plástico sellado con resina epoxi no hay un circuito electrónico conmutado inteligente como en el cargador de un teléfono móvil, sino fundamentalmente una bobina de hilo de cobre esmaltado enrollada alrededor de un núcleo férrico.",
+        "Esa bobina actúa como el devanado primario de un transformador de baja potencia (alrededor de 0,9 W). Su grosor de hilo y número de vueltas están calculados estrictamente para una tensión concreta: o bien 110–130V a 60 Hz, o bien 220–240V a 50/60 Hz. Cuando conectas una bobina diseñada para 120V directamente a 230V, la corriente que atraviesa el cobre y las pérdidas en el núcleo se disparan muy por encima de su límite térmico."
+      ],
+      "callout": {
+        "label": "Señal de Alarma Inmediata",
+        "text": "Si enchufaste tu cargador americano en Europa y notas que la base quema al tacto, emite un zumbido fuerte o desprende olor acre a barniz/plástico, desenchúfalo al instante. La bobina ha sufrido sobrecorriente."
+      }
+    },
+    {
+      "heading": "Por qué un adaptador de enchufe no protege el cargador",
+      "level": 2,
+      "paragraphs": [
+        "Muchos viajeros confunden un adaptador de clavija con un convertidor de voltaje. Un adaptador universal de viaje (esos cubos que pasan de clavija plana americana NEMA 1-15 a clavija redonda europea Europlug) contiene únicamente láminas metálicas conductoras. Deja pasar exactamente los mismos 230 voltios de la pared española hacia tu cargador de 110V.",
+        "Además, como la base Type 3757 es muy ligera y no tiene transformador conmutado, no dispone de ningún fusible rearmable ni de regulación automática. Una vez que el esmalte del hilo de cobre se derrite por exceso de calor y provoca un cortocircuito entre espiras, la base queda muerta para siempre y, en casos extremos, puede derretir o deformar la carcasa plástica superior donde apoya el mango."
+      ]
+    },
+    {
+      "heading": "Comparativa de efectos según la dirección del viaje",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de dónde compraste tu cepillo Oral-B y hacia dónde viajes, las consecuencias eléctricas cambian radicalmente:"
+      ],
+      "table": {
+        "caption": "Comportamiento del cargador inductivo Braun 3757 fuera de su voltaje nominal",
+        "headers": [
+          "Escenario de conexión",
+          "Tensión aplicada vs nominal",
+          "Qué ocurre en la práctica",
+          "¿El cargador sobrevive?"
+        ],
+        "rows": [
+          [
+            "Base 110–120V (EE. UU./MX) enchufada en 220–240V (ES/AR)",
+            "Doble voltaje (+100 %)",
+            "Sobrecalentamiento rápido, olor a quemado y rotura de bobina",
+            "No (daño permanente en minutos)"
+          ],
+          [
+            "Base 220–240V (ES/UE) enchufada en 110–120V (EE. UU./MX)",
+            "Mitad de voltaje (-50 %)",
+            "Campo inductivo débil; carga lentísima o nula",
+            "Sí (no se estropea al volver a Europa)"
+          ],
+          [
+            "Base USB 5V conectada a cargador de móvil (100–240V)",
+            "Regulación electrónica 5V",
+            "Carga normal y segura en cualquier país",
+            "Sí (100 % seguro)"
+          ],
+          [
+            "Oral-B iO (Type 3768) en 110V o 220V",
+            "Fuente conmutada 100–240V",
+            "Carga magnética idéntica en todo el mundo",
+            "Sí (100 % seguro)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Vale la pena comprar un transformador 220V a 110V?",
+      "level": 2,
+      "paragraphs": [
+        "Técnicamente, un pequeño transformador reductor de 220V a 110V (de al menos 50W, sin usar convertidores electrónicos de tiristores para secadores de pelo) permite usar una base Type 3757 americana en España. Sin embargo, en la práctica no compensa ni por precio ni por peso en la maleta.",
+        "Un transformador de bobinado fiable cuesta entre 20 y 35 euros y pesa más de medio kilo. Por menos de 12–15 euros puedes comprar directamente una base de carga original europea (220–240V) si te mudas de país de forma permanente, o una base USB de 5V que pesa apenas 40 gramos y funciona en cualquier país del mundo usando el cargador de tu smartphone."
+      ],
+      "bullets": [
+        "Nunca uses un «convertidor de viaje para secadores/planchas» (de 1.600–2.000W): esos aparatos recortan la onda senoidal mediante electrónica simple y suelen quemar cargadores inductivos de cepillos.",
+        "Si tu base americana se quemó al enchufarla en Europa, el mango del cepillo normalmente no sufre daños y seguirá funcionando con una base europea nueva.",
+        "Comprueba antes si tu cepillo es un Oral-B iO: su cargador Type 3768 ya es multivoltaje de serie y no requiere ninguna compra adicional."
+      ]
+    },
+    {
+      "heading": "Qué hacer si ya enchufaste el cargador y dejó de funcionar",
+      "level": 2,
+      "paragraphs": [
+        "Si conectaste tu base 110V en un enchufe de 220V y dejó de cargar el cepillo, desenchúfala y no intentes volver a conectarla ni siquiera con un transformador: el aislamiento interno ya está dañado. Tampoco es reparable, ya que la carcasa viene sellada por ultrasonidos y rellena de resina.",
+        "Para comprobar que el mango del cepillo sigue sano, llévalo a una tienda o pide prestada una base compatible local (cualquier Oral-B clásico de la familia Vitality, Pro o Smart comparte el mismo sistema inductivo en el mango) y verifica que el LED de carga parpadea con normalidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si quemé el cargador Oral-B de 110V en España, se estropeó también el cepillo?",
+      "answer": "En la inmensa mayoría de casos el mango sobrevive sin problemas. El fallo ocurre en la bobina primaria de la base de carga, antes de que la energía llegue a dañar la electrónica interna del cepillo."
+    },
+    {
+      "question": "¿Puedo usar un cargador europeo Oral-B 3757 en un mango comprado en Estados Unidos?",
+      "answer": "Sí. Siempre que sea un modelo clásico (Vitality, Pro, Smart o Genius), el receptor inductivo dentro del mango es idéntico en todo el mundo. Una base europea de 220–240V cargará perfectamente un mango americano en Europa."
+    },
+    {
+      "question": "¿Cómo sé seguro si mi base Oral-B es 110V, 220V o multivoltaje?",
+      "answer": "Mira el texto grabado en la parte inferior de la base. Si pone «220-240V~» o «110-130V~» es monovoltaje. Solo si pone expresamente «100-240V~» (como en el cargador del Oral-B iO) soporta ambos voltajes."
+    },
+    {
+      "question": "¿Sirve el cargador USB compatible para todos los Oral-B?",
+      "answer": "Sirve para toda la gama clásica con espiga redonda inferior (Vitality, Pro 1/2/3, Smart, Genius). No sirve para los modelos Oral-B iO, que utilizan una base magnética plana sin espiga."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-cargadores-cepillos-electricos-voltaje-110v-220v-viajar",
+    "como-saber-si-falla-cargador-o-bateria-cepillo-electrico",
+    "llevar-cepillo-electrico-e-irrigador-en-avion-equipaje-mano",
+    "como-limpiar-cal-blanca-y-cerco-marron-cargador-oral-b"
+  ],
+  "wordCount": 1121,
+  "readTime": "6 min de lectura"
+}

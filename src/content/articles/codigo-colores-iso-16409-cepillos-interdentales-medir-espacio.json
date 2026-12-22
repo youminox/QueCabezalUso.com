@@ -1,0 +1,182 @@
+{
+  "id": 59,
+  "slug": "codigo-colores-iso-16409-cepillos-interdentales-medir-espacio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Código de Colores ISO 16409 de Cepillos Interdentales: Cómo Elegir",
+  "metaDescription": "Aprende a medir tu espacio interproximal sin forzar la papila: equivalencias entre milímetros del alambre y diámetro PHD de paso en TePe e Interprox.",
+  "primaryKeyword": "codigo colores cepillos interdentales iso",
+  "secondaryKeywords": [
+    "que tamano cepillo interdental usar",
+    "diametro phd interdental",
+    "colores tepe 0.4 0.5 0.6",
+    "medir espacio entre dientes"
+  ],
+  "amazonBrandsModels": [
+    "TePe Pack Surtido Original",
+    "Interprox Plus Mix Dentaid"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Norma Internacional ISO 16409 (PHD 0 a 8)",
+    "compatibleHandles": "TePe Original / Extra Soft, Interprox Plus / Nano",
+    "chargerCode": "Alambre recubierto de plástico + filamentos Tynex",
+    "bristleType": "Calibración de paso sin forzar la papila"
+  },
+  "recommendedProduct": {
+    "badge": "📏 Kit de Calibración Ideal",
+    "title": "TePe Cepillos Interdentales Original Pack Surtido (8 Tamaños)",
+    "subtitle": "Incluye los 8 códigos de color ISO oficiales (del rosa 0,4 mm al negro 1,5 mm) para identificar exactamente qué calibre necesitas en cada muela.",
+    "features": [
+      "Alambre metálico recubierto de plástico para no rayar implantes ni dar calambre",
+      "Cumple íntegramente la calibración PHD de la norma ISO 16409",
+      "Mango ergonómico plano reutilizable con capuchón ventilado"
+    ],
+    "queryES": "tepe cepillos interdentales pack surtido",
+    "queryUS": "tepe interdental brush mixed pack",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código de colores de los cepillos interdentales sigue la norma ISO 16409, que clasifica cada tamaño según su Diámetro de Orificio de Paso (PHD) y no solo por el grosor del alambre. Para elegir bien, empieza probando el calibre más fino (rosa 0,4 mm / PHD 0) o un pack surtido: el cepillo correcto debe entrar suave con una ligera resistencia de las cerdas, sin que el alambre central roce jamás el esmalte ni haga sangrar la encía por presión.",
+  "sections": [
+    {
+      "heading": "La confusión clásica: grosor del alambre vs. diámetro PHD",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras un blíster de TePe o Interprox de Dentaid verás dos medidas distintas en milímetros que suelen confundir al comprador. La primera cifra (0,4 mm, 0,5 mm, 0,6 mm, etc.) indica el diámetro del alambre metálico central recubierto. La segunda —la que realmente regula la norma internacional ISO 16409— es el PHD (Passage Hole Diameter), es decir, el agujero mínimo por el que pasa el cepillo completo con sus cerdas comprimidas.",
+        "Dos marcas pueden fabricar un cepillo con alambre de 0,5 mm, pero si una usa cerdas más largas y densas, su PHD real será mayor. Guiarse por el código estándar ISO (tamaños del 0 al 8) permite comparar calibres entre fabricantes con mucha mayor precisión clínica."
+      ],
+      "bullets": [
+        "Si el cepillo entra completamente suelto sin tocar las caras laterales de los dientes, es demasiado pequeño y no arrastrará la placa.",
+        "Si tienes que doblar el alambre o empujar con fuerza para que atraviese el hueco, es demasiado grande y traumatizarás la papila gingival.",
+        "En una misma boca lo normal es necesitar 2 o 3 tamaños diferentes: calibres finos (rosa/naranja) en incisivos y calibres medios (azul/amarillo/verde) en molares."
+      ]
+    },
+    {
+      "heading": "Tabla oficial de equivalencias ISO 16409: TePe vs. Interprox",
+      "level": 2,
+      "paragraphs": [
+        "Aunque TePe sigue estrictamente la paleta de colores de la norma ISO 16409, otras marcas muy populares en farmacia española como Dentaid Interprox utilizan su propia codificación cromática para los mismos diámetros PHD. Ten esta tabla a mano antes de comprar recambios."
+      ],
+      "table": {
+        "caption": "Equivalencia de tamaños ISO 16409, diámetros PHD y colores comerciales",
+        "headers": [
+          "Tamaño ISO",
+          "PHD (Paso mínimo)",
+          "Color TePe (ISO)",
+          "Alambre TePe",
+          "Equivalente Interprox (Dentaid)"
+        ],
+        "rows": [
+          [
+            "ISO 0",
+            "0,6 mm",
+            "Rosa",
+            "0,4 mm",
+            "Interprox Nano (Rosa, PHD 0,6 mm)"
+          ],
+          [
+            "ISO 1",
+            "0,7 mm",
+            "Naranja",
+            "0,45 mm",
+            "Interprox Super Micro (Naranja, PHD 0,7 mm)"
+          ],
+          [
+            "ISO 2",
+            "0,8 – 0,9 mm",
+            "Rojo",
+            "0,5 mm",
+            "Interprox Micro (Verde, PHD 0,9 mm)"
+          ],
+          [
+            "ISO 3",
+            "1,0 – 1,1 mm",
+            "Azul",
+            "0,6 mm",
+            "Interprox Mini (Amarillo, PHD 1,1 mm)"
+          ],
+          [
+            "ISO 4",
+            "1,3 mm",
+            "Amarillo",
+            "0,7 mm",
+            "Interprox Mini Conical (Rojo, PHD 1,0 mm)"
+          ],
+          [
+            "ISO 5",
+            "1,5 – 1,6 mm",
+            "Verde",
+            "0,8 mm",
+            "Interprox Conical (Azul, PHD 1,3 mm)"
+          ],
+          [
+            "ISO 6",
+            "1,9 mm",
+            "Morado",
+            "1,1 mm",
+            "Interprox Cylindrical (Morado, PHD 1,3 mm)"
+          ],
+          [
+            "ISO 7 / 8",
+            "2,2 – 2,6 mm",
+            "Gris / Negro",
+            "1,3 / 1,5 mm",
+            "Interprox Maxi / X-Maxi (2,1–2,2 mm)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo medir tus espacios en casa con un pack surtido",
+      "level": 2,
+      "paragraphs": [
+        "La forma más económica y segura de acertar la primera vez es adquirir un pack surtido (Mix) y realizar un mapa rápido frente al espejo con buena luz. Empieza siempre por los espacios entre los incisivos inferiores y ve avanzando hacia los premolares y molares, probando primero el calibre ISO 0 o ISO 1.",
+        "Cuando notes que el cepillo pasa sin forzar pero las cerdas rellenan todo el triángulo interdental, anota ese color para esa zona. Si al cabo de una semana notas que el espacio permite un calibre superior porque la encía se ha desinflamado al desaparecer la placa, sube un nivel."
+      ],
+      "callout": {
+        "label": "Regla para Implantes y Ortodoncia",
+        "text": "Si llevas implantes dentales de titanio o coronas metálicas, exige siempre cepillos interdentales con alambre recubierto de plástico o poliuretano. Un alambre desnudo raya la superficie del pilar del implante y favorece la periimplantitis."
+      }
+    },
+    {
+      "heading": "Técnica de uso correcta: recto vs. en ángulo",
+      "level": 2,
+      "paragraphs": [
+        "Para los dientes frontales se recomienda un mango recto (como TePe Original) entrando perpendicularmente al eje del diente. Sin embargo, en los molares posteriores la mejilla impide entrar recto sin doblar el alambre a la fuerza; ahí es donde los mangos angulados de fábrica (TePe Angle o Interprox Plus) prolongan la vida útil del alambre de 2 días a más de una semana.",
+        "Realiza únicamente dos o tres movimientos suaves de entrada y salida en cada espacio, sin girar el cepillo sobre sí mismo como un sacacorchos. Al terminar, enjuágalo bajo el grifo y déjalo secar al aire; deséchalo en cuanto veas que las cerdas se aplastan o el alambre muestra dobleces permanentes.",
+        "Un truco clínico muy útil en espacios triangulares amplios (frecuentes tras un tratamiento periodontal) es inclinar ligeramente el cepillo hacia la cara mesial y luego hacia la cara distal de las piezas vecinas, de modo que los filamentos barran ambas paredes cóncavas del diente en lugar de pasar únicamente por el centro del túnel interdental."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que me sangre la encía los primeros días al usar el interdental?",
+      "answer": "Si has elegido el tamaño correcto que no rasca el diente, un sangrado leve durante los primeros 4 a 7 días indica inflamación gingival previa por placa acumulada. Al mantener la limpieza diaria suave, la encía se desinflama y deja de sangrar en una semana."
+    },
+    {
+      "question": "¿Qué hago si ni siquiera el calibre ISO 0 (0,4 mm) entra entre mis dientes?",
+      "answer": "Nunca lo fuerces. En puntos de contacto muy apretados —frecuentes en dientes anteriores apiñados— la herramienta adecuada es la seda o cinta dental fina (o un irrigador bucal como complemento), nunca un cepillo interdental."
+    },
+    {
+      "question": "¿Se pone pasta de dientes en el cepillo interdental?",
+      "answer": "Para el uso diario habitual no es necesario y desgasta más rápido las cerdas; basta con pasar el cepillo húmedo antes del cepillado eléctrico. Solo se aplica gel de clorhexidina o flúor en el interdental si lo prescribe específicamente tu periodoncista."
+    }
+  ],
+  "relatedSlugs": [
+    "orden-exacto-rutina-higiene-dental-nocturna-fluor",
+    "como-limpiar-ferula-descarga-o-alineadores-sin-rayarlos",
+    "mejores-limpiadores-raspadores-linguales-acero-cobre",
+    "mejores-limpiadores-ultrasonicos-ferulas-alineadores"
+  ],
+  "wordCount": 1043,
+  "readTime": "5 min de lectura"
+}

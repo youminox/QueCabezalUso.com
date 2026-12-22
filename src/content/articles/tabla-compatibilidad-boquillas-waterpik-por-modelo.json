@@ -1,0 +1,183 @@
+{
+  "id": 49,
+  "slug": "tabla-compatibilidad-boquillas-waterpik-por-modelo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Tabla de Compatibilidad de Boquillas Waterpik por Modelo",
+  "metaDescription": "Comprueba qué modelos Waterpik comparten boquillas serie 100E (WP-660, WP-100, WP-560, WP-450, WP-300) y las excepciones de Sonic-Fusion y Sidekick.",
+  "primaryKeyword": "compatibilidad boquillas waterpik modelos",
+  "secondaryKeywords": [
+    "que boquillas sirven para waterpik wp 660",
+    "boquillas compatibles wp 560",
+    "recambios waterpik universales",
+    "compatibilidad puntas waterpik"
+  ],
+  "amazonBrandsModels": [
+    "Waterpik JT-100E Clásicas",
+    "Waterpik OD-100E Ortodoncia"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Serie 100E vs Series Específicas",
+    "compatibleHandles": "WP-660, WP-100, WP-560, WP-450, WP-300",
+    "bristleType": "Encaje por presión y pestaña"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Recambio Clásico Universal Waterpik",
+    "title": "Waterpik JT-100E Pack de 2 Boquillas Estándar Originales",
+    "subtitle": "Puntas clásicas serie 100E compatibles con casi todos los irrigadores de sobremesa y portátiles Waterpik modernos.",
+    "features": [
+      "Compatibles con WP-660, WP-100, WP-560, WP-450 y WP-300",
+      "Sellado preciso para mantener hasta 100 PSI sin pérdidas",
+      "Incluye 2 unidades con anillos de color identificativos"
+    ],
+    "queryES": "waterpik jt 100e boquillas clasicas",
+    "queryUS": "waterpik jt-100e classic jet tips",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Más del 85 % de los irrigadores Waterpik actuales (incluidos los de sobremesa WP-660, WP-670, WP-100, WP-112, WP-300 y los inalámbricos WP-560, WP-580, WP-450 y WP-462) utilizan exactamente el mismo encaje estándar de la serie 100E (JT-100E, OD-100E, PS-100E, PP-100E, TB-100E y TC-100E). Las principales excepciones son el modelo híbrido Sonic-Fusion (SF-01/SF-02), el portátil Sidekick (WF-04) y los equipos antiguos WP-70 o WP-90.",
+  "sections": [
+    {
+      "heading": "El estándar serie 100E: por qué casi todos los Waterpik comparten punta",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas recambios en Amazon o farmacias, es habitual ver referencias como JT-100E, JT-100, JT-450E o PS-100E y dudar si encajarán en tu modelo concreto. La buena noticia es que Waterpik unificó hace años el diámetro del vástago y la muesca de retención de su catálogo principal bajo la plataforma 100E.",
+        "La letra que acompaña al número indica únicamente el tipo de punta (JT para Jet clásico, OD para Ortodoncia, PS para Plaque Seeker, PP para Pik Pocket, TB para Cepillo y TC para Limpiador Lingual) o el lote de empaquetado (por ejemplo, JT-450E suele venderse orientado al modelo inalámbrico WP-450, pero su conector físico es idéntico al del JT-100E). La letra final E hace referencia a la distribución europea, sin cambios en las dimensiones del conector."
+      ],
+      "callout": {
+        "label": "Nota sobre códigos EU y US",
+        "text": "Una boquilla JT-100 (mercado americano) y una JT-100E (mercado europeo) tienen exactamente las mismas medidas de encaje. Puedes comprar cualquiera de las dos para tu WP-660EU o WP-560EU."
+      }
+    },
+    {
+      "heading": "Tabla maestra de compatibilidad Waterpik por modelo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir un pack de recambios al carrito, localiza el código de modelo en la base inferior de tu irrigador o en la parte trasera del mango inalámbrico. Esta tabla recoge las familias más vendidas en España y Latinoamérica y sus excepciones:"
+      ],
+      "table": {
+        "caption": "Compatibilidad de boquillas según modelo de irrigador Waterpik",
+        "headers": [
+          "Modelo Waterpik",
+          "Tipo de equipo",
+          "Boquillas compatibles",
+          "¿Acepta serie 100E estándar?"
+        ],
+        "rows": [
+          [
+            "WP-660 / WP-662 / WP-670 (Aquarius / Ultra Pro)",
+            "Sobremesa",
+            "JT-100E, OD-100E, PS-100E, PP-100E, TB-100E, TC-100E",
+            "Sí (100 % compatible)"
+          ],
+          [
+            "WP-100 / WP-112 / WP-250 / WP-260 / WP-300",
+            "Sobremesa y Nano",
+            "JT-100E, OD-100E, PS-100E, PP-100E, TB-100E, TC-100E",
+            "Sí (100 % compatible)"
+          ],
+          [
+            "WP-560 / WP-562 / WP-563 / WP-580 (Cordless Advanced)",
+            "Inalámbrico",
+            "JT-100E, OD-100E, PS-100E, PP-100E, TB-100E, TC-100E",
+            "Sí (100 % compatible)"
+          ],
+          [
+            "WP-450 / WP-462 / WP-360 (Cordless Plus / Express)",
+            "Inalámbrico",
+            "JT-100E, JT-450E, OD-100E, PS-100E, PP-100E",
+            "Sí (100 % compatible)"
+          ],
+          [
+            "WF-02 / WF-03 / WF-10 (Cordless Freedom / Select)",
+            "Inalámbrico",
+            "JT-100E, OD-100E, PS-100E, PP-100E",
+            "Sí (100 % compatible)"
+          ],
+          [
+            "Sonic-Fusion (SF-01 / SF-02 / SF-03 / SF-04)",
+            "Híbrido cepillo + irrigador",
+            "Cabezales exclusivos SFRB-2E / SFSB-2E",
+            "No (sistema propio con eje sónico)"
+          ],
+          [
+            "Sidekick (WF-04)",
+            "Compacto con estilete",
+            "Punta integrada en mango estilizado (SKT-2)",
+            "No (encaje propietario)"
+          ],
+          [
+            "WP-70 / WP-90 / WP-60 (Clásicos antiguos)",
+            "Sobremesa descatalogados",
+            "Serie JT-70E (encaje con reborde distinto)",
+            "No (requiere JT-70)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Las 3 excepciones que no debes confundir al comprar recambios",
+      "level": 2,
+      "paragraphs": [
+        "El error de compra más frecuente se produce con la gama Sonic-Fusion (modelos SF-01, SF-02 y 2.0). Estos dispositivos combinan un cepillo eléctrico sónico con salida de agua por el centro del cabezal. Como el cabezal debe transmitir vibraciones de alta frecuencia desde un eje metálico además de conducir el agua a presión, emplea los recambios SFRB (tamaño compacto) o SFSB (tamaño estándar). Ninguna boquilla serie 100E encaja en un Sonic-Fusion.",
+        "La segunda excepción es el Waterpik Sidekick (WF-04), un equipo de viaje cuyo mango tiene el grosor de un bolígrafo y conecta mediante manguera fina. Utiliza exclusivamente puntas SKT-2. Por último, si conservas un Waterpik Family WP-70 antiguo de hace más de quince años, el vástago de sus boquillas (JT-70E) tiene un diámetro distinto y no traba en el mango actual ni viceversa."
+      ]
+    },
+    {
+      "heading": "Boquillas originales Waterpik vs compatibles genéricas",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon abundan packs de 10 o 12 boquillas genéricas compatibles con la serie 100E por menos de la mitad de precio que un blíster de 2 unidades originales. A nivel dimensional suelen encajar bien en los modelos WP-660, WP-100 y WP-560, pero conviene revisar dos detalles técnicos antes de decidir:",
+        "En primer lugar, la precisión del orificio de salida en la punta clásica: algunas copias económicas presentan rebabas plásticas internas que dispersan el chorro en forma de spray abierto en lugar de mantener un flujo laminar compacto, reduciendo la fuerza de impacto interdental. En segundo lugar, la calidad de los filamentos en las boquillas Plaque Seeker y ortodóntica: las cerdas genéricas suelen ser más rígidas y sin redondeado de puntas, por lo que se abren en pocas semanas y pueden resultar ásperas sobre encías sensibles. Para puntas clásicas JT-100E el recambio compatible de buena reputación cumple sin problemas; para Pik Pocket o Plaque Seeker conviene priorizar recambio original."
+      ],
+      "bullets": [
+        "Verifica siempre que la ficha del recambio mencione explícitamente los códigos WP-100, WP-660 o WP-560.",
+        "Evita boquillas sin anillo de retención bien definido: a presiones de 80–100 PSI pueden soltarse durante el uso.",
+        "Desconfía de copias con goma demasiado dura en boquillas tipo Pik Pocket, ya que pierden su función atraumática."
+      ]
+    },
+    {
+      "heading": "¿Sirven las boquillas Waterpik en otras marcas como Apiker, Hangsun o Panasonic?",
+      "level": 2,
+      "paragraphs": [
+        "Muchas marcas económicas vendidas en Amazon (como Apiker, Nicwell, Fairywill, Mornwell o Turewell) han copiado casi al milímetro el diseño de encaje de la serie 100E de Waterpik. En la práctica, muchas boquillas JT-100E encajan físicamente en esos mangos, aunque pequeñas variaciones de décimas de milímetro en la posición de la muesca lateral pueden impedir que el pestillo bloquee por completo o provocar una ligera fuga de agua por la base del mango.",
+        "Por el contrario, marcas consolidadas con ingeniería propia como Oral-B (Oxyjet), Panasonic (EW-DJ10, EW-1511, EW-1611) o Philips Sonicare (Power Flosser serie 3000/7000) utilizan conectores propietarios incompatibles entre sí y también incompatibles con Waterpik. Nunca fuerces una boquilla ajena en el mango, ya que podrías partir el collarín de retención interno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las boquillas JT-450E sirven para el Waterpik WP-660 o WP-100?",
+      "answer": "Sí. Aunque Waterpik comercializa la referencia JT-450E asociada a sus irrigadores portátiles como el WP-450, el vástago de conexión es idéntico al de la serie JT-100E y funciona perfectamente en el WP-660, WP-100 y WP-560."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la boquilla JT-100 y la JT-100E?",
+      "answer": "Ninguna a nivel funcional ni de tamaño. La letra E al final del código identifica el embalaje destinado al mercado europeo, pero la pieza plástica, el diámetro del orificio y el sistema de anclaje son exactamente los mismos."
+    },
+    {
+      "question": "¿Puedo poner una boquilla de Waterpik en un irrigador Oral-B Oxyjet?",
+      "answer": "No. Oral-B utiliza sus propias boquillas de chorro único y rotatorio (referencias ED17 y ED15) con un mecanismo de anclaje específico. Intentar forzar una punta Waterpik en un mango Oral-B puede dañar el cierre."
+    },
+    {
+      "question": "¿Dónde encuentro el número de modelo exacto de mi irrigador Waterpik?",
+      "answer": "En los modelos de sobremesa (como WP-660 o WP-100) viene impreso en una etiqueta adhesiva en la base inferior del depósito/motor. En los modelos inalámbricos (como WP-560 o WP-450) suele estar grabado en la parte trasera o inferior del mango."
+    }
+  ],
+  "relatedSlugs": [
+    "como-descalcificar-y-limpiar-irrigador-bucal-vinagre",
+    "irrigador-bucal-antes-o-despues-de-cepillarse-los-dientes",
+    "mejores-irrigadores-bucales-sobremesa-portatiles",
+    "mejores-irrigadores-bucales-portatiles-viaje"
+  ],
+  "wordCount": 1212,
+  "readTime": "6 min de lectura"
+}

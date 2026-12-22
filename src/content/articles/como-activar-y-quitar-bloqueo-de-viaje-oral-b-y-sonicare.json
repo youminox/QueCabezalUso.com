@@ -1,0 +1,171 @@
+{
+  "id": 216,
+  "slug": "como-activar-y-quitar-bloqueo-de-viaje-oral-b-y-sonicare",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Cómo Activar y Quitar el Bloqueo de Viaje en Oral-B y Sonicare",
+  "metaDescription": "Combinaciones exactas de pulsación (3 segundos en encendido, icono de candado) para desbloquear tu Oral-B Pro/iO, Philips Sonicare u Oclean en segundos.",
+  "primaryKeyword": "quitar bloqueo de viaje cepillo electrico",
+  "secondaryKeywords": [
+    "candado pantalla oral b io",
+    "desbloquear oral b pro 3",
+    "travel lock sonicare",
+    "cepillo bloqueado maleta"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO 6",
+    "Philips Sonicare DiamondClean 9000"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Software interno del mango (Oral-B / Sonicare / Oclean)",
+    "compatibleHandles": "Oral-B Pro 3, Smart, Genius, iO 4–10 / Sonicare ProtectiveClean, DiamondClean",
+    "bristleType": "No aplica (gestión electrónica del mango)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Protección en Maleta",
+    "title": "Estuche de Viaje Rígido para Cepillo Eléctrico",
+    "subtitle": "Evita pulsaciones accidentales dentro del equipaje y protege el eje del cabezal frente a golpes o suciedad del neceser.",
+    "features": [
+      "Carcasa rígida que impide presionar el botón de encendido en la maleta",
+      "Alojamiento separado para el mango y 2 cabezales de recambio",
+      "Ventilación trasera para evitar acumulación de humedad"
+    ],
+    "queryES": "estuche viaje rigido cepillo electrico oral b sonicare",
+    "queryUS": "hard travel case oral b sonicare electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu cepillo eléctrico parpadea con una luz blanca o muestra un candado y no arranca, tiene activado el bloqueo de viaje (Travel Lock). En la mayoría de Oral-B (Pro 3, Smart, Genius e iO) se activa y desactiva manteniendo pulsado el botón de encendido 3 segundos (o botón de modo en iO con pantalla). En Philips Sonicare debes apoyar el mango en su cargador o mantener pulsado el botón de encendido 3–5 segundos hasta oír dos pitidos.",
+  "sections": [
+    {
+      "heading": "Cómo saber si es bloqueo de viaje o batería agotada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando metes el cepillo eléctrico en un neceser apretado, el roce con otros objetos puede pulsar el botón de encendido de forma continua durante varios segundos, activando sin querer el modo de bloqueo de viaje. Al sacarlo en el hotel, pulsas para cepillarte y parece muerto.",
+        "La diferencia frente a una batería descargada es muy fácil de distinguir observando el LED o la pantalla al tocar el botón. Si está completamente descargado, no hace nada o parpadea en rojo muy tenue una sola vez; si está en bloqueo de viaje, suele emitir un parpadeo blanco rápido, un icono de candado en pantalla o una vibración cortísima de rechazo."
+      ],
+      "bullets": [
+        "Parpadeo rojo lento sin arrancar: batería agotada (necesita 15–30 minutos en base antes de encender).",
+        "Parpadeo blanco corto o icono de candado: bloqueo de viaje activo.",
+        "Si el mango vibra brevemente al colocarlo en el cargador y muestra luz, el motor está sano."
+      ]
+    },
+    {
+      "heading": "Combinaciones exactas para desbloquear Oral-B, Sonicare y Oclean",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante y generación utiliza una pulsación específica para entrar y salir del modo viaje. Asegúrate de pulsar el botón de forma firme y continua sin soltar antes de tiempo; si dudas, cuenta cinco segundos completos hasta notar la confirmación sonora o visual.",
+        "En algunos modelos de Philips Sonicare con botón único de goma, desbloquearlo sin cargador puede requerir apoyar el dedo justo en el centro del interruptor durante 5 segundos seguidos, o simplemente posar el mango dos segundos sobre su base conectada a la corriente."
+      ],
+      "table": {
+        "caption": "Tabla rápida de activación y desbloqueo por marca y serie",
+        "headers": [
+          "Marca / Serie",
+          "Cómo activar bloqueo",
+          "Cómo quitar bloqueo",
+          "Confirmación del mango"
+        ],
+        "rows": [
+          [
+            "Oral-B Pro 3 / Smart / Genius",
+            "Mantener botón Encendido 3 segundos",
+            "Mantener Encendido 3 segundos (o poner en cargador)",
+            "Parpadeo de luz blanca/azul y vibración corta"
+          ],
+          [
+            "Oral-B iO (Series 4, 5, 6, 7, 8, 9, 10)",
+            "Mantener botón Encendido 3 segundos (o menú pantalla en iO 6–10)",
+            "Mantener Encendido 3 segundos hasta que desaparezca el candado",
+            "Icono de candado en pantalla / luz blanca en aro"
+          ],
+          [
+            "Oral-B Vitality / Pro 1",
+            "No suele incluir bloqueo de viaje",
+            "No aplica (usa estuche rígido)",
+            "Arranque directo al pulsar"
+          ],
+          [
+            "Philips Sonicare ProtectiveClean / DiamondClean",
+            "En base de carga: mantener Encendido 3–5 seg (o fuera según año)",
+            "Pulsar Encendido 3–5 seg o apoyar en cargador enchufado",
+            "2 pitidos cortos y encendido del LED de batería"
+          ],
+          [
+            "Oclean (X Pro / Flow / Air)",
+            "Pulsar Encendido 3–5 seg o desde la app Oclean Care",
+            "Mantener Encendido 3–5 seg hasta vibrar",
+            "Icono de candado abierto en pantalla o LED"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco infalible si no responde la pulsación: el cargador",
+      "level": 2,
+      "paragraphs": [
+        "Si estás probando la pulsación de 3 segundos y tu cepillo sigue bloqueado (algo frecuente cuando los botones de goma han perdido sensibilidad con los años o en versiones antiguas de Sonicare que bloquean el botón por completo), utiliza la base de carga.",
+        "En la gran mayoría de cepillos Oral-B y Philips Sonicare, colocar el mango sobre la base inductiva conectada a la corriente resetea automáticamente el estado de bloqueo de viaje en cuestión de dos segundos. Es la vía más rápida para confirmar que el problema era solo el candado y no una avería de placa."
+      ],
+      "callout": {
+        "label": "Atención con los estuches rígidos",
+        "text": "Si tu cepillo NO tiene bloqueo de viaje (como ocurre en los Oral-B Vitality o gamas básicas) y lo metes en una bolsa blanda, puede encenderse solo dentro de la maleta, descargar la batería por completo y doblar las cerdas del cabezal. Usa siempre un estuche rígido con molde interno o retira el cabezal durante el trayecto."
+      }
+    },
+    {
+      "heading": "Qué hacer si el bloqueo se activa solo o no se quita nunca",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones excepcionales, un cepillo puede quedar atrapado en un bucle donde ni la pulsación prolongada ni la base consiguen desbloquearlo, o bien se bloquea solo tras cada cepillado. Cuando ocurre esto, suele deberse a dos causas físicas muy concretas.",
+        "La primera es un microinterruptor atascado por restos de pasta dental seca alrededor del botón de goma. La segunda es humedad filtrada en la placa electrónica tras caídas o desgaste de la junta superior. Si el botón se siente duro o pegajoso, limpia el contorno con un paño ligeramente humedecido en agua tibia sin sumergir el cabezal abierto."
+      ],
+      "bullets": [
+        "Revisa si la batería está por debajo del 5 %: algunos mangos muestran bloqueo o parpadean en rojo y no dejan encender hasta recuperar carga mínima.",
+        "En Oral-B iO 6–10 con pantalla OLED, si el botón está bloqueado por software, mantén pulsado el botón de encendido durante 10 segundos completos para forzar un reinicio suave.",
+        "Si tras 12 horas en el cargador sigue parpadeando sin arrancar, la celda interna ha llegado al fin de su vida útil o la placa tiene fallo eléctrico."
+      ]
+    },
+    {
+      "heading": "Buenas prácticas al viajar con tu cepillo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Activar el bloqueo de viaje antes de cerrar la maleta evita sorpresas desagradables en el control de seguridad del aeropuerto (un cepillo vibrando solo dentro del equipaje de mano suele motivar inspecciones innecesarias) y protege la autonomía de la batería.",
+        "Acompaña el bloqueo con dos hábitos sencillos: seca bien el vástago metálico antes de guardarlo y usa un estuche ventilado o tapa transpirable para que el cabezal no pase diez horas encerrado con humedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparece un candado en la pantalla de mi Oral-B iO?",
+      "answer": "Ese icono indica que el bloqueo de viaje está activado para evitar que el cepillo se encienda accidentalmente en el equipaje. Para quitarlo, mantén pulsado el botón de encendido durante 3 a 4 segundos seguidos hasta que el candado desaparezca de la pantalla o colócalo sobre su cargador magnético enchufado."
+    },
+    {
+      "question": "¿Mi cepillo Philips Sonicare pita dos veces y no arranca, está roto?",
+      "answer": "No está roto: esos dos pitidos cortos al pulsar el botón son precisamente la señal de Philips Sonicare de que el bloqueo de viaje está activo. Apoya el mango en su base de carga conectada o mantén pulsado el botón de encendido 5 segundos continuos para desbloquearlo."
+    },
+    {
+      "question": "¿El bloqueo de viaje gasta batería mientras está activado?",
+      "answer": "El consumo en modo bloqueo es prácticamente nulo (microamperios para leer la pulsación del botón), muy inferior al riesgo de que el cepillo se encienda por accidente dentro de la maleta y consuma toda la carga en pocas horas."
+    },
+    {
+      "question": "¿Todos los cepillos Oral-B Pro tienen bloqueo de viaje?",
+      "answer": "No todos. Modelos recientes como el Oral-B Pro 3 3500 y series Smart, Genius e iO sí lo incorporan, pero gamas de entrada como Oral-B Vitality o algunos Pro 1 antiguos no cuentan con bloqueo electrónico y dependen de un estuche rígido para no encenderse en viaje."
+    }
+  ],
+  "relatedSlugs": [
+    "como-calcular-gasto-anual-recambios-cepillo-electrico",
+    "por-que-sangran-encias-al-empezar-con-cepillo-electrico",
+    "mejores-cepillos-electricos-oclean-comparativa",
+    "mejores-cepillos-electricos-xiaomi-comparativa-modelos"
+  ],
+  "wordCount": 1257,
+  "readTime": "6 min de lectura"
+}

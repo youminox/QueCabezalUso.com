@@ -1,0 +1,162 @@
+{
+  "id": 148,
+  "slug": "compatibilidad-cabezales-oral-b-junior-6-y-teen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Compatibilidad de Cabezales Oral-B Junior 6+ y Oral-B Teen",
+  "metaDescription": "Qué cabezales encajan en los mangos juveniles Oral-B Junior y Teen y en qué momento pasar del cabezal EB10 infantil al Sensi UltraThin EB60.",
+  "primaryKeyword": "cabezales compatibles oral b junior",
+  "secondaryKeywords": [
+    "recambios oral b junior 6",
+    "cabezales oral b teen",
+    "transicion cabezal nino adulto",
+    "eb60 para ninos"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Sensitive Clean EB60",
+    "Oral-B Kids EB10"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oscilante-Rotatorio estándar Oral-B (eje clásico)",
+    "compatibleHandles": "Oral-B Junior 6+ (Type 3756/3766) y Oral-B Teen (Type 3767/3772)",
+    "chargerCode": "Base inductiva Oral-B Type 3757",
+    "bristleType": "EB10 Kids frente a EB60 Sensitive Clean"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Transición Segura 6+ Años",
+    "title": "Oral-B Sensitive Clean EB60 (Pack de Recambios Originales)",
+    "subtitle": "Cabezal con filamentos ultrafinos de 0,01 mm para el paso de dentición mixta infantil a boca adolescente, compatible con Oral-B Junior 6+ y Teen.",
+    "features": [
+      "Encaje mecánico 100 % compatible con mangos Oral-B Junior 6+ y Teen",
+      "Cerdas periféricas ultrasuaves que protegen encías durante el recambio dental",
+      "Indicador de desgaste CleanMaximiser que cambia de verde a amarillo"
+    ],
+    "queryES": "Oral-B Sensitive Clean EB60 recambios",
+    "queryUS": "Oral-B Sensitive Clean EB60 replacement brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el Oral-B Junior 6+ como el Oral-B Teen utilizan el anclaje oscilante-rotatorio clásico de Braun, por lo que aceptan cualquier cabezal estándar de Oral-B (EB10, EB60, EB50, OD17) pero no los magnéticos Oral-B iO. El cambio del cabezal infantil EB10 al Sensitive Clean EB60 suele hacerse entre los 7 y 9 años, cuando erupcionan los primeros molares permanentes.",
+  "sections": [
+    {
+      "heading": "Arquitectura del mango Oral-B Junior 6+ y Teen: compatibilidad total con la serie EB",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente al comprar recambios para niños mayores de 6 años es si los mangos juveniles Oral-B Junior 6+ (habitualmente chasis Type 3756 o 3766) y Oral-B Teen (basados en plataformas Pro 2 / Smart 4 como Type 3767) requieren cabezales especiales distintos a los de adulto.",
+        "La respuesta técnica es no: ambos comparten exactamente el mismo eje metálico cilíndrico de transmisión y la misma base de carga inductiva Type 3757 que las gamas Vitality, Pro 1, Pro 3 y Smart de adulto. Esto significa que un mismo mango Junior o Teen admite tanto el cabezal pequeño de Disney/Star Wars (EB10) como cualquier recambio de adulto de la familia clásica EB, excepto los cabezales magnéticos de la línea Oral-B iO."
+      ],
+      "bullets": [
+        "Compatibles 100 %: EB10 (Kids), EB60 (Sensitive Clean), EB50 (CrossAction), EB20 (Precision Clean) y OD17 (Ortho).",
+        "Incompatibles: cabezales Oral-B iO (Ultimate Clean / Gentle Care) y gama sónica Pulsonic (SR32).",
+        "Cargador compartido: la base blanca clásica Type 3757 sirve para Vitality, Junior 6+, Teen y Pro 3."
+      ]
+    },
+    {
+      "heading": "Diferencias físicas entre el cabezal EB10 (Kids) y el EB60 (Sensitive Clean)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos cabezales encajan igual en el mango, su geometría en boca es muy distinta. El Oral-B Kids EB10 presenta una copa circular reducida (unos 11,5 mm de diámetro útil de cerdas) con filamentos muy cortos y extra suaves, pensados para dientes temporales pequeños y arcadas estrechas.",
+        "El Oral-B Sensitive Clean EB60 (antes llamado Sensi UltraThin) mantiene un diámetro estándar ligeramente mayor (en torno a 13,5 mm), pero combina un anillo exterior de filamentos cónicos ultrafinos de 0,01 mm con un núcleo central más firme. En la caja del Oral-B Junior 6+ suele venir incluido un EB60 de serie precisamente porque el fabricante asume el paso progresivo hacia ese perfil."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de cabezales para Oral-B Junior 6+ y Teen",
+        "headers": [
+          "Cabezal",
+          "Diámetro / Perfil",
+          "Edad o fase recomendada",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "Oral-B Kids EB10",
+            "Compacto extra suave (~11,5 mm)",
+            "3 a 7 años (dentición temporal)",
+            "Arcadas pequeñas y primeros cepillados autónomos"
+          ],
+          [
+            "Oral-B Sensitive Clean EB60",
+            "Estándar ultrafino (~13,5 mm)",
+            "7 a 14+ años (dentición mixta / encías sensibles)",
+            "Erupción de molares permanentes y transición a adulto"
+          ],
+          [
+            "Oral-B CrossAction EB50",
+            "Estándar angulado 16° (firmeza media)",
+            "12+ años (Oral-B Teen / adolescente)",
+            "Dentición definitiva sin sensibilidad gingival"
+          ],
+          [
+            "Oral-B Ortho Care OD17",
+            "Anillo adaptado a aparatología",
+            "8 a 18 años con ortodoncia fija",
+            "Limpieza alrededor de brackets y arcos metálicos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo pasar del cabezal infantil EB10 al EB60 o al EB50",
+      "level": 2,
+      "paragraphs": [
+        "No existe una edad rígida en el calendario, sino un hito anatómico claro: la erupción de los primeros molares definitivos ('muelas de los 6 años') y la caída de los incisivos de leche. Al aparecer piezas permanentes más altas y anchas detrás de la arcada infantil, el cabezal EB10 se queda corto en altura de filamento para limpiar bien los surcos profundos.",
+        "Entre los 7 y 9 años conviene dar el salto al Sensitive Clean EB60. Sus cerdas periféricas ultrafinas se introducen con suavidad bajo las encías inflamadas por el recambio dental sin provocar dolor ni sangrado. Por el contrario, adelantar el paso al CrossAction EB50 (de cerdas más rígidas e inclinadas a 16 grados) antes de los 11 o 12 años suele resultar molesto en niños con dentición mixta."
+      ],
+      "callout": {
+        "label": "Señal Práctica",
+        "text": "Si tu hijo se queja de cosquilleo excesivo o rechazo al encender el cepillo con un cabezal nuevo, cambia de inmediato al modo Sensible del mango y utiliza el recambio EB60 durante al menos 6 meses antes de probar un EB50."
+      }
+    },
+    {
+      "heading": "El caso especial de la ortodoncia en Oral-B Teen y Junior",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios de Oral-B Teen llevan brackets metálicos, expansores palatinos o ataches de ortodoncia. En esa etapa, tanto el EB50 como el EB60 sufren un desgaste acelerado porque los alambres y aristas de los brackets deshilachan los filamentos en apenas 4 a 6 semanas.",
+        "Para proteger las encías y despegar restos de comida atrapados alrededor de las ligaduras, la opción más eficiente compatible con el mango Teen y Junior es el cabezal específico Oral-B Ortho Care (OD17). Su corona de cerdas está diseñada para rodear el bracket sin engancharse ni doblar las puntas en la primera semana."
+      ]
+    },
+    {
+      "heading": "Errores comunes al comprar recambios familiares y packs ahorro",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en hogares donde conviven adultos con Oral-B iO y niños con Oral-B Junior 6+ es comprar un único pack familiar asumiendo que todos los Oral-B comparten cabezal. Los recambios iO tienen un hueco interior más ancho y un sistema magnético que no encaja físicamente en el eje del Junior ni del Teen.",
+        "En cambio, si los adultos usan un Oral-B Vitality, Pro 1, Pro 3 o Smart, sí pueden comprar un pack ahorro grande de 8 o 10 unidades de Sensitive Clean EB60 y compartirlo con los hijos mayores de 7 años, diferenciando cada cabezal mediante las anillas de colores que vienen en la base."
+      ],
+      "bullets": [
+        "Verifica siempre las siglas 'EB' o 'OD' en la caja (EB10, EB60, EB50, OD17) para asegurar el encaje.",
+        "Aprovecha las anillas de colores inferiores para que cada miembro de la familia identifique su cabezal en el mismo soporte.",
+        "Recuerda que el sensor de presión del Oral-B Junior 6+ (modelo con luz roja o desaceleración automática) solo protege bien si el niño desliza el cabezal sin apretar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un cabezal de adulto Oral-B EB50 en un mango Oral-B Junior 6+?",
+      "answer": "Sí, encaja perfectamente a nivel mecánico porque ambos comparten el eje estándar de Oral-B. Sin embargo, para niños de 6 a 11 años es mucho más recomendable usar el cabezal EB60 Sensitive Clean, ya que el EB50 tiene cerdas más firmes."
+    },
+    {
+      "question": "¿Los cabezales Oral-B iO sirven para el Oral-B Teen?",
+      "answer": "No. El Oral-B Teen utiliza la plataforma clásica oscilante-rotatoria (compatible con cabezales EB10, EB20, EB50, EB60 y OD17). Los cabezales Oral-B iO únicamente funcionan en mangos de la serie iO."
+    },
+    {
+      "question": "¿Cada cuánto hay que cambiar el cabezal en niños y adolescentes?",
+      "answer": "La regla general es cada 3 meses (o cuando las cerdas CleanMaximiser viren de verde a amarillo). Si el niño tiende a morder el cabezal o lleva brackets, conviene cambiarlo cada 6 a 8 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-crossaction-eb50-cleanmaximiser-analisis",
+    "oral-b-io-ultimate-clean-vs-gentle-care",
+    "guia-recambios-braun-oral-b-gamas-packs-ahorro",
+    "mejores-cabezales-oral-b-encias-sensibles-sangrantes"
+  ],
+  "wordCount": 1172,
+  "readTime": "6 min de lectura"
+}

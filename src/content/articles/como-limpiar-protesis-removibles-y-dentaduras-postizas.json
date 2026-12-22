@@ -1,0 +1,157 @@
+{
+  "id": 222,
+  "slug": "como-limpiar-protesis-removibles-y-dentaduras-postizas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Cómo Limpiar Prótesis Dentales Removibles y Cuidar tus Encías",
+  "metaDescription": "Rutina nocturna para prótesis parciales o completas (cepillo específico de prótesis, jabón neutro, pastillas efervescentes y cepillado suave de la encía).",
+  "primaryKeyword": "como limpiar protesis dental removible",
+  "secondaryKeywords": [
+    "higiene dentadura postiza",
+    "limpiar esquelético dental",
+    "no dormir con protesis removible",
+    "hongos candidiasis protesis"
+  ],
+  "amazonBrandsModels": [
+    "Corega Ortodoncia y Férulas",
+    "Oral-B Sensitive Clean EB60"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Cepillo específico de doble cabezal para prótesis + EB60 para encías",
+    "compatibleHandles": "Mangos Oral-B rotatorios clásicos (con EB60 en modo suave)",
+    "chargerCode": "No usar pasta dental abrasiva sobre resina acrílica",
+    "bristleType": "Limpieza mecánica con jabón neutro + inmersión efervescente"
+  },
+  "recommendedProduct": {
+    "badge": "Higiene Segura Sin Rayar",
+    "title": "Corega Tabletas Limpiadoras para Prótesis Dentales",
+    "subtitle": "Pastillas efervescentes de oxígeno activo diseñadas para eliminar bacterias y hongos (Candida) en resinas acrílicas y esqueléticos sin corroer metales.",
+    "features": [
+      "Fórmula no abrasiva que preserva el pulido de la resina",
+      "Elimina el 99,9 % de bacterias causantes de mal olor en 3–5 minutos",
+      "Apta para prótesis completas, parciales metálicas y férulas"
+    ],
+    "queryES": "corega tabletas limpiadoras protesis dentales",
+    "queryUS": "polident denture cleanser tablets",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Limpia tu prótesis dental removible después de cada comida usando un cepillo específico de prótesis y jabón neutro líquido (nunca pasta de dientes, porque raya la resina acrílica). Por la noche, retírala para dormir, desinféctala con una tableta efervescente en agua tibia y cepilla suavemente tus encías, paladar y lengua con un cabezal ultrasuave.",
+  "sections": [
+    {
+      "heading": "Por qué nunca debes limpiar una dentadura con pasta de dientes",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido entre portadores de prótesis completas o parciales es frotar la dentadura con el mismo cepillo y pasta dental que usan para los dientes naturales. El esmalte dental es el tejido más duro del cuerpo humano, pero la resina acrílica (PMMA) de las prótesis es mucho más blanda.",
+        "Los dentífricos contienen sílice o carbonato cálcico abrasivos (medidos por el índice RDA) que crean miles de microrrayaduras invisibles en la superficie de la prótesis. Esos surcos microscópicos pierden el brillo original y actúan como refugio donde se incrustan pigmentos de café, placa bacteriana y hongos."
+      ],
+      "bullets": [
+        "Usa jabón líquido neutro de manos o lavavajillas suave sin lejía para la limpieza diaria.",
+        "Emplea un cepillo específico de doble cabezal (uno ancho para superficies externas y otro cónico para huecos y ganchos).",
+        "Coloca siempre una toalla doblada o agua en el fondo del lavabo mientras la limpias para evitar fracturas si se resbala."
+      ]
+    },
+    {
+      "heading": "El peligro silencioso de dormir con la prótesis puesta",
+      "level": 2,
+      "paragraphs": [
+        "Mantener la prótesis puesta durante las 24 horas del día impide que la saliva oxigene y limpie de forma natural la mucosa del paladar y las encías. Bajo la base acrílica cerrada se crea un entorno cálido, húmedo y ácido.",
+        "Esa combinación favorece la estomatitis protésica, una inflamación crónica muy frecuente provocada por el hongo Candida albicans. Retirar la prótesis al menos 6 a 8 horas cada noche permite que el tejido gingival descanse, recupere su flujo sanguíneo normal y reduzca drásticamente el riesgo de infecciones fúngicas."
+      ],
+      "callout": {
+        "label": "Agua Fría o Tibia",
+        "text": "Nunca sumerjas una prótesis en agua hirviendo ni la dejes cerca de radiadores: el calor excesivo deforma la resina acrílica y arruina el ajuste exacto sobre tu encía."
+      }
+    },
+    {
+      "heading": "Rutina nocturna paso a paso para prótesis completas y esqueléticos",
+      "level": 2,
+      "paragraphs": [
+        "Una prótesis limpia requiere combinar acción mecánica (para despegar el biofilm adherido) y acción química (para desinfectar los microporos de la resina). Si tienes un esquelético con ganchos metálicos, presta especial atención al secado de las zonas de unión entre metal y acrílico.",
+        "La inmersión efervescente diaria durante 3 a 5 minutos —o toda la noche si el fabricante de la tableta lo indica— neutraliza olores y reduce los microorganismos sin dañar los ganchos de cromo-cobalto, siempre que evites productos con lejía o hipoclorito."
+      ],
+      "table": {
+        "caption": "Productos adecuados e inadecuados para prótesis removibles",
+        "headers": [
+          "Producto de limpieza",
+          "Efecto sobre acrílico y metal",
+          "Frecuencia recomendada",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "Jabón neutro líquido + cepillo prótesis",
+            "Elimina restos sin rayar la resina",
+            "Después de cada comida",
+            "Imprescindible"
+          ],
+          [
+            "Tabletas efervescentes (Corega / Polident)",
+            "Desinfecta poros sin corroer cromo-cobalto",
+            "1 vez al día (noche)",
+            "Muy recomendable"
+          ],
+          [
+            "Pasta de dientes convencional",
+            "Raya el acrílico y favorece manchas",
+            "Nunca",
+            "Evitar"
+          ],
+          [
+            "Lejía doméstica diluida",
+            "Decolora la resina rosa y oxida metales",
+            "Nunca en esqueléticos",
+            "Prohibido"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo cuidar encías desdentadas y dientes pilares con cepillo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Tener una prótesis removible no significa abandonar el cepillado de la boca. Si conservas dientes naturales propios sobre los que se apoyan los ganchos de un esquelético, esas piezas soportan una carga masticatoria extra y acumulan placa bacteriana alrededor de los retenedores metálicos y en el margen gingival.",
+        "Limpia esos dientes pilares con un cepillo eléctrico en modo suave y un cabezal blando como el Oral-B Sensitive Clean EB60 o el Philips Sonicare G2, utilizando pasta fluorada de 1450 ppm para proteger las raíces expuestas frente a caries cervicales. Si eres portador de prótesis completa sin dientes, utiliza un cepillo ultrasuave para masajear las crestas gingivales, el paladar y el dorso de la lengua una vez al día, activando la circulación local y retirando cualquier resto de adhesivo protésico."
+      ]
+    },
+    {
+      "heading": "Cómo retirar restos de adhesivo dental y guardar la prótesis de noche",
+      "level": 2,
+      "paragraphs": [
+        "Los restos de crema fijadora suelen quedar pegados tanto al paladar como al interior de la prótesis. Para retirarlos de la boca sin irritar la mucosa, enjuágate con agua tibia y pasa una gasa húmeda o un cepillo ultrasuave por la encía con movimientos circulares lentos.",
+        "Una vez limpia la prótesis con cepillo y pastilla efervescente, aclárala bajo el grifo durante veinte segundos y guárdala sumergida en un estuche específico con agua limpia (sin añadir nada si ya completó su ciclo efervescente) para evitar que el acrílico se reseque y sufra microcontracciones. Si notas que la prótesis baila más de lo habitual o necesitas aplicar crema fijadora varias veces al día, acude al dentista para valorar un rebase clínico en lugar de aumentar la cantidad de adhesivo. Por la mañana, enjuágala de nuevo antes de colocarla en boca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar mi cepillo eléctrico para limpiar la dentadura postiza fuera de la boca?",
+      "answer": "No es lo más recomendable. Los cabezales eléctricos estándar están pensados para esmalte dental y tienen filamentos demasiado cortos para llegar a los recovecos internos de la prótesis; además, desgastarás el recambio en pocos días. Es mejor usar un cepillo manual específico de prótesis de doble cabezal."
+    },
+    {
+      "question": "¿Cómo quitar el sarro duro incrustado en una prótesis antigua?",
+      "answer": "Si el sarro ya se ha calcificado formando una costra blanca o amarillenta, no intentes rasparlo con cuchillos, limas ni objetos metálicos porque dañarás el ajuste. Llévala a tu clínica dental para que la limpien en una cuba de ultrasonidos profesional y la pulan de nuevo."
+    },
+    {
+      "question": "¿Las pastillas limpiadoras sirven también para prótesis parciales con ganchos metálicos?",
+      "answer": "Sí, siempre que utilices tabletas formuladas específicamente para prótesis dentales (como Corega o Polident) y respetes el tiempo de inmersión indicado de 3 a 15 minutos. Evita dejarlas en soluciones ácidas caseras o lejía durante horas porque oscurecen el metal."
+    }
+  ],
+  "relatedSlugs": [
+    "fluor-1450-ppm-vs-hidroxiapatita-en-cepillado-electrico",
+    "cada-cuanto-cambiar-un-cepillo-interdental-y-como-enjuagarlo",
+    "como-quitar-sarro-y-manchas-de-cafe-en-ferula-de-descarga",
+    "por-que-no-debes-usar-tu-cabezal-electrico-para-limpiar-ferulas"
+  ],
+  "wordCount": 1054,
+  "readTime": "6 min de lectura"
+}

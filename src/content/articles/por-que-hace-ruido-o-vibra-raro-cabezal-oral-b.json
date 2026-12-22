@@ -1,0 +1,175 @@
+{
+  "id": 86,
+  "slug": "por-que-hace-ruido-o-vibra-raro-cabezal-oral-b",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Por Qué Hace Ruido Metálico o Pierde Fuerza tu Cabezal Oral-B",
+  "metaDescription": "Diagnóstico rápido para distinguir si el traqueteo viene de un cabezal compatible con holgura, del desgaste del engranaje plástico o de suciedad en el eje.",
+  "primaryKeyword": "cabezal oral b hace ruido raro",
+  "secondaryKeywords": [
+    "cepillo oral b suena fuerte",
+    "cabezal suelto oral b",
+    "engranaje cabezal roto",
+    "vibracion extraña oral b"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Eje oscilante estándar Oral-B (Braun)",
+    "compatibleHandles": "Vitality, Pro 1/2/3, Smart, Genius (no iO)",
+    "chargerCode": "Base 3757",
+    "bristleType": "Oscilación-rotación 2D/3D"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Recambio Original de Referencia",
+    "title": "Oral-B CrossAction EB50 (Pack Original con Tecnología CleanMaximiser)",
+    "subtitle": "Cabezal original con ajuste micrométrico al eje metálico del mango y engranaje interno de baja fricción.",
+    "features": [
+      "Ajuste exacto sin holguras sobre mangos Type 3756, 3757, 3765 y 3766",
+      "Filamentos en ángulo de 16° que avisan del desgaste cambiando de verde a amarillo",
+      "Incluye anillo de color identificativo y mecanismo sellado anti-cal"
+    ],
+    "queryES": "Oral-B CrossAction EB50 cabezales originales",
+    "queryUS": "Oral-B CrossAction replacement brush heads original",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ruido metálico, traqueteo o pérdida de par en un cepillo Oral-B clásico casi siempre se debe a tres causas: holgura en la boca de un cabezal genérico mal mecanizado, rotura o desgaste de la leva plástica interna del cabezal, o acumulación de pasta dentífrica seca y cal en el eje metálico del mango. Retira el cabezal y enciende el mango en vacío: si el eje gira silencioso, el problema está en el recambio.",
+  "sections": [
+    {
+      "heading": "La prueba definitiva en 5 segundos: mango en vacío vs. cabezal montado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por muerto el motor de tu cepillo eléctrico o comprar un cargador nuevo, realiza la prueba de aislamiento acústico. Extrae el cabezal tirando en línea recta, limpia la punta del eje metálico con un paño húmedo y pulsa el botón de encendido durante tres segundos sin nada acoplado.",
+        "Los mangos Oral-B de las gamas Vitality, Pro (Pro 1, Pro 3 3500), Smart y Genius utilizan un motor rotativo acoplado a un cigüeñal excéntrico que mueve el eje metálico en arcos alternos de unos 45 grados. En vacío, este mecanismo emite un zumbido continuo y uniforme de unos 58 a 65 dB. Si al retirar el cabezal el sonido metálico desaparece por completo, la electrónica, la batería y la transmisión interna del mango están sanas: la avería reside únicamente en el cabezal o en el punto de encaje."
+      ],
+      "bullets": [
+        "Sonido uniforme en vacío pero traqueteo agudo con el cabezal puesto: holgura axial o leva interna desgastada en el cabezal.",
+        "Chasquido o golpeteo metálico incluso sin cabezal: posible rotura del casquillo superior del mango o desgaste del engranaje interno del motor (habitual tras caídas sobre cerámica).",
+        "Zumbido lento, intermitente o con pérdida de fuerza al apoyar los filamentos: batería NiMH/Li-Ion agotada o pasta seca bloqueando el movimiento libre de la junta tórica del eje."
+      ],
+      "callout": {
+        "label": "Dato de taller",
+        "text": "En modelos antiguos como el Vitality 100 (Type 3710) o los Pro 600/750 (Type 3756), la junta de goma gris que rodea la base del eje metálico sella el interior contra la humedad. Nunca la perfores ni uses objetos metálicos punzantes para rascar sarro en esa zona."
+      }
+    },
+    {
+      "heading": "Cabezales compatibles baratos: la causa número uno del traqueteo",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de acoplamiento de los cabezales Oral-B estándar (como los EB50 CrossAction, EB60 Sensi UltraThin o EB20 Precision Clean) parece simple por fuera, pero por dentro aloja una pieza crítica: un deslizador con leva y muelle de retorno que convierte el movimiento lineal o de vaivén del eje en la oscilación-rotación del disco de cerdas.",
+        "En los recambios originales Braun/Oral-B, la tolerancia entre la ranura interna de plástico POM (polioximetileno) y la muesca plana del eje metálico es inferior a 0,1 milímetros. Muchos recambios compatibles de bajo coste moldean el tubo exterior en plástico ABS más blando y dejan holgura en la pestaña de enganche. Con apenas 8.800 oscilaciones por minuto (y hasta 40.000 pulsaciones en modelos 3D), esa holgura convierte cada cambio de sentido en un golpeteo seco que suena como si algo estuviera suelto dentro."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el tipo de sonido y vibración en Oral-B",
+        "headers": [
+          "Síntoma acústico / táctil",
+          "Causa mecánica probable",
+          "Pieza afectada",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Traqueteo hueco desde el primer día",
+            "Tolerancia excesiva en tubo de encaje",
+            "Cabezal compatible genérico",
+            "Cambiar a cabezal original (EB50, EB60, EB20)"
+          ],
+          [
+            "Pérdida brusca de fuerza al presionar",
+            "Leva interna partida o diente saltado",
+            "Engranaje plástico del cabezal",
+            "Desechar cabezal de inmediato"
+          ],
+          [
+            "Zumbido pesado y vibración en todo el mango",
+            "Eje frenado por pasta dentífrica solidificada",
+            "Hueco interno del cabezal y eje metálico",
+            "Remojar cabezal en agua tibia 10 min y limpiar eje"
+          ],
+          [
+            "Golpeteo metálico incluso sin cabezal",
+            "Holgura en casquillo o piñón motor dañado",
+            "Transmisión interna del mango",
+            "Revisar garantía o sustituir el mango"
+          ],
+          [
+            "Silbido agudo en gama Oral-B iO",
+            "Imán sucio o anillo de fricción seco",
+            "Cabezal iO Ultimate/Gentle Care",
+            "Aclarar base magnética y secar sin golpes"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Pasta seca y cal en el eje: cuando el problema es pura obstrucción",
+      "level": 2,
+      "paragraphs": [
+        "Si dejas el cabezal montado semana tras semana sin retirarlo después de cepillarte, la mezcla de saliva, carbonato cálcico de la pasta dental y cal del agua del grifo se filtra por el orificio inferior del cabezal y se cristaliza alrededor del vástago metálico.",
+        "Esa costra blanca actúa como un freno de fricción. El motor intenta completar los ciclos de oscilación y pulsación, pero parte de la energía se disipa golpeando contra el depósito sólido o haciendo resonar el tubo plástico del cabezal. El resultado es un sonido más ronco, menor amplitud de giro en las cerdas y un calentamiento ligero en el cuello del mango."
+      ],
+      "bullets": [
+        "Desmonta el cabezal tras cada cepillado nocturno y aclara tanto la punta metálica del mango como el orificio inferior del cabezal bajo el grifo con agua tibia.",
+        "Si ya existe una costra dura en el interior del cabezal, sumerge solo el cabezal en un vaso con agua tibia durante 15 minutos y sacúdelo después; evita usar vinagre puro sobre el mango para no resecar la junta de silicona.",
+        "Comprueba que el cabezal hace un pequeño clic o tope firme al bajar hasta el fondo del eje; si queda un espacio de 2 o 3 mm por culpa de residuos en el fondo del tubo, vibrará de forma errática."
+      ]
+    },
+    {
+      "heading": "Qué pasa en la gama Oral-B iO (iO 3 a iO 9): ruidos del motor magnético",
+      "level": 2,
+      "paragraphs": [
+        "Los cepillos Oral-B iO (Type 3758, 3753, 3776, entre otros) no utilizan engranajes mecánicos tradicionales ni ejes excéntricos con muelle. Emplean un motor magnético lineal sin escobillas que transmite microvibraciones directamente a las puntas de las cerdas mediante un sistema de suspensión magnético en la base del cabezal iO Ultimate Clean o Gentle Care.",
+        "Por eso, un iO sano suena mucho más grave y silencioso que un Pro 3 3500. Si un cabezal iO empieza a hacer un ruido de roce o zumbido metálico agudo, casi nunca es un engranaje roto, sino restos de pasta atrapados en el orificio trasero de ventilación del cabezal o un imán interno que ha recibido un golpe fuerte contra el lavabo y roza contra la pared del tubo."
+      ],
+      "callout": {
+        "label": "Advertencia de compatibilidad",
+        "text": "Nunca intentes forzar un cabezal estándar (EB50/EB20) en un mango Oral-B iO ni al revés. Aunque el diámetro parezca cercano a simple vista, la profundidad del vástago y el sistema de transmisión son incompatibles y puedes dañar la suspensión del mango."
+      }
+    },
+    {
+      "heading": "Cuándo dejar de usar ese cabezal y qué revisar en el mango",
+      "level": 2,
+      "paragraphs": [
+        "Un cabezal que vibra de forma irregular o ha perdido par de giro no solo resulta molesto al oído: reduce drásticamente la capacidad de desorganizar el biofilm dental y puede golpear el esmalte o las encías con impactos secos en lugar de barridos controlados. Además, forzar un motor con un cabezal gripado acelera la descarga de la batería y sobrecalienta el circuito de control.",
+        "Si tras probar un cabezal original nuevo y limpiar el eje metálico el mango sigue sonando a metal suelto o el eje gira sobre sí mismo con holgura al moverlo con los dedos, el desgaste está en el reductor interno del mango. En modelos con menos de dos años (o tres en España según fecha de compra), la garantía legal de Oral-B suele cubrir la sustitución de la unidad motora si no hay signos de golpe externo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que un cepillo Oral-B haga más ruido que un sónico Philips Sonicare?",
+      "answer": "Sí. Los Oral-B clásicos (Vitality, Pro, Smart, Genius) usan un mecanismo mecánico de engranajes y cigüeñal que oscila y pulsa, generando un sonido mecánico más audible (unos 60-68 dB). Los sónicos con motor magnético lineal, como Sonicare o la serie Oral-B iO, son notablemente más silenciosos porque eliminan el rozamiento de engranajes."
+    },
+    {
+      "question": "¿Por qué mi cabezal Oral-B nuevo gira bien en vacío pero se para al tocar los dientes?",
+      "answer": "Si el cabezal es genérico o tiene la leva interna partida, el eje metálico gira dentro del plástico sin arrastrar el disco de cerdas cuando aplicas presión. También ocurre si la batería del mango está al final de su vida útil y cae de voltaje en cuanto el motor encuentra resistencia."
+    },
+    {
+      "question": "¿Se puede lubricar el eje metálico del cepillo eléctrico con aceite o vaselina?",
+      "answer": "No es recomendable. Los lubricantes domésticos como el aceite multiusos o la vaselina degradan las juntas de goma y silicona que protegen la electrónica del agua, además de atraer polvo y restos de pasta dentífrica que empeoran la fricción. Basta con mantener el eje limpio y seco."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que desmontar el cabezal para evitar que se atasque?",
+      "answer": "Lo ideal es extraerlo al menos una vez al día, preferiblemente tras el último cepillado, para aclarar con agua tibia tanto el vástago del mango como el canal interior del cabezal y dejar que ambos se sequen por separado en posición vertical."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cabezales-oral-b-encias-sensibles-sangrantes",
+    "oral-b-sensi-ultrathin-eb60-sensitive-clean-analisis",
+    "tabla-compatibilidad-cabezales-oral-b-todos-los-modelos",
+    "por-que-cabezales-oral-b-estandar-no-sirven-en-io"
+  ],
+  "wordCount": 1535,
+  "readTime": "8 min de lectura"
+}

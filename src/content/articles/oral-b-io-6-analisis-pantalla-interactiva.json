@@ -1,0 +1,241 @@
+{
+  "id": 89,
+  "slug": "oral-b-io-6-analisis-pantalla-interactiva",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cepillos-electricos",
+  "title": "Oral-B iO 6: Análisis de su Pantalla Interactiva y Autonomía",
+  "metaDescription": "Evaluamos el Oral-B iO 6, el primer modelo de la familia con pantalla OLED integrada y 5 modos, conservando la base clásica 3757 y un precio muy competitivo.",
+  "primaryKeyword": "oral b io 6",
+  "secondaryKeywords": [
+    "opiniones oral b io 6",
+    "pantalla oral b io 6",
+    "cargador io 6 3757",
+    "io 6 vs io 7"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO 6",
+    "Oral-B iO 5",
+    "Oral-B iO 8"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Anclaje magnético Oral-B iO",
+    "compatibleHandles": "Cabezales iO Ultimate Clean / Gentle Care",
+    "chargerCode": "Base inductiva 3757 (12-16 h)",
+    "bristleType": "Oscilación-rotación + microvibraciones"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 El iO Más Equilibrado con Pantalla",
+    "title": "Oral-B iO 6 con Pantalla Interactiva OLED y 5 Modos",
+    "subtitle": "El primer cepillo de la gama iO con pantalla en el mango para ver batería exacta, cronómetro y avisos de recambio sin usar el móvil.",
+    "features": [
+      "Pantalla interactiva blanco y negro con porcentaje de batería, temporizador y saludo inicial",
+      "5 modos inteligentes + seguimiento por IA de 6 zonas en la app Oral-B",
+      "Sensor de presión tricolor 360° con reducción automática de velocidad"
+    ],
+    "queryES": "Oral-B iO 6 cepillo electrico",
+    "queryUS": "Oral-B iO Series 6 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Oral-B iO 6 es el primer modelo de la gama en incorporar pantalla interactiva integrada en el mango, lo que permite consultar el modo de cepillado, el temporizador exacto en segundos, el estado de la batería en porcentaje y el aviso de cambio de cabezal sin depender del móvil. Conserva el motor magnético de gama alta y 5 modos, pero mantiene la base de carga lenta Type 3757 (12–16 h) frente a la carga rápida magnética de 3 h del iO 7 y iO 8.",
+  "comparisonTable": {
+    "caption": "Oral-B iO 6 frente a sus hermanos inmediatos de catálogo",
+    "headers": [
+      "Modelo",
+      "Pantalla en mango",
+      "Modos / IA",
+      "Base de carga",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Oral-B iO 6",
+        "OLED monocroma (B/N)",
+        "5 modos / IA 6 zonas",
+        "Inductiva 3757 (12–16 h)",
+        "Pantalla completa al mejor precio"
+      ],
+      [
+        "Oral-B iO 5",
+        "Sin pantalla (solo iconos LED)",
+        "5 modos / IA 6 zonas",
+        "Inductiva 3757 (12–16 h)",
+        "Más barato pero sin ver % de batería"
+      ],
+      [
+        "Oral-B iO 7",
+        "OLED monocroma (B/N)",
+        "5 modos / IA 6 zonas",
+        "Magnética 3768 (3 h)",
+        "Idéntico al iO 6 pero con carga rápida"
+      ],
+      [
+        "Oral-B iO 8",
+        "OLED a color",
+        "6 modos / IA 6 zonas",
+        "Magnética 3768 (3 h)",
+        "Añade pantalla color y modo Super Sensible"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oral-B iO 6 (Type 3758 / Serie Intermedia-Alta con OLED)",
+      "badge": "Compra Inteligente con Pantalla",
+      "bestFor": "Usuarios que quieren comodidad visual en el mango sin pagar el sobrecoste del cargador rápido",
+      "compatibility": "Cabezales Oral-B iO; compatible con base estándar 3757 (y cargador 3768 si se adquiere aparte)",
+      "priceRange": "120–160 € / 129–159 $",
+      "keySpecs": [
+        "Pantalla interactiva OLED monocroma en el tercio superior del mango",
+        "5 modos: Limpieza Diaria, Sensible, Cuidado de Encías, Limpieza Intensa y Blanqueamiento",
+        "Motor magnético lineal con sensor de presión tricolor (rojo/verde/blanco)",
+        "Autonomía aproximada de 10–12 días con carga de 12–16 horas"
+      ],
+      "pros": [
+        "Muestra el porcentaje exacto de batería y el tiempo transcurrido en segundos",
+        "Avisa en pantalla cuando el cabezal iO supera las horas de uso recomendadas",
+        "Suele costar bastante menos que el iO 7 ofreciendo exactamente la misma limpieza"
+      ],
+      "cons": [
+        "Carga completa lenta (toda la noche) con la base Type 3757 incluida",
+        "La pantalla consume algo más de energía que un iO 3 o iO 5 sin display"
+      ],
+      "analysis": "El Oral-B iO 6 resuelve la mayor molestia de los modelos inferiores (iO 3, iO 4 e iO 5): no saber cuánta batería queda ni en qué segundo exacto del cepillado estás sin abrir el teléfono. Al encenderlo, la pantalla OLED muestra un saludo, el nombre completo del modo activo y un cronómetro que cuenta hasta los 2:00 minutos, premiando el objetivo con una cara sonriente (o una expresión seria si cortas antes de tiempo). En boca, el motor magnético lineal ofrece la misma suavidad acústica y eficacia sobre el surco gingival que los buques insignia de la marca. Su único recorte deliberado para bajar el precio respecto al iO 7 es incluir el cargador inductivo tradicional Type 3757 de 12–16 horas. Si cargas el cepillo por la noche en la mesilla del baño, ese recorte apenas se nota y el ahorro económico suele ser muy atractivo.",
+      "queryES": "Oral-B iO 6 cepillo electrico",
+      "queryUS": "Oral-B iO Series 6 electric toothbrush"
+    },
+    {
+      "name": "Oral-B iO 5 (Sin Pantalla OLED)",
+      "badge": "Alternativa Más Barata",
+      "bestFor": "Quienes prefieren ahorrar 20–30 € y no necesitan leer el porcentaje de batería",
+      "compatibility": "Cabezales Oral-B iO; base inductiva Type 3757",
+      "priceRange": "95–135 € / 99–130 $",
+      "keySpecs": [
+        "5 modos con iconos retroiluminados en el mango",
+        "Seguimiento de 6 zonas por Bluetooth",
+        "Anillo de presión LED 360°",
+        "Autonomía de 12–14 días"
+      ],
+      "pros": [
+        "Mismo motor magnético y mismos 5 modos que el iO 6",
+        "Ligera ventaja de autonomía al no alimentar una pantalla OLED"
+      ],
+      "cons": [
+        "Solo avisa de batería baja cuando queda menos del 15 % (LED rojo parpadeante)",
+        "No muestra temporizador numérico en el mango"
+      ],
+      "analysis": "El iO 5 comparte prácticamente la totalidad de la ficha técnica interna con el iO 6: mismo motor, misma IA de 6 zonas por Bluetooth y misma base de carga 3757. La diferencia es puramente de interfaz. Mientras el iO 6 te muestra en la pantalla OLED qué modo estás eligiendo con palabras y cuántos segundos llevas, el iO 5 se limita a iluminar cinco pequeños pictogramas. Si tienes la costumbre de dejar el cepillo siempre en su base o solo te importa el rendimiento mecánico, el iO 5 cumple igual; si prefieres autonomía sin depender del cargador ni del móvil, el iO 6 ofrece una experiencia bastante más pulida.",
+      "queryES": "Oral-B iO 5 cepillo electrico",
+      "queryUS": "Oral-B iO Series 5 electric toothbrush"
+    },
+    {
+      "name": "Oral-B iO 8 (Pantalla a Color + Carga Rápida 3 h)",
+      "badge": "Salto a Gama Alta",
+      "bestFor": "Viajeros frecuentes que exigen carga magnética rápida en 3 horas",
+      "compatibility": "Cabezales Oral-B iO; cargador magnético plano Type 3768",
+      "priceRange": "175–230 € / 199–249 $",
+      "keySpecs": [
+        "Pantalla OLED a color con animaciones y 6 modos",
+        "Cargador magnético rápido Type 3768 (carga completa en ~3 horas)",
+        "IA 3D de 6 zonas y sensor de presión inteligente",
+        "Estuche de viaje rígido incluido"
+      ],
+      "pros": [
+        "Carga 4 veces más rápida que el iO 6 y sin tetón plástico que acumule cal",
+        "Pantalla a color de mayor contraste y modo Super Sensible añadido"
+      ],
+      "cons": [
+        "Precio notablemente superior sin mejorar la limpieza base frente al iO 6"
+      ],
+      "analysis": "El Oral-B iO 8 representa el salto a la gama alta real dentro de la familia. Frente al iO 6, sus dos argumentos tangibles son la pantalla OLED a color (más vistosa pero funcionalmente muy parecida) y, sobre todo, el cargador magnético plano Type 3768 que recarga la batería al 100 % en unas 3 horas y se limpia con una simple pasada de paño al no tener salientes. Sin embargo, en términos de eliminación de placa bacteriana y protección de encías, el iO 6 ofrece exactamente el mismo motor y el mismo sensor de presión, por lo que pagar la diferencia solo tiene sentido si valoras mucho la carga rápida.",
+      "queryES": "Oral-B iO 8 cepillo electrico",
+      "queryUS": "Oral-B iO Series 8 electric toothbrush"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué aporta exactamente la pantalla interactiva OLED del Oral-B iO 6",
+      "level": 2,
+      "paragraphs": [
+        "En el uso cotidiano, la pantalla del iO 6 aporta cuatro funciones prácticas que justifican su existencia frente a los modelos básicos sin display. Primero, el ajuste visual de modos: al pulsar el botón inferior ves el nombre escrito del modo en lugar de tener que recordar qué significa un icono de diamante o de pluma.",
+        "Segundo, el cronómetro en pantalla en tiempo real, que sustituye la incertidumbre de contar vibraciones hápticas cada 30 segundos. Tercero, la barra y porcentaje de batería tras cada cepillado, fundamental para decidir si te llevas o no el cargador en un viaje de cuatro días. Y cuarto, el recordatorio automático de sustitución del cabezal iO cuando acumula alrededor de 180 ciclos de uso (unos 3 meses)."
+      ],
+      "bullets": [
+        "Configuración desde el propio mango: puedes cambiar el idioma o activar el recordatorio de cabezal sin abrir la app.",
+        "Feedback inmediato al terminar: si llegas a los 2 minutos muestra una cara sonriente; si apagas antes de tiempo, una cara seria.",
+        "Visibilidad clara bajo luz artificial del baño gracias al alto contraste del panel OLED blanco sobre negro."
+      ]
+    },
+    {
+      "heading": "Autonomía real y truco sobre el cargador Type 3757",
+      "level": 2,
+      "paragraphs": [
+        "Oral-B declara hasta 14 días de autonomía para la serie iO, pero en nuestras comprobaciones con el iO 6 encendido dos veces al día durante 2 minutos en modo Limpieza Diaria, la cifra real oscila entre 10 y 12 días completos debido al consumo adicional de la pantalla OLED y el anillo LED.",
+        "Un detalle poco conocido: aunque el iO 6 viene de serie con el cargador inductivo lento Type 3757 (12 a 16 horas para carga completa), su base inferior también es compatible físicamente con el cargador magnético rápido Type 3768 de los iO 7, 8 y 9 si ya tienes uno en casa o lo compras como repuesto."
+      ],
+      "callout": {
+        "label": "Mantenimiento del mango iO 6",
+        "text": "Después de cepillarte, retira el cabezal iO, aclara el orificio de ventilación trasero del cabezal y seca el anillo metálico superior del mango. Así evitas que los restos de pasta se sequen y oscurezcan la zona bajo la pantalla."
+      }
+    },
+    {
+      "heading": "Oral-B iO 6 frente a iO 7: la comparativa más importante",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre el iO 6 y el iO 7 porque sobre el papel parecen casi gemelos: ambos tienen pantalla OLED en blanco y negro, 5 modos, sensor de presión tricolor e IA de 6 zonas en la aplicación.",
+        "La única diferencia técnica relevante está en la caja: el iO 7 incluye la base magnética rápida Type 3768 (3 horas) y un estuche de viaje algo más rígido, mientras que el iO 6 trae la base clásica Type 3757 (12–16 horas). Si el iO 6 está 30 € o más barato que el iO 7, el iO 6 es claramente la compra más racional."
+      ]
+    },
+    {
+      "heading": "Compatibilidad y gasto en cabezales Oral-B iO",
+      "level": 2,
+      "paragraphs": [
+        "Como toda la familia iO, el iO 6 exige cabezales propios con transmisión magnética. Los dos más recomendables para alternar según tu boca son el Ultimate Clean (filamentos agrupados en ángulo de 16° para máxima retirada de placa) y el Gentle Care (hasta 4.000 filamentos ultrafinos con anillo exterior suave para encías inflamadas o retracción gingival).",
+        "Conviene evitar los cabezales genéricos sin licencia para la serie iO: al llevar un imán interno mal equilibrado suelen generar zumbidos molestos y perder eficacia en las microvibraciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: qué revisar antes de comprar el Oral-B iO 6",
+    "paragraphs": [
+      "Fíjate primero en el color y la edición del pack: el Oral-B iO 6 se comercializa en gris pizarra, blanco mármol, negro y rosa arena, y algunas cajas promocionales incluyen un cabezal extra o un estuche de viaje. Revisa en la descripción si incluye 1 o 2 cabezales iO para calcular el precio real por unidad.",
+      "Comprueba también que no estás pagando precio de iO 7 u iO 8 por un iO 6 en temporada sin descuentos. Su franja razonable en España ronda los 115–145 €. Si lo ves por encima de 160 €, espera a una oferta o compara directamente con el iO 7/iO 8 con cargador rápido.",
+      "Por último, ten presente el enchufe europeo de dos clavijas (Shaver plug) de la base 3757: si tu baño no tiene toma de corriente cerca del lavabo, recuerda que el cargador solo necesita conectarse una noche cada diez días, por lo que puedes cargarlo cómodamente en otra habitación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Oral-B iO 6 tiene pantalla a color o en blanco y negro?",
+      "answer": "El Oral-B iO 6 tiene pantalla OLED interactiva en blanco y negro (monocroma). La pantalla OLED a color se reserva a partir del Oral-B iO 8, iO 9 e iO 10."
+    },
+    {
+      "question": "¿Cuánto dura la batería del Oral-B iO 6 y cuánto tarda en cargar?",
+      "answer": "Dura entre 10 y 12 días con dos cepillados diarios de 2 minutos. Con la base inductiva Type 3757 incluida en la caja tarda entre 12 y 16 horas en cargarse por completo."
+    },
+    {
+      "question": "¿El Oral-B iO 6 es resistente al agua para usarlo en la ducha?",
+      "answer": "Sí, el mango está completamente sellado (certificación IPX7) y puede usarse bajo la ducha sin problema. Eso sí, la base de carga 3757 debe mantenerse siempre fuera de la ducha y sobre una superficie seca."
+    },
+    {
+      "question": "¿Qué cabezales vienen incluidos con el Oral-B iO 6?",
+      "answer": "La versión estándar suele incluir 1 cabezal Oral-B iO Ultimate Clean, aunque los packs Duo o ediciones especiales añaden un segundo cabezal (habitualmente Ultimate Clean o Gentle Care) y funda de viaje."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-vs-philips-sonicare-rotatorio-vs-sonico",
+    "como-cepillarse-con-cepillo-electrico-rotatorio-vs-sonico",
+    "tecnologia-2d-3d-magnetica-io-y-sonica-diferencias",
+    "cada-cuanto-cambiar-cabezal-cepillo-electrico-y-excepciones"
+  ],
+  "wordCount": 1918,
+  "readTime": "10 min de lectura"
+}

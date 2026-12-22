@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+:root {
+  --clinical-dark: #081828;
+  --clinical-dark-2: #0f2740;
+  --clinical-dark-3: #183a5c;
+  --porcelain: #f4f9fc;
+  --surface: #ffffff;
+  --ink: #0b2239;
+  --ink-muted: #476078;
+  --line: #d6e4ee;
+  --azure: #0077b6;
+  --azure-deep: #005b8f;
+  --aqua: #00b4d8;
+  --aqua-soft: #caf0f8;
+  --mint: #10b981;
+  --coral: #ea580c;
+  --coral-deep: #c2410c;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --serif: var(--font-serif), "Instrument Serif", Georgia, serif;
+  --wrap: 1240px;
+}
+
+@theme inline {
+  --color-clinical: #081828;
+  --color-clinical2: #0f2740;
+  --color-porcelain: #f4f9fc;
+  --color-ink: #0b2239;
+  --color-inkmuted: #476078;
+  --color-azure: #0077b6;
+  --color-aqua: #00b4d8;
+  --color-mint: #10b981;
+  --color-coral: #ea580c;
+  --color-line: #d6e4ee;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --font-serif: var(--font-serif), "Instrument Serif", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--porcelain);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--aqua);
+    outline-offset: 3px;
+  }
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@layer components {
+  .clinical-stage {
+    position: relative;
+    background-color: var(--clinical-dark);
+    background-image:
+      radial-gradient(ellipse 70% 58% at 50% 18%, rgba(0, 180, 216, 0.22) 0%, rgba(15, 39, 64, 0.92) 52%, #081828 100%),
+      radial-gradient(circle 480px at var(--mx, 50%) var(--my, 40%), rgba(16, 185, 129, 0.14), transparent 68%);
+    color: #f8fafc;
+    overflow: hidden;
+  }
+
+  .dental-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(202, 240, 248, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(202, 240, 248, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 78% 72% at 50% 42%, black 22%, transparent 90%);
+  }
+
+  .dental-card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: 0 10px 28px -18px rgba(11, 34, 57, 0.22);
+    transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+    will-change: transform;
+  }
+
+  .dental-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0, 180, 216, 0.65);
+    box-shadow: 0 22px 42px -20px rgba(11, 34, 57, 0.26);
+  }
+
+  .clinical-glass {
+    position: relative;
+    border-radius: 24px;
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.11) 0%,
+      rgba(255, 255, 255, 0.03) 55%,
+      rgba(0, 180, 216, 0.1) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow:
+      inset 0 1px 1px rgba(255, 255, 255, 0.32),
+      0 24px 48px -20px rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    will-change: transform;
+  }
+
+  .clinical-glass:hover {
+    transform: translateY(-3px);
+    border-color: rgba(0, 180, 216, 0.65);
+    box-shadow:
+      inset 0 1px 2px rgba(255, 255, 255, 0.45),
+      0 28px 54px -18px rgba(0, 0, 0, 0.78);
+  }
+
+  /* 60fps Dual-Direction Marquee (prunex1.com engine) */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.25rem;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .marquee-track {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2.25rem;
+    min-width: 100%;
+    animation: marqueeScroll 38s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 44s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+
+  /* Scroll Reveal (60fps GPU transform + opacity) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform, opacity;
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-100% - 2.25rem)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}

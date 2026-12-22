@@ -1,0 +1,163 @@
+{
+  "id": 228,
+  "slug": "cuanto-dura-un-cepillo-electrico-antes-de-cambiarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Cuántos Años Dura un Cepillo Eléctrico y Cuándo Conviene Renovar",
+  "metaDescription": "Vida útil real (3 a 6 años) según tipo de batería y mantenimiento, síntomas de pérdida de RPM y cuándo ya no compensa seguir con un mango fatigado.",
+  "primaryKeyword": "cuanto dura un cepillo de dientes electrico",
+  "secondaryKeywords": [
+    "vida util cepillo electrico",
+    "cuando cambiar mango cepillo",
+    "bateria muerta cepillo electrico",
+    "durabilidad oral b sonicare"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Pro 3 3500",
+    "Philips Sonicare 3100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Batería NiMH vs. Litio (Li-Ion)",
+    "compatibleHandles": "Oral-B Pro / iO / Philips Sonicare / Oclean",
+    "chargerCode": "Base inductiva 3757 / USB-C"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Renovación Fiable",
+    "title": "Oral-B Pro 3 3500 con Batería de Ion-Litio y Sensor de Presión",
+    "subtitle": "El salto lógico cuando un mango antiguo NiMH pierde fuerza: batería de litio duradera, control de presión 360° y compatibilidad con cabezales EB.",
+    "features": [
+      "Batería de Ion-Litio con autonomía superior a 2 semanas",
+      "Sensor de presión luminoso visible de 360 grados",
+      "Compatible con tus recambios actuales Oral-B EB50, EB60 o EB20"
+    ],
+    "queryES": "oral b pro 3 3500 cepillo electrico",
+    "queryUS": "oral b pro 3000 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cepillo de dientes eléctrico dura de media entre 3 y 6 años en condiciones normales de uso. Los modelos básicos con batería de níquel-hidruro metálico (NiMH) suelen degradarse entre los 2 y 3,5 años, mientras que los mangos con batería de ion-litio (Li-Ion) mantienen su potencia entre 4 y 6 años o más. Conviene renovarlo cuando la carga dura menos de 3 días, caen las revoluciones por minuto bajo presión o falla el sellado contra la humedad.",
+  "sections": [
+    {
+      "heading": "Vida útil real según el tipo de batería: NiMH frente a Ion-Litio",
+      "level": 2,
+      "paragraphs": [
+        "El componente que marca el final de la vida útil de casi todos los cepillos eléctricos no es el motor, sino la batería sellada en su interior. Por motivos de estanqueidad IPX7, los fabricantes sueldan la pila a la placa electrónica, de modo que no está pensada para ser reemplazada por el usuario.",
+        "Los modelos de entrada históricos (como los Oral-B Vitality clásicos o antiguos Pro 500/600) montan celdas NiMH, más económicas pero sensibles al efecto memoria y al sobrecalentamiento por carga continua. En cambio, los modelos actuales de gama media y alta (Oral-B Pro 3, serie iO, Philips Sonicare 3100/4100/ProtectiveClean, Oclean) emplean baterías de Ion-Litio que soportan muchos más ciclos manteniendo el voltaje estable."
+      ],
+      "table": {
+        "caption": "Longevidad media estimada según arquitectura del cepillo eléctrico",
+        "headers": [
+          "Tipo de cepillo / batería",
+          "Vida útil habitual",
+          "Autonomía inicial",
+          "Causa principal de retirada"
+        ],
+        "rows": [
+          [
+            "Gama básica NiMH (ej. Vitality clásico)",
+            "2 a 3,5 años",
+            "5 a 7 días",
+            "Degradación rápida de batería y caída de RPM"
+          ],
+          [
+            "Gama media/alta Ion-Litio (Pro 3, Sonicare)",
+            "4 a 6 años",
+            "14 a 21 días",
+            "Desgaste de juntas de goma o fatiga del motor tras años"
+          ],
+          [
+            "Sónicos chinos económicos USB-C",
+            "2 a 4 años",
+            "25 a 60 días",
+            "Filtración por puerto USB mal cerrado o electrónica"
+          ],
+          [
+            "Cepillos a pilas AA/AAA (ej. Philips One)",
+            "3 a 5 años",
+            "Según pila",
+            "Sulfatación de contactos si se olvidan pilas gastadas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cinco síntomas claros de que tu mango ya está fatigado",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas siguen usando su cepillo eléctrico durante años después de que haya perdido eficacia clínica, simplemente porque el motor todavía hace ruido al encenderse. El problema es que un motor subalimentado pierde par de giro o amplitud sónica en cuanto apoyas las cerdas sobre el diente.",
+        "Si identificas dos o más de las señales siguientes, el cabezal nuevo que acabas de comprar no podrá limpiar correctamente porque la base ya no le entrega energía suficiente."
+      ],
+      "bullets": [
+        "Autonomía mínima: pasa de durar una o dos semanas a pedir cargador tras solo dos o tres cepillados de 2 minutos.",
+        "Caída de revoluciones (RPM) o vibración: el sonido se vuelve grave y lento en cuanto presionas ligeramente contra los molares.",
+        "Zumbido metálico o traqueteo interno: indica holgura en el eje transmisor o desgaste de los rodamientos del motor.",
+        "Humedad o moho bajo la goma del botón: las juntas tóricas se han agrietado y entra agua hacia la placa.",
+        "El botón de encendido falla o se queda atascado por acumulación interna de pasta seca."
+      ]
+    },
+    {
+      "heading": "Por qué dejar el cepillo siempre en el cargador acorta su vida",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy frecuente es si resulta perjudicial dejar el cepillo apoyado permanentemente en su base inductiva. En los modelos antiguos NiMH sí aceleraba el desgaste térmico si la base estaba siempre conectada, aunque estaban diseñados para tolerarlo durante un par de años.",
+        "En los cepillos modernos con batería de Ion-Litio, la gestión electrónica corta la carga al llegar al 100 %, pero mantener cualquier celda de litio constantemente al máximo de voltaje y en un baño cálido reduce su capacidad total a largo plazo. Lo más recomendable es cargarlo por completo cuando parpadee el testigo de batería baja y guardar el cargador en un cajón hasta el siguiente ciclo."
+      ],
+      "callout": {
+        "label": "Truco de Mantenimiento",
+        "text": "Si te vas de viaje dos semanas, no dejes el cepillo descargado al 0 % en casa; guárdalo aproximadamente al 50-70 % de batería para preservar la química del litio."
+      }
+    },
+    {
+      "heading": "Mantenimiento básico para alargar el mango más allá de los 5 años",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de averías prematuras no ocurren por defectos de fábrica, sino por restos de dentífrico que se solidifican alrededor del eje metálico y de la junta superior del mango. Esa pasta seca actúa como una lija cada vez que el eje oscila y acaba rajando el retén de silicona por donde se filtra agua al circuito.",
+        "Adquirir el hábito de retirar el cabezal tras el cepillado nocturno, enjuagar el eje con agua tibia durante cinco segundos y secar el cuerpo con la toalla evita la corrosión interna y mantiene el anclaje suave."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene renovar en lugar de intentar reparar",
+      "level": 2,
+      "paragraphs": [
+        "En cepillos de menos de 60 euros, cambiar la batería soldada fuera de garantía rara vez compensa el coste de envío, mano de obra y pérdida de estanqueidad garantizada. Si tu mango tiene más de cuatro años y falla la batería o el eje vibra con holgura, renovar el cuerpo aprovechando los recambios que ya tienes en casa es la decisión más lógica.",
+        "Además, los modelos actuales de gama media incluyen mejoras que antes solo estaban en cepillos de 150 euros, como el sensor de presión luminoso de 360 grados, baterías de Ion-Litio de dos semanas reales y temporizadores precisos que protegen tus encías."
+      ]
+    }
+  ],
+  "recommendedProductFallback": null,
+  "faqs": [
+    {
+      "question": "¿Es normal que un cepillo eléctrico dure menos de dos años?",
+      "answer": "No es lo habitual. Si un mango de marca reconocida pierde la batería o deja de vibrar antes de los dos años (o tres en España dentro del plazo legal de garantía), suele tratarse de un defecto de celda o filtración y conviene tramitar la garantía."
+    },
+    {
+      "question": "¿Puedo usar mis cabezales antiguos si compro un mango nuevo?",
+      "answer": "Sí, siempre que te mantengas dentro del mismo sistema mecánico. Si tenías un Oral-B Vitality o Pro antiguo y compras un Oral-B Pro 3 o Smart, tus cabezales EB50 o EB60 seguirán encajando igual; solo cambiarías de sistema si pasas a la serie Oral-B iO o a Philips Sonicare."
+    },
+    {
+      "question": "¿Gasta mucha electricidad tener el cargador del cepillo enchufado todo el día?",
+      "answer": "El consumo en reposo de una base inductiva moderna es muy bajo (entre 0,5 W y 1 W), pero desenchufarla cuando el cepillo ya está cargado ahorra energía fantasma y evita mantener la batería de litio bajo carga constante."
+    },
+    {
+      "question": "¿Cómo sé si el problema es del cabezal o del motor del cepillo?",
+      "answer": "Quita el cabezal y enciende el cepillo. Si el eje metálico vibra o gira con fuerza y ritmo constante sin el cabezal, pero al colocar uno nuevo notas ruido raro o poca fuerza, prueba con otro recambio nuevo antes de dar por muerto el mango."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cepillos-electricos-bitvae-y-cecotec-economicos",
+    "mejores-cepillos-electricos-sonicos-amazon",
+    "mejores-cepillos-electricos-baratos-menos-35-euros",
+    "mejores-cepillos-electricos-sensor-presion-encias-sensibles"
+  ],
+  "wordCount": 1184,
+  "readTime": "6 min de lectura"
+}

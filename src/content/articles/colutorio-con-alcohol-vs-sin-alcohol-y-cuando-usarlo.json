@@ -1,0 +1,155 @@
+{
+  "id": 200,
+  "slug": "colutorio-con-alcohol-vs-sin-alcohol-y-cuando-usarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Colutorio Con Alcohol vs Sin Alcohol: Cuándo Usarlo en tu Rutina",
+  "metaDescription": "Por qué los enjuagues con alcohol resecan la mucosa oral, por qué conviene separar el colutorio del cepillado con pasta de 1.450 ppm y cuándo usar clorhexidina.",
+  "primaryKeyword": "colutorio con alcohol o sin alcohol",
+  "secondaryKeywords": [
+    "enjuague bucal despues cepillado",
+    "sequedad bucal colutorio alcohol",
+    "clorhexidina mancha dientes",
+    "cuando usar colutorio fluor"
+  ],
+  "amazonBrandsModels": [
+    "Vitis Encías Pasta"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Higiene química complementaria (enjuagues sin alcohol)",
+    "compatibleHandles": "Apto tras cepillado eléctrico rotatorio o sónico (separado en horario)",
+    "bristleType": "Complemento para mucosas, encías y control de biofilm"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Higiene Gingival Segura",
+    "title": "Vitis Encías Pasta Dentífrica + Gama Sin Alcohol",
+    "subtitle": "Fórmula sin alcohol con flúor 1.450 ppm y cloruro de cetilpiridinio (CPC) para proteger encías sin resecar la mucosa.",
+    "features": [
+      "1.450 ppm de ion flúor para remineralización diaria del esmalte",
+      "Cloruro de cetilpiridinio (CPC) y provitamina B5 para el cuidado gingival",
+      "Libre de alcohol etílico para evitar xerostomía e irritación mucosa"
+    ],
+    "queryES": "Vitis Encias pasta dentifrica colutorio sin alcohol",
+    "queryUS": "Alcohol free fluoride mouthwash CPC sensitive gums",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Salvo indicación médica muy puntual, elige siempre un colutorio sin alcohol. El etanol en concentraciones del 14 % al 27 % deshidrata la mucosa oral, reduce la saliva protectora y empeora la halitosis a medio plazo. Además, nunca uses un enjuague justo después de cepillarte con pasta de 1.450 ppm de flúor, porque diluyes su concentración protectora; resérvalo para otro momento del día.",
+  "sections": [
+    {
+      "heading": "Qué hace realmente el alcohol en un enjuague bucal",
+      "level": 2,
+      "paragraphs": [
+        "En las fórmulas clásicas de supermercado, el alcohol etílico (etanol) no se añade para desinfectar más que un antiséptico moderno, sino como disolvente barato para aceites esenciales como el mentol, el eucaliptol o el timol. Esa sensación intensa de frescor y picor inmediato suele confundirse con una limpieza superior, cuando en realidad responde a una irritación térmica y química de las terminaciones nerviosas de la mucosa.",
+        "El problema clínico del uso diario de colutorios con alcohol es la alteración de la película salival. La saliva actúa como tampón natural frente a los ácidos bacterianos y lubrica los tejidos blandos. Al deshidratar la mucosa, el etanol favorece la descamación epitelial y reduce temporalmente el flujo salival, creando un entorno más propicio para que las bacterias anaerobias del dorso lingual generen compuestos sulfurados volátiles responsables del mal aliento de rebote."
+      ],
+      "bullets": [
+        "Provoca escozor en pacientes con aftas, mucositis, liquen plano o encías inflamadas.",
+        "Agrava la xerostomía (boca seca) en personas polimedicadas o de edad avanzada.",
+        "Puede ablandar o deteriorar ligeramente la superficie de ciertos materiales provisionales y resinas compuestas si la exposición es frecuente."
+      ]
+    },
+    {
+      "heading": "El error del horario: por qué separar el colutorio del cepillado",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los hábitos más extendidos —cepillarse los dientes con el cepillo eléctrico, escupir la pasta y enjuagarse acto seguido con colutorio— reduce la eficacia anticaries del dentífrico. La inmensa mayoría de pastas para adultos contienen 1.450 ppm (partes por millón) de flúor, mientras que un colutorio estándar suele aportar entre 225 ppm y 450 ppm.",
+        "Si te enjuagas justo al terminar el cepillado, arrastras y diluyes una concentración de 1.450 ppm para sustituirla por otra cinco o seis veces menor. La recomendación actual de las sociedades de odontología preventiva consiste en cepillar durante 2 minutos, escupir el exceso de espuma sin aclarar con agua ni con colutorio, y reservar el enjuague sin alcohol para después de la comida del mediodía o a media tarde, cuando no te cepillas."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Escupir, no aclarar tras el cepillado nocturno; usar el colutorio sin alcohol (por ejemplo tras el almuerzo o tras usar el irrigador) para sumar una dosis extra de flúor o antiséptico durante el día."
+      }
+    },
+    {
+      "heading": "Cuándo elegir cada principio activo según tu boca",
+      "level": 2,
+      "paragraphs": [
+        "Un colutorio sin alcohol no es un producto genérico único: su utilidad depende por completo del principio activo que contenga. Un usuario con alto riesgo de caries necesita flúor sódico, mientras que un paciente con gingivitis activa se beneficiará más de un antiséptico suave como el cloruro de cetilpiridinio (CPC) o de tratamientos pautados de clorhexidina.",
+        "Lee siempre la etiqueta trasera para confirmar que la fórmula indica '0 % alcohol' y comprueba la concentración exacta del ingrediente principal antes de incorporarlo a tu rutina."
+      ],
+      "table": {
+        "caption": "Guía de selección de colutorios sin alcohol por principio activo y duración",
+        "headers": [
+          "Principio activo",
+          "Indicación principal",
+          "Pauta recomendada",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Fluoruro sódico (225–450 ppm)",
+            "Prevención de caries y ortodoncia",
+            "Uso diario tras comidas sin cepillado",
+            "No ingerir; separar del cepillado nocturno"
+          ],
+          [
+            "Cloruro de cetilpiridinio (CPC 0,05–0,07 %)",
+            "Control diario de placa y gingivitis leve",
+            "Uso diario o en ciclos de mantenimiento",
+            "Muy baja tasa de tinción dental"
+          ],
+          [
+            "Nitrato potásico / Arginina",
+            "Hipersensibilidad dental al frío",
+            "2 veces al día separado del cepillado",
+            "Requiere uso continuo 2–3 semanas"
+          ],
+          [
+            "Clorhexidina (0,12 % o 0,20 %)",
+            "Postcirugía, extracciones o periodontitis aguda",
+            "Máximo 7 a 14 días bajo prescripción",
+            "Tiñe dientes y lengua; altera el gusto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Clorhexidina: el antiséptico de choque que no debe usarse a diario",
+      "level": 2,
+      "paragraphs": [
+        "La digluconato de clorhexidina al 0,12 % o al 0,20 % sigue siendo el estándar de referencia frente a infecciones periodontales agudas, tras la colocación de implantes o después de una extracción dental, porque se adhiere a la mucosa y libera su efecto bactericida durante 8 a 12 horas.",
+        "Sin embargo, su uso prolongado más allá de dos semanas sin control odontológico genera efectos secundarios predecibles: manchas marrones intensas en el esmalte, tinciones en empastes y dorso lingual, alteración temporal del sentido del gusto (disgeusia) y aumento de la formación de cálculo supragingival. Además, la clorhexidina pierde eficacia si interactúa con el lauril sulfato sódico (SLS) presente en muchas pastas dentífricas comunes; por eso conviene esperar al menos 30 minutos entre el cepillado con pasta convencional y el enjuague con clorhexidina."
+      ]
+    },
+    {
+      "heading": "Cómo integrarlo con cepillo eléctrico, hilo e irrigador",
+      "level": 2,
+      "paragraphs": [
+        "Ningún colutorio, por caro o potente que sea, sustituye a la desorganización mecánica del biofilm dental mediante el cepillado eléctrico y la limpieza interdental. El enjuague líquido no penetra eficazmente en la placa madura ni alcanza más allá de 1 o 2 milímetros bajo la encía.",
+        "Si utilizas irrigador bucal, llena el depósito con agua tibia limpia en lugar de verter colutorios densos o con alcohol que pueden dañar las juntas de goma internas. En caso de querer aplicar un enjuague sin alcohol en bolsas periodontales específicas, hazlo tras terminar la irrigación o consulta si tu equipo admite dilución 1:10 con posterior aclarado del circuito con agua sola."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El colutorio con alcohol desinfecta más que uno sin alcohol?",
+      "answer": "No en la higiene diaria. La capacidad antiséptica real procede de ingredientes como el cloruro de cetilpiridinio (CPC), los aceites esenciales estabilizados o la clorhexidina, todos ellos disponibles en fórmulas 0 % alcohol igual de eficaces pero respetuosas con la saliva y la mucosa."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar tras usar un colutorio antes de beber agua?",
+      "answer": "Lo recomendable es evitar beber agua, comer o enjuagarse durante al menos 30 minutos después de escupir el colutorio. Así permites que el flúor o los agentes desensibilizantes permanezcan en contacto con el esmalte y los túbulos dentinarios el tiempo suficiente para actuar."
+    },
+    {
+      "question": "¿Puedo usar colutorio si tengo implantes dentales?",
+      "answer": "Sí, pero evita los enjuagues con alcohol y busca fórmulas sin alcohol con CPC o ácido hialurónico para el mantenimiento diario alrededor de las coronas sobre implantes. Si el periodoncista te pauta clorhexidina tras la cirugía, úsala solo durante los días exactos indicados."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-pasta-dientes-poner-en-cabezal-electrico-adultos-ninos",
+    "como-usar-revelador-de-placa-para-auditar-tu-cepillado",
+    "como-usar-raspador-lingual-sin-arcadas-ni-irritar-papilas",
+    "seda-dental-cinta-teflon-o-palillos-flosser-cual-conviene"
+  ],
+  "wordCount": 1136,
+  "readTime": "6 min de lectura"
+}

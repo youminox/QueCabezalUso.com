@@ -1,0 +1,181 @@
+{
+  "id": 66,
+  "slug": "que-nivel-de-presion-psi-usar-en-el-irrigador-bucal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Qué Nivel de Presión (PSI) Usar en tu Irrigador según tus Encías",
+  "metaDescription": "Tabla orientativa de PSI y diales (1 a 10) para principiantes, encías sangrantes, implantes, ortodoncia y usuarios experimentados sin lastimar la papila.",
+  "primaryKeyword": "que presion usar en el irrigador bucal",
+  "secondaryKeywords": [
+    "psi irrigador bucal recomendado",
+    "presion adecuada waterpik",
+    "niveles 1 a 10 irrigador",
+    "demasiada presion irrigador"
+  ],
+  "amazonBrandsModels": [
+    "Waterpik WP-660EU"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Rango hidráulico de 10 a 100 PSI (diales 1–10 en sobremesa)",
+    "compatibleHandles": "Waterpik WP-660EU, WP-100, WP-560, Panasonic EW-DJ, Apiker",
+    "bristleType": "Calibración progresiva según estado gingival"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Regulación precisa de 10 a 100 PSI",
+    "title": "Waterpik Ultra Professional WP-660EU Irrigador Bucal",
+    "subtitle": "Control continuo mediante dial de 10 niveles (desde 10 PSI suaves hasta 100 PSI de máxima potencia) y botón de pausa integrado en el mango.",
+    "features": [
+      "Dial de 10 posiciones para adaptar la presión milímetro a milímetro",
+      "Modo Hydro-Pulse Massage específico para estimular encías sensibles",
+      "Incluye boquilla subgingival PP-100E diseñada para baja presión (1–3)"
+    ],
+    "queryES": "Waterpik Ultra Professional WP-660EU irrigador",
+    "queryUS": "Waterpik Aquarius WP-660 water flosser",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si eres principiante o tienes encías inflamadas, empieza siempre entre 10 y 30 PSI (niveles 1 a 3 en un dial de 10 posiciones) durante la primera semana. Para el mantenimiento diario de encías sanas, implantes u ortodoncia, el rango clínico óptimo se sitúa entre 45 y 70 PSI (niveles 4 a 7). Usar el nivel máximo de 90–100 PSI no limpia mejor y puede lesionar la papila gingival o provocar dolor por sensibilidad.",
+  "sections": [
+    {
+      "heading": "Qué significan los PSI y por qué más presión no equivale a mejor limpieza",
+      "level": 2,
+      "paragraphs": [
+        "La unidad PSI (libras por pulgada cuadrada) mide la fuerza con la que el chorro de agua impacta sobre el margen de la encía. La mayoría de irrigadores de sobremesa modernos operan en una horquilla de 10 a 100 PSI repartida en 10 pasos de dial, mientras que los modelos portátiles suelen ofrecer entre 30 y 90 PSI en 3 o 4 niveles predefinidos.",
+        "Uno de los errores más frecuentes al estrenar un irrigador es subir el dial al 9 o al 10 desde el primer día pensando que arrastrará más placa. En realidad, la eficacia de un irrigador depende de las pulsaciones por minuto (1.200–1.400 pulsos) y de dirigir la boquilla en ángulo de 90 grados hacia la línea gingival, no de golpear el tejido blando con fuerza excesiva."
+      ],
+      "bullets": [
+        "Una presión excesiva puede provocar microdesgarros en el epitelio del surco gingival.",
+        "Si sientes pinchazos, escozor agudo o ves retracción en la papila interdental, estás usando demasiados PSI.",
+        "En dientes con cuellos expuestos, el agua fría a alta presión multiplica la sensibilidad térmica."
+      ]
+    },
+    {
+      "heading": "Tabla orientativa de PSI y niveles (1 a 10) según tu situación bucal",
+      "level": 2,
+      "paragraphs": [
+        "Dado que cada fabricante escala sus botones de forma distinta, utilizar la equivalencia aproximada en PSI junto con los diales clásicos de Waterpik te ayudará a calibrar tu equipo con seguridad."
+      ],
+      "table": {
+        "caption": "Presión recomendada en PSI y dial (escala 1–10) según perfil clínico",
+        "headers": [
+          "Perfil / Situación Clínica",
+          "Presión (PSI)",
+          "Dial en Sobremesa (1–10)",
+          "Modo en Portátil (3–4 niveles)"
+        ],
+        "rows": [
+          [
+            "Primera semana / Principiantes",
+            "10–30 PSI",
+            "Nivel 1 a 3",
+            "Modo Soft / Low"
+          ],
+          [
+            "Encías sangrantes o gingivitis activa",
+            "20–40 PSI",
+            "Nivel 2 a 4",
+            "Modo Soft / Pulse"
+          ],
+          [
+            "Bolsas periodontales (boquilla Pik Pocket)",
+            "10–20 PSI",
+            "Nivel 1 (máx. 2)",
+            "Solo nivel mínimo (con boquilla PP)"
+          ],
+          [
+            "Implantes dentales y coronas",
+            "40–60 PSI",
+            "Nivel 4 a 6",
+            "Modo Normal / Medium"
+          ],
+          [
+            "Ortodoncia con brackets",
+            "50–75 PSI",
+            "Nivel 5 a 7",
+            "Modo Normal / Medium"
+          ],
+          [
+            "Encías sanas (mantenimiento diario)",
+            "50–80 PSI",
+            "Nivel 5 a 8",
+            "Modo Normal o High"
+          ],
+          [
+            "Uso máximo (puentes muy cerrados)",
+            "85–100 PSI",
+            "Nivel 9 a 10",
+            "Modo High / Turbo (puntual)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo calibrar la presión correcta en cuatro pasos sin dañar la papila",
+      "level": 2,
+      "paragraphs": [
+        "La adaptación progresiva es la clave para que tus encías toleren una presión terapéutica eficaz en dos semanas sin sangrado ni molestias. Sigue este protocolo de ajuste gradual:",
+        "Empieza llenando el depósito con agua tibia (alrededor de 35–37 °C) para eliminar la sensación de choque térmico. Coloca la boquilla dentro de la boca antes de encender el flujo, inclínate sobre el lavabo con los labios semicerrados y comienza en el nivel 2 durante cuatro o cinco días. Sube un punto cada tres días hasta alcanzar el nivel 5 o 6, donde notarás una limpieza firme y agradable sin dolor."
+      ],
+      "callout": {
+        "label": "Advertencia Boquilla Subgingival",
+        "text": "Si utilizas la boquilla de punta de silicona blanda (Waterpik PP-100E Pik Pocket) para irrigar dentro de una bolsa periodontal, NUNCA superes el nivel 1 o 2 del dial. Usarla a alta presión puede dañar la punta de goma e impulsar bacterias hacia el fondo del tejido."
+      }
+    },
+    {
+      "heading": "Diferencias de control de presión entre irrigadores de sobremesa y portátiles",
+      "level": 2,
+      "paragraphs": [
+        "Una limitación habitual de los irrigadores portátiles de viaje (como Waterpik WP-560 o modelos USB de 3 modos) es que su nivel más bajo suele arrancar ya en 40 o 45 PSI. Para un usuario con encías sanas resulta perfecto, pero para alguien con gingivitis severa o sensibilidad tras un curetaje puede resultar demasiado fuerte el primer día.",
+        "Por eso, si estás en tratamiento periodontal, tienes implantes recientes o sangrado frecuente, un irrigador de sobremesa con dial continuo de 10 posiciones ofrece un control mucho más seguro gracias a sus niveles 1, 2 y 3 realmente suaves."
+      ],
+      "bullets": [
+        "Sobremesa (10 niveles): permite ajustar en saltos suaves de ~9 PSI por punto.",
+        "Portátil (3 niveles): saltos bruscos de ~20-25 PSI entre Soft, Normal y High.",
+        "Algunos modelos portátiles modernos añaden modo DIY o personalizado para bajar a 20 PSI."
+      ]
+    },
+    {
+      "heading": "Señales de alerta que indican que debes bajar el dial",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros días con un irrigador es normal observar un ligero sangrado puntual en zonas donde existía inflamación previa por acumulación de placa; ese sangrado debería desaparecer en 7 a 10 días de uso constante.",
+        "Sin embargo, si el sangrado aumenta tras dos semanas, sientes dolor agudo al pasar por los espacios entre dientes o notas que el chorro provoca sensibilidad persistente al frío, baja inmediatamente dos niveles en el dial y revisa que no estés apuntando perpendicularmente hacia dentro de la encía sino siguiendo su contorno en un ángulo de 90 grados respecto al diente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que me sangren las encías al usar el irrigador los primeros días?",
+      "answer": "Sí, si tus encías estaban previamente inflamadas por placa acumulada, es habitual un sangrado leve durante la primera semana. Empieza en nivel 2 o 3 con agua tibia; a medida que la encía se desinflama, el sangrado debería remitir en 7 a 10 días. Si persiste o empeora, consulta a tu dentista."
+    },
+    {
+      "question": "¿Qué nivel de Waterpik recomiendan los dentistas para uso diario?",
+      "answer": "Para un adulto con encías sanas, la mayoría de higienistas y fabricantes recomiendan situar el dial entre los niveles 5 y 7 (aproximadamente entre 50 y 75 PSI). Es el punto de equilibrio donde el chorro desaloja restos con eficacia sin traumatizar los tejidos blandos."
+    },
+    {
+      "question": "¿Puedo usar la máxima presión (nivel 10) si ya estoy acostumbrado?",
+      "answer": "Aunque muchos usuarios experimentados toleran el nivel 8 o 9 sin dolor, mantener el nivel 10 de forma habitual no aporta mayor limpieza clínica sobre el nivel 7 y aumenta el riesgo de irritar la papila interdental o generar sensibilidad en cuellos expuestos."
+    },
+    {
+      "question": "¿Qué presión usar alrededor de implantes dentales?",
+      "answer": "Alrededor de implantes se recomienda una presión moderada de 40 a 60 PSI (niveles 4 a 6 en sobremesa o modo Medium en portátil), utilizando preferiblemente una boquilla específica con penacho suave como la PS-100E para no dañar el sellado mucoso periimplantario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-irrigadores-bucales-sobremesa-portatiles",
+    "mejores-irrigadores-bucales-portatiles-viaje",
+    "mejores-boquillas-recambio-waterpik-jt100-od100-ps100",
+    "waterpik-ultra-professional-wp-660-aquarius-analisis"
+  ],
+  "wordCount": 1156,
+  "readTime": "6 min de lectura"
+}

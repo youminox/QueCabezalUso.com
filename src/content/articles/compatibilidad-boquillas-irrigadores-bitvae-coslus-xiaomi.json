@@ -1,0 +1,167 @@
+{
+  "id": 256,
+  "slug": "compatibilidad-boquillas-irrigadores-bitvae-coslus-xiaomi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Compatibilidad de Boquillas en Irrigadores Bitvae, Coslus y Xiaomi",
+  "metaDescription": "Cómo medir el diámetro de encaje y la muesca de retención de tu irrigador portátil económico para comprar boquillas de recambio exactas sin fallar.",
+  "primaryKeyword": "boquillas compatibles bitvae coslus xiaomi",
+  "secondaryKeywords": [
+    "recambios boquillas coslus",
+    "puntas compatibles bitvae c2",
+    "repuestos irrigador xiaomi",
+    "diametro boquilla irrigador"
+  ],
+  "amazonBrandsModels": [
+    "Bitvae C2 Boquillas Recambio",
+    "Xiaomi Oral Irrigator MEO701"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Vástago cilíndrico de inserción a presión con junta tórica y muesca",
+    "compatibleHandles": "Bitvae C2/C6, Coslus F5020E/C20, Xiaomi MEO701",
+    "chargerCode": "No aplica (recambio mecánico)",
+    "bristleType": "Punta estándar, ortodóntica, periodontal y lingual"
+  },
+  "recommendedProduct": {
+    "badge": "💧 Pack de Recambio Exacto",
+    "title": "Boquillas de Recambio Compatibles para Bitvae C2 / Coslus F5020E",
+    "subtitle": "Set de puntas estándar, ortodónticas y periodontales con junta tórica de silicona para evitar fugas de presión en el cabezal.",
+    "features": [
+      "Encaje exacto para vástago de irrigador portátil de 300 ml",
+      "Incluye puntas estándar codificadas por color y boquilla periodontal",
+      "Junta de estanqueidad integrada para mantener los 30–120 PSI"
+    ],
+    "queryES": "boquillas recambio Bitvae C2 Coslus F5020E",
+    "queryUS": "Bitvae C2 replacement jet tips Coslus",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los irrigadores portátiles Bitvae (C2, C6) y Coslus (F5020E) comparten en su mayoría un formato de boquilla casi idéntico de ~4 mm de diámetro exterior con ranura de bloqueo inferior y junta tórica, por lo que muchos packs de recambio compatibles sirven para ambos. En cambio, el Xiaomi Mijia Oral Irrigator (MEO701) utiliza una boquilla propietaria ligeramente distinta en la longitud del cuello y la posición del retén, por lo que conviene comprar repuestos específicos para MEO701.",
+  "sections": [
+    {
+      "heading": "Por qué no existe un estándar universal en boquillas de irrigadores portátiles",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los cepillos eléctricos, donde Oral-B y Philips dominan con dos sistemas de anclaje muy definidos, en el mercado de irrigadores inalámbricos económicos conviven decenas de moldes internos. Aunque exteriormente muchos irrigadores portátiles de 300 ml parecen idénticos, pequeñas variaciones de décimas de milímetro en el vástago hacen que una boquilla salga disparada al activar los 100 PSI o pierda agua por la base.",
+        "Para que una boquilla funcione sin fugas ni vibraciones anómalas deben coincidir tres elementos mecánicos: el diámetro externo de la base que entra en el cuello del irrigador, la profundidad de inserción hasta la junta tórica de goma y la posición exacta de la muesca donde engancha el botón de liberación."
+      ],
+      "table": {
+        "caption": "Compatibilidad cruzada de boquillas en irrigadores portátiles populares",
+        "headers": [
+          "Modelo de irrigador",
+          "Tipo de anclaje",
+          "Compatibilidad con Bitvae/Coslus",
+          "Compatibilidad con Waterpik (JT-100E)"
+        ],
+        "rows": [
+          [
+            "Bitvae C2 / C6",
+            "Cilíndrico estrecho + muesca lateral",
+            "Alta entre modelos Bitvae y muchos Coslus",
+            "No compatible (Waterpik es más grueso/corto)"
+          ],
+          [
+            "Coslus F5020E / C20",
+            "Cilíndrico estrecho + muesca lateral",
+            "Compatible con la mayoría de packs Bitvae C2",
+            "No compatible"
+          ],
+          [
+            "Xiaomi MEO701",
+            "Propietario Xiaomi con anillo de retención",
+            "No compatible de forma fiable (fugas)",
+            "No compatible"
+          ],
+          [
+            "Oclean W10",
+            "Propietario con base ensanchada",
+            "No compatible",
+            "No compatible"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo medir tu boquilla actual en 30 segundos antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Si ya no conservas la caja original de tu irrigador o compraste un modelo OEM en Amazon, la forma más segura de no equivocarte al pedir recambios es inspeccionar una de las boquillas que ya tienes usando una regla milimetrada o un pie de rey.",
+        "Extrae la boquilla pulsando el botón de liberación superior y fíjate en la zona inferior que queda oculta dentro del mango:"
+      ],
+      "bullets": [
+        "Diámetro del vástago: en Bitvae C2 y Coslus F5020E ronda los 4,0–4,2 mm en la parte recta, con una pequeña pestaña o escalón inferior. Los Waterpik clásicos (JT-100E) tienen una geometría más ancha en la base de acople.",
+        "Longitud de la parte insertada: mide cuántos milímetros quedan desde el collarín de tope hasta la punta inferior (suele oscilar entre 15 y 21 mm según el fabricante).",
+        "Posición de la muesca de bloqueo: observa si la hendidura donde encaja el pestillo está en la mitad del vástago o cerca de la base. Si no coincide, la boquilla no hará 'clic' y saldrá expulsada por la presión del agua.",
+        "Anillo de silicona (junta tórica): algunas marcas integran la junta de goma negra en la propia boquilla y otras la alojan dentro del cabezal del irrigador. Comprueba dónde está la tuya."
+      ],
+      "callout": {
+        "label": "Advertencia si la boquilla entra muy dura",
+        "text": "Nunca fuerces a golpes una boquilla compatible que no termina de hacer clic. Podrías rajar el casquillo interno de plástico del irrigador y provocar una fuga permanente hacia la placa electrónica."
+      }
+    },
+    {
+      "heading": "Diferencias específicas entre Bitvae C2, Coslus F5020E y Xiaomi MEO701",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos Bitvae C2 y Coslus F5020E comparten arquitectura de bomba y depósito de 300 ml fabricados bajo estándares muy próximos, por lo que sus boquillas estándar suelen ser intercambiables en el día a día. Ambos utilizan puntas finas con un anillo giratorio de 360 grados integrado en el cuello superior del aparato.",
+        "El Xiaomi Oral Irrigator (MEO701), por el contrario, presenta un diseño más estilizado con depósito de 200 ml y un mecanismo de retención propio. Sus boquillas originales llevan una base ligeramente más cónica y un sello interno diseñado para su válvula de presión de 140 PSI. Usar boquillas genéricas de tipo Bitvae en un Xiaomi MEO701 suele traducirse en goteo constante por la unión o en pérdida de fuerza del chorro."
+      ]
+    },
+    {
+      "heading": "Qué tipos de boquilla incluye un pack de recambio y cuándo usar cada una",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar repuestos para estos irrigadores portátiles, verás que casi todos los sets incluyen cuatro formatos distintos. No todos sirven para el uso diario general y conviene saber cuál necesitas reponer:"
+      ],
+      "bullets": [
+        "Boquilla estándar (Classic Jet): punta rígida curvada para limpieza interdental diaria en encías sanas. Es la que más se desgasta y la que deberías tener en mayor número.",
+        "Boquilla ortodóntica: incorpora un pequeño penacho de cerdas en la punta para arrastrar restos de comida alrededor de brackets y arcos metálicos.",
+        "Boquilla periodontal (Pik Pocket): tiene una punta de silicona blanda y estrecha pensada para dirigir el chorro suave (baja presión, modo Soft) hacia bolsas periodontales o implantes.",
+        "Raspador lingual: cabeza ancha en forma de cuchara para pasar sobre el dorso de la lengua con el modo de mínima presión."
+      ]
+    },
+    {
+      "heading": "Cada cuánto cambiar las boquillas y cómo evitar que se atasquen por cal",
+      "level": 2,
+      "paragraphs": [
+        "Al igual que ocurre con los cabezales de los cepillos eléctricos, las boquillas de un irrigador bucal acumulan biofilm en su interior y sufren fatiga en la junta de estanqueidad. Las puntas estándar de plástico deben sustituirse cada 6 meses, mientras que las puntas ortodónticas o periodontales con cerdas o silicona deben cambiarse cada 3 meses.",
+        "Si vives en una zona con agua muy dura (alta concentración de cal), el orificio de salida de apenas 0,6 mm de la boquilla puede obstruirse parcialmente, desviando el chorro o reduciendo el caudal. Sumergir las boquillas desmontadas durante 15 minutos en agua tibia con un chorro de vinagre blanco cada mes disuelve la cal acumulada sin dañar el motor del irrigador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Valen las boquillas de Waterpik (JT-100E) para un irrigador Bitvae o Coslus?",
+      "answer": "No. Las boquillas Waterpik tienen un diámetro y una muesca de retención diferentes a los de los irrigadores portátiles Bitvae C2 o Coslus F5020E. Aunque puedas introducirla parcialmente, no quedará bloqueada y saldrá disparada al encender la bomba."
+    },
+    {
+      "question": "¿Puedo usar boquillas de Bitvae C2 en un irrigador Coslus F5020E?",
+      "answer": "Sí, en la gran mayoría de unidades de Coslus F5020E las boquillas de repuesto de Bitvae C2 encajan correctamente y mantienen la estanqueidad. Aun así, verifica que haga el clic de bloqueo antes de ponerlo en marcha."
+    },
+    {
+      "question": "¿Dónde comprar boquillas de repuesto para el irrigador Xiaomi MEO701?",
+      "answer": "Debes buscar específicamente packs etiquetados para 'Xiaomi Mijia Oral Irrigator MEO701'. Evita packs universales genéricos que no mencionen el código MEO701, ya que el retén de seguridad de Xiaomi tiene medidas propias."
+    },
+    {
+      "question": "¿Por qué gotea agua por la base de la boquilla de mi irrigador portátil?",
+      "answer": "El goteo en la unión entre la boquilla y el mango suele deberse a dos causas: la boquilla no está insertada hasta el fondo (no hizo clic) o la junta tórica de goma interna está reseca, agrietada o descolocada por el paso del tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "irrigador-bucal-antes-o-despues-de-cepillarse-los-dientes",
+    "irrigador-bucal-sustituye-al-hilo-dental-evidencia",
+    "se-puede-echar-enjuague-bucal-en-el-irrigador-dental",
+    "que-nivel-de-presion-psi-usar-en-el-irrigador-bucal"
+  ],
+  "wordCount": 1237,
+  "readTime": "6 min de lectura"
+}

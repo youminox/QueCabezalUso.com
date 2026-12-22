@@ -1,0 +1,158 @@
+{
+  "id": 160,
+  "slug": "como-reciclar-cabezales-oral-b-y-reducir-plastico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Dónde Tirar y Cómo Reciclar los Cabezales Usados de Oral-B",
+  "metaDescription": "Aclaramos por qué los cabezales con eje metálico no van al contenedor amarillo doméstico y qué opciones reales existen para reciclarlos correctamente.",
+  "primaryKeyword": "donde tirar cabezales cepillo electrico",
+  "secondaryKeywords": [
+    "reciclar cabezales cepillo electrico",
+    "contenedor cabezales usados",
+    "punto limpio cepillo electrico",
+    "sostenibilidad recambios"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oscilante-rotatorio con eje metálico interno",
+    "compatibleHandles": "Braun Oral-B Vitality, Pro, Smart, Genius (EB50, EB60, EB20)",
+    "bristleType": "Nailon / Poliamida + carcasa Polipropileno (PP)"
+  },
+  "recommendedProduct": {
+    "badge": "♻️ Pack Ahorro con Caja de Cartón",
+    "title": "Oral-B CrossAction EB50 Pack Ahorro (Embalaje Reciclable)",
+    "subtitle": "Cabezales originales en caja de cartón optimizada sin blíster plástico individual excesivo, reduciendo residuos desde el origen.",
+    "features": [
+      "Embalaje exterior de cartón FSC 100% reciclable en el contenedor azul",
+      "Filamentos en ángulo de 16 grados con cerdas indicadoras de desgaste",
+      "Compatible con todos los mangos Oral-B oscilantes (excepto iO y Pulsonic)"
+    ],
+    "queryES": "Oral B CrossAction EB50 pack ahorro caja carton",
+    "queryUS": "Oral B CrossAction brush heads value pack",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cabezales usados de Oral-B NO deben tirarse al contenedor amarillo doméstico porque no son un envase y mezclan plásticos distintos (polipropileno, elastómero y nailon) con un mecanismo interno de acero inoxidable imposible de separar en planta. Si no tienes acceso a un punto de recogida específico (como el programa TerraCycle en farmacias o clínicas), su destino doméstico correcto es el contenedor gris de fracción resto o un punto limpio.",
+  "sections": [
+    {
+      "heading": "Por qué un cabezal Oral-B NO puede ir al contenedor amarillo",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido en el reciclaje doméstico es pensar que todo objeto fabricado con plástico pertenece al contenedor amarillo. En realidad, el contenedor amarillo está reservado exclusivamente a envases ligeros (botellas, brik, latas y envoltorios), cuyas líneas de triaje óptico están calibradas para clasificar polímeros simples y huecos.",
+        "Un cabezal de cepillo eléctrico Oral-B —como el CrossAction EB50, Sensi UltraThin EB60 o Precision Clean EB20— es un subconjunto mecánico complejo. Para transformar la oscilación del vástago del mango en un movimiento rotatorio del disco de cerdas, aloja en su interior una leva y un eje metálico de acero o latón ensamblados a presión dentro de la carcasa. Si entra en una planta de envases, se descarta como impropio o contamina la granza reciclada."
+      ],
+      "callout": {
+        "label": "Regla básica de separación",
+        "text": "El blíster o la caja donde viene guardado el cabezal SÍ va al contenedor amarillo (plástico) o azul (cartón), pero el cabezal usado nunca debe depositarse en el amarillo."
+      }
+    },
+    {
+      "heading": "Anatomía de materiales de un cabezal de recambio",
+      "level": 2,
+      "paragraphs": [
+        "Desmontar mentalmente un cabezal permite entender por qué su reciclaje industrial requiere molienda y separación magnética especializada, algo que no ocurre en la recogida urbana convencional."
+      ],
+      "table": {
+        "caption": "Materiales presentes en un cabezal estándar Oral-B y su reciclabilidad",
+        "headers": [
+          "Componente del cabezal",
+          "Material habitual",
+          "Reciclable en planta urbana",
+          "Observación técnica"
+        ],
+        "rows": [
+          [
+            "Cuerpo y cuello",
+            "Polipropileno (PP) o POM",
+            "No (en amarillo doméstico)",
+            "Solo recuperable mediante triturado específico"
+          ],
+          [
+            "Cerdas / Filamentos",
+            "Nailon (Poliamida PA6.12)",
+            "No",
+            "Fibras finas ancladas con grapas metálicas"
+          ],
+          [
+            "Eje y leva interior",
+            "Acero inoxidable / Latón",
+            "Sí, si se extrae",
+            "Encapsulado; requiere trituración industrial"
+          ],
+          [
+            "Anillo identificador",
+            "Elastómero termoplástico (TPE)",
+            "No",
+            "Unido mecánicamente a la base"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Opciones reales para reciclar cabezales usados en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Afortunadamente, existen vías especializadas que permiten valorizar ese plástico y recuperar el metal interno en lugar de enviarlo directamente al vertedero o a incineración."
+      ],
+      "bullets": [
+        "Programa de reciclaje TerraCycle (Oral-B / Colgate): existen puntos de recogida gratuitos en farmacias, clínicas dentales colaboradoras y centros educativos. Recogen cabezales usados de cualquier marca, los trituran, separan el metal por imanes y convierten el plástico en mobiliario urbano o macetas.",
+        "Puntos Limpios municipales (Ecoparques): muchos ayuntamientos disponen de un contenedor específico para 'plásticos no envases' o 'residuos de aparatos eléctricos pequeños'. Si el mango del cepillo se estropea, recuerda que el mango lleva batería recargable y placa electrónica, por lo que es un residuo RAEE obligatorio de punto limpio.",
+        "Contenedor gris (fracción resto): si no dispones de un punto TerraCycle cercano ni de fracción de plásticos no envases en tu punto limpio, deposita el cabezal en el contenedor gris para evitar contaminar el lote del contenedor amarillo."
+      ]
+    },
+    {
+      "heading": "La verdad sobre los cabezales biodegradables de bambú compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Como alternativa ecológica han proliferado en Amazon cabezales compatibles para Oral-B y Sonicare fabricados con carcasa de bioplástico de almidón de maíz o madera de bambú. Antes de comprarlos, conviene conocer sus dos caras: por un lado reducen ligeramente el plástico fósil virgen, pero siguen incorporando eje metálico interior y cerdas sintéticas (incluso las llamadas 'cerdas de aceite de ricino' no son compostables en el jardín doméstico).",
+        "Además, la madera o los bioplásticos porosos absorben humedad del baño con más facilidad que el polipropileno médico, lo que puede hinchar el cuello del cabezal, deformar la tolerancia de ajuste sobre el vástago del mango y generar holguras molestas al cepillar."
+      ]
+    },
+    {
+      "heading": "Cómo reducir residuos plásticos en tu higiene diaria sin perder eficacia",
+      "level": 2,
+      "paragraphs": [
+        "La forma más efectiva de reducir tu huella plástica anual con el cepillo eléctrico no es alargar un cabezal desgastado más allá de los 90 días (lo que perjudica tu salud gingival), sino optimizar la compra y el mantenimiento del equipo.",
+        "Adquiere packs ahorro de 8 o 12 cabezales en caja de cartón certificado FSC en lugar de blísteres individuales de plástico termoformado cada trimestre. Cuida la presión de cepillado para que el cabezal cumpla íntegros sus 3 meses de vida útil, y guarda los cabezales usados en una caja seca para llevarlos juntos a una clínica dental adherida a TerraCycle una vez al año.",
+        "Asimismo, evita los capuchones protectores de viaje desechables que se rompen con facilidad y opta por un estuche rígido reutilizable si viajas con frecuencia. En casa, deja que el cabezal se seque al aire en posición vertical para prevenir la aparición de moho en la base y evitar sustituciones prematuras por mal olor o deterioro del elastómero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde se tira el mango roto de un cepillo eléctrico Oral-B?",
+      "answer": "El mango contiene una batería recargable (NiMH o Ion-Litio), una bobina de cobre y circuitos electrónicos. Nunca debe ir a la basura normal ni al contenedor amarillo: es un residuo RAEE y debe llevarse a un punto limpio municipal o depositarse en los contenedores de reciclaje de pequeños electrodomésticos de grandes superficies."
+    },
+    {
+      "question": "¿El cabezal Oral-B iO Ultimate Clean es más fácil de reciclar que el EB50?",
+      "answer": "El sistema iO integra los imanes y el acoplamiento dentro del propio cabezal en lugar de la leva tradicional, por lo que sigue siendo un producto multimaterial (plástico, fibras sintéticas y componentes internos). Tampoco va al contenedor amarillo doméstico y requiere recogida específica o fracción resto."
+    },
+    {
+      "question": "¿Puedo reutilizar un cabezal Oral-B viejo para limpiar?",
+      "answer": "Sí, es una excelente forma de darle una segunda vida útil antes de desecharlo: resulta muy práctico para limpiar juntas de azulejos, grifería, rincones de zapatillas o teclados (usándolo manualmente o con un cepillo viejo dedicado solo a limpieza doméstica)."
+    },
+    {
+      "question": "¿Los cabezales compatibles de marcas blancas generan más residuo?",
+      "answer": "En ocasiones sí, porque si sus cerdas son de peor calidad se abren en 3 o 4 semanas en lugar de durar 12 semanas, obligándote a desechar el doble o el triple de cabezales plásticos al año."
+    }
+  ],
+  "relatedSlugs": [
+    "guia-recambios-braun-oral-b-gamas-packs-ahorro",
+    "mejores-cabezales-oral-b-encias-sensibles-sangrantes",
+    "oral-b-sensi-ultrathin-eb60-sensitive-clean-analisis",
+    "tabla-compatibilidad-cabezales-oral-b-todos-los-modelos"
+  ],
+  "wordCount": 1099,
+  "readTime": "6 min de lectura"
+}

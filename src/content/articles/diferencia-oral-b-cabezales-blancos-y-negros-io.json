@@ -1,0 +1,181 @@
+{
+  "id": 110,
+  "slug": "diferencia-oral-b-cabezales-blancos-y-negros-io",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Cabezales Oral-B Negros vs Blancos: ¿Solo Estética o Algo Más?",
+  "metaDescription": "Comprobamos si existe alguna diferencia en suavidad, carbón o durabilidad entre las versiones negras y blancas de CrossAction e iO Ultimate Clean.",
+  "primaryKeyword": "cabezales oral b negros vs blancos",
+  "secondaryKeywords": [
+    "cabezales negros carbon oral b",
+    "recambios io blancos o negros",
+    "manchan cabezales negros",
+    "diferencia color oral b"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO Ultimate Clean"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oral-B iO magnético / Estándar rotatorio",
+    "compatibleHandles": "Series iO 3–10 / Genius, Pro, Vitality",
+    "chargerCode": "Base magnética iO / Type 3757",
+    "bristleType": "Nylon CrissCross / Tuft-in-tuft"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Recambio Oficial iO",
+    "title": "Oral-B iO Ultimate Clean Cabezales de Recambio (Pack x4 Negro o Blanco)",
+    "subtitle": "Cabezal oficial de la serie iO con disposición tuft-in-tuft y filamentos inclinados a 16 grados para maximizar la remoción de placa.",
+    "features": [
+      "Compatible exclusivamente con mangos magnéticos Oral-B iO (Series 3 a 10)",
+      "Filamentos CrissCross en ángulo de 16° con tecnología de desgaste",
+      "Disponible en acabado blanco clásico y negro mate a juego con el mango"
+    ],
+    "queryES": "oral b io ultimate clean cabezales negro blanco pack",
+    "queryUS": "oral b io ultimate clean replacement brush heads black white",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No existe ninguna diferencia clínica ni mecánica entre los cabezales Oral-B negros y los blancos en las gamas estándar como CrossAction (EB50) o iO Ultimate Clean. Ambos utilizan exactamente el mismo molde de plástico ABS, el mismo diámetro de filamento de nailon y idéntica rigidez. La elección responde únicamente a criterios estéticos para emparejar el color del mango, salvo en ediciones específicas etiquetadas expresamente como Charcoal.",
+  "sections": [
+    {
+      "heading": "Anatomía real del plástico y los filamentos: negro frente a blanco",
+      "level": 2,
+      "paragraphs": [
+        "Cuando Braun Oral-B lanzó los mangos oscuros de las gamas Genius X, Pro 3 Black Edition y, posteriormente, la familia iO en acabado Black Onyx, acompañó cada lanzamiento con recambios teñidos en negro mate. Esta coincidencia llevó a muchos usuarios a sospechar que los cabezales oscuros incorporaban partículas de carbón activado o cerdas más rígidas diseñadas para blanquear.",
+        "Al analizar bajo lupa las especificaciones de fabricación de un CrossAction EB50 negro frente a uno blanco, o de un iO Ultimate Clean en ambas tonalidades, se comprueba que comparten la misma ficha técnica. El cuerpo exterior está inyectado en polímero termoplástico con pigmento oscuro, mientras que los penachos de nailon (PA612) mantienen exactamente el mismo calibre en milímetros, el mismo redondeado de puntas y la inclinación de 16 grados característica de la marca."
+      ],
+      "bullets": [
+        "Calibre del filamento idéntico: ~0,152 mm (6 mil) en versiones estándar de limpieza profunda.",
+        "Geometría del cuello y del anillo interno sin variaciones en la transmisión de microvibraciones.",
+        "Misma vida útil estimada de 3 meses (unos 180 ciclos de 2 minutos) antes de que las puntas se abran."
+      ],
+      "callout": {
+        "label": "Dato de Fabricación",
+        "text": "Si buscas un cabezal blanqueador real de Oral-B, el color de la carcasa no indica el efecto. Debes fijarte en la presencia de la copa central de elastómero (modelo 3D White EB18) o en la línea Gentle Care para encías delicadas."
+      }
+    },
+    {
+      "heading": "La confusión con los cabezales de carbón activado (Charcoal)",
+      "level": 2,
+      "paragraphs": [
+        "El origen del mito reside en los recambios compatibles de terceros en Amazon y en ciertas ediciones limitadas de Oral-B (como los Precision Clean Charcoal o CrossAction Charcoal vendidos en mercados internacionales). En esos modelos concretos, los filamentos incorporan un baño superficial o extrusión con extracto de carbón vegetal, lo que tiñe las cerdas de gris oscuro o negro.",
+        "Sin embargo, en un pack estándar de Oral-B iO Ultimate Clean Black o CrossAction Black CleanMaximiser, la carcasa es negra pero los penachos siguen combinando cerdas blancas, azules y verdes o amarillas indicadoras. Incluso en las versiones con cerdas grises de carbón, los ensayos odontológicos independientes muestran que el pigmento de carbón no aporta una reducción de placa superior frente al nailon estándar, y puede aumentar ligeramente la abrasividad si la punta no está correctamente pulida."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre variantes de color en recambios Oral-B",
+        "headers": [
+          "Modelo / Variante",
+          "Color carcasa",
+          "Color filamentos",
+          "¿Lleva carbón activado?",
+          "Diferencia clínica"
+        ],
+        "rows": [
+          [
+            "CrossAction EB50 Blanco",
+            "Blanco brillante",
+            "Blanco / Azul / Verde-Amarillo",
+            "No",
+            "Referencia estándar (16°)"
+          ],
+          [
+            "CrossAction EB50 Negro",
+            "Negro mate",
+            "Blanco / Azul / Verde-Amarillo",
+            "No",
+            "Ninguna (idéntico al blanco)"
+          ],
+          [
+            "iO Ultimate Clean Blanco",
+            "Blanco satinado",
+            "Blanco / Azul claro",
+            "No",
+            "Referencia iO tuft-in-tuft"
+          ],
+          [
+            "iO Ultimate Clean Negro",
+            "Negro mate",
+            "Blanco / Azul oscuro",
+            "No",
+            "Ninguna (idéntico al blanco)"
+          ],
+          [
+            "Ediciones Charcoal (compatibles / especiales)",
+            "Negro / Gris",
+            "Negro o gris carbón",
+            "Sí (infusión en nailon)",
+            "Ligeramente más rígidos en marcas blancas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Cómo funciona el indicador de desgaste CleanMaximiser en cabezales negros?",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente entre quienes compran recambios negros es si perderán la referencia visual para saber cuándo toca cambiar el cabezal. En los antiguos cabezales de Oral-B, los filamentos azules Indicator se decoloraban hasta volverse blancos en la mitad superior. Con la llegada de la tecnología CleanMaximiser, las cerdas verdes pasan progresivamente a tono amarillo.",
+        "En los cabezales Oral-B negros oficiales (tanto en CrossAction EB50 como en iO Ultimate Clean), el fabricante mantiene los penachos indicadores de color verde/amarillo o azul claro sobre fondo blanco en la zona activa de cepillado. De este modo, el contraste de desgaste es exactamente igual de legible que en la versión blanca, independientemente del color de la carcasa plástica."
+      ],
+      "bullets": [
+        "El cambio de verde a amarillo ocurre tras aproximadamente 90 días de uso dos veces al día.",
+        "En los cabezales iO Gentle Care (disponibles habitualmente en blanco), los filamentos exteriores son ultrafinos y el desgaste se nota antes por apertura radial que por color.",
+        "Evita marcas compatibles negras con cerdas completamente teñidas de negro: impiden detectar a simple vista la pérdida de pigmento o restos acumulados."
+      ]
+    },
+    {
+      "heading": "Desgaste estético, manchas de pasta y cal del agua en el baño",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la eficacia limpiadora no cambia, el comportamiento visual del plástico tras semanas de uso en el lavabo sí presenta diferencias prácticas. Los cabezales blancos disimulan mucho mejor los depósitos de cal del agua dura y los restos secos de dentífrico blanqueador (que suelen contener dióxido de titanio o sílice hidratada).",
+        "Por el contrario, la carcasa negro mate de los Oral-B iO Ultimate Clean Black tiende a mostrar cercos blanquecinos en la base del cuello si no se enjuaga y seca bien después de cada cepillado. A cambio, los cabezales negros nunca amarillean por la exposición al sol ni se tiñen con pastas de cúrcuma, clorhexidina o carbón, un problema habitual en los plásticos blancos tras dos meses de uso."
+      ],
+      "callout": {
+        "label": "Consejo Práctico",
+        "text": "Si vives en una zona con agua muy calcárea y tienes un mango negro, enjuaga el cabezal desmontado bajo el grifo y sécalo con una toalla por la base del cuello una vez a la semana para evitar cercos blancos en el plástico mate."
+      }
+    },
+    {
+      "heading": "Cómo elegir entre negro y blanco sin pagar de más",
+      "level": 2,
+      "paragraphs": [
+        "En las tiendas online como Amazon, el precio de los packs de 4, 6 u 8 cabezales suele fluctuar de forma independiente según el color. Es muy común encontrar el pack de Oral-B iO Ultimate Clean blanco un 15 % o 20 % más barato que la versión negra en ofertas puntuales, o viceversa.",
+        "Dado que el acople interno (tanto el sistema de bayoneta rotatorio estándar como el acoplamiento magnético de la serie iO) es mecánicamente universal dentro de su familia, puedes montar perfectamente un cabezal blanco en un mango negro si encuentras una buena oferta. Muchos hogares aprovechan precisamente esta diferencia de color para distinguir al instante el cabezal de cada miembro de la pareja sin necesidad de usar anillos de colores en la base."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los cabezales negros de Oral-B tienen las cerdas más duras que los blancos?",
+      "answer": "No. En los recambios oficiales de Oral-B (CrossAction EB50 e iO Ultimate Clean), el color negro solo afecta al pigmento del plástico del cuerpo. Las cerdas mantienen exactamente el mismo grosor, suavidad y corte angular que las versiones blancas."
+    },
+    {
+      "question": "¿Los cabezales negros sueltan tinte o manchan los dientes?",
+      "answer": "Los recambios originales negros de Oral-B no sueltan tinte ni manchan el esmalte porque sus cerdas principales son de nailon blanco, azul o verde sin pigmentos solubles. Solo algunas marcas blancas con cerdas de carbón barato pueden desprender residuo grisáceo en los primeros usos."
+    },
+    {
+      "question": "¿Puedo usar un cabezal Oral-B iO blanco en un mango iO negro?",
+      "answer": "Sí, la compatibilidad mecánica y magnética es total dentro de toda la gama iO (desde el iO 3 hasta el iO 10). Lo único que debes respetar es no mezclar cabezales iO con mangos Oral-B antiguos (Pro, Vitality, Genius), ya que tienen distinto anclaje."
+    },
+    {
+      "question": "¿Por qué a veces son más caros los cabezales negros de Oral-B?",
+      "answer": "Se debe únicamente a una cuestión de volumen de fabricación y stock en tienda. El blanco es el color de mayor tirada y suele recibir descuentos más agresivos en packs grandes de Amazon, mientras que el negro tiene tiradas algo menores."
+    }
+  ],
+  "relatedSlugs": [
+    "guia-recambios-braun-oral-b-gamas-packs-ahorro",
+    "mejores-cabezales-oral-b-encias-sensibles-sangrantes",
+    "oral-b-sensi-ultrathin-eb60-sensitive-clean-analisis",
+    "tabla-compatibilidad-cabezales-oral-b-todos-los-modelos"
+  ],
+  "wordCount": 1355,
+  "readTime": "7 min de lectura"
+}

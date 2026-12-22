@@ -1,0 +1,180 @@
+{
+  "id": 36,
+  "slug": "como-saber-modelo-oral-b-codigo-type-base-mango",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Cómo Saber Qué Modelo de Oral-B Tienes por el Código Type",
+  "metaDescription": "Aprende a leer el código Type de 4 dígitos bajo el mango (3709, 3710, 3756, 3758, 3766, 3767) para identificar tu cabezal y cargador exactos.",
+  "primaryKeyword": "como saber que modelo de oral b tengo",
+  "secondaryKeywords": [
+    "codigo type oral b",
+    "identificar cepillo oral b",
+    "type 3756 3758 3767",
+    "numero modelo base oral b"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50",
+    "Braun Oral-B Cargador 3757"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Identificación por código Type Braun (4 dígitos)",
+    "compatibleHandles": "Vitality, Pro, Smart, Genius, Pulsonic e iO",
+    "chargerCode": "Type 3757 (clásico) vs Type 3768 (magnético iO)",
+    "bristleType": "Según gama: EB50/EB60, SR32 o iO"
+  },
+  "recommendedProduct": {
+    "badge": "🔌 Repuesto Universal Oral-B",
+    "title": "Braun Oral-B Cargador Estándar Type 3757 + Pack EB50",
+    "subtitle": "Base de carga inductiva original compatible con la inmensa mayoría de mangos Oral-B (Vitality, Pro, Smart, Genius e iO 2–6).",
+    "features": [
+      "Compatible con bases Type 3709, 3710, 3756, 3757, 3766 y 3767",
+      "Voltaje europeo 220-240V resistente a salpicaduras (IPX7)",
+      "Ideal como cargador de repuesto o para viajes"
+    ],
+    "queryES": "cargador oral b 3757 original",
+    "queryUS": "Oral-B 3757 replacement charger",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué modelo de Oral-B tienes, dale la vuelta al mango y busca el texto grabado 'Type' seguido de 4 dígitos (por ejemplo, Type 3756, 3710, 3767 o 3758) en la base donde encaja el cargador. Ese código identifica la arquitectura exacta de tu cepillo y determina sin margen de error qué cabezal de recambio (EB estándar, iO o Pulsonic) y qué cargador necesitas.",
+  "sections": [
+    {
+      "heading": "Dónde encontrar el código Type en tu cepillo Oral-B",
+      "level": 2,
+      "paragraphs": [
+        "Braun fabrica decenas de variantes comerciales de cepillos Oral-B que cambian de nombre según el país, el color del mango o los accesorios incluidos en la caja (Pro 600, Pro 2000, Pro 3 3500, Smart 4, Genius X, etc.). Sin embargo, todos comparten un sistema de identificación técnico en la base inferior del mango: el número Type de cuatro cifras.",
+        "Para leerlo, seca bien la parte inferior del cepillo y mírala bajo buena luz o haz una foto con el móvil y amplíala. Junto al hueco cilíndrico donde se apoya en la base de carga verás grabado en el propio plástico (a veces en letra gris o en relieve tono sobre tono) la palabra 'Type' seguida de cuatro números."
+      ],
+      "bullets": [
+        "No confundas el código Type con el número de lote o serie de fabricación: el Type siempre tiene exactamente 4 dígitos y suele empezar por 37 (por ejemplo, 3709, 3756, 3758, 3767).",
+        "En los cargadores también aparece un código Type propio (habitualmente Type 3757 para el cargador blanco estándar y Type 3768 para el cargador magnético plano de los iO 7–10).",
+        "Si el grabado se ha desgastado por el roce con el lavabo, también puedes identificar la familia observando el tipo de eje metálico superior o la presencia de icono Bluetooth en el frontal."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de códigos Type Oral-B: modelo, cabezal y cargador",
+      "level": 2,
+      "paragraphs": [
+        "Una vez localizado el número de cuatro cifras, consulta la siguiente tabla de referencia para confirmar a qué generación pertenece tu mango, qué recambios encajan en él y si puedes usar una base de carga estándar."
+      ],
+      "table": {
+        "caption": "Correspondencia oficial entre códigos Type de Oral-B, gamas y recambios compatibles",
+        "headers": [
+          "Código Type",
+          "Familia / Modelos habituales",
+          "Cabezales compatibles",
+          "Cargador compatible"
+        ],
+        "rows": [
+          [
+            "3709 / 3710",
+            "Vitality, Vitality Plus, Kids, Pro 500–700 antiguos",
+            "Estándar EB (EB50, EB60, EB20, EB10 Kids)",
+            "Base estándar Type 3757"
+          ],
+          [
+            "3756 / 3757",
+            "Pro 600, Pro 1, Pro 2 (2000/2500), Pro 3 (3000/3500)",
+            "Estándar EB (EB50, EB60, EB20, EB18, EB25)",
+            "Base estándar Type 3757"
+          ],
+          [
+            "3766 / 3767",
+            "Smart 4, Smart 5, Smart 6, Genius 8000 / 9000 / X",
+            "Estándar EB (EB50, EB60, EB20, EB18, EB25)",
+            "Base estándar Type 3757"
+          ],
+          [
+            "3758 / 3772",
+            "Oral-B iO Series 2, 3, 4, 5 y 6",
+            "Exclusivamente Oral-B iO (Ultimate Clean, Gentle Care)",
+            "Base estándar Type 3757"
+          ],
+          [
+            "3753 / 3754 / 3768",
+            "Oral-B iO Series 7, 8, 9 y 10",
+            "Exclusivamente Oral-B iO (Ultimate Clean, Gentle Care)",
+            "Cargador magnético rápido Type 3768"
+          ],
+          [
+            "3724 / 3741",
+            "Oral-B Pulsonic (Slim Luxe, Clean)",
+            "Exclusivamente Pulsonic (SR32 / S18)",
+            "Base específica Pulsonic"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué varios modelos distintos comparten el mismo código Type",
+      "level": 2,
+      "paragraphs": [
+        "Es muy frecuente buscar 'Type 3756' o 'Type 3766' en internet y descubrir que aparece asociado tanto a un Oral-B Pro 2000 como a un Pro 3 3500 o un Smart 4000. Esto ocurre porque Braun agrupa bajo un mismo código Type la plataforma electrónica y mecánica básica del mango, variando únicamente el firmware (número de modos de cepillado), el color de la carcasa o el estuche de viaje incluido."
+      ],
+      "bullets": [
+        "Mismo Type = misma batería y mismo eje: si tu mango es Type 3756, cualquier cabezal EB estándar y cualquier cargador 3757 funcionará exactamente igual que el original.",
+        "Diferencia en la batería (NiMH vs Litio): los modelos antiguos Type 3709/3710 llevan batería de níquel-hidruro metálico (carga lenta de 16–22 horas), mientras que los Type 3756 modernos y 3767 incorporan ion-litio con hasta 2 semanas de autonomía."
+      ],
+      "callout": {
+        "label": "Truco rápido de identificación",
+        "text": "Si tu cepillo tiene un anillo luminoso de 360° en el cuello y un vástago superior ancho sin varilla metálica fina, es un Oral-B iO aunque no consigas leer el código Type. Si tiene un cabezal alargado tipo sónico y cuerpo muy delgado, es un Pulsonic (cabezales SR32)."
+      }
+    },
+    {
+      "heading": "Cómo saber si necesitas cabezales EB, iO o Pulsonic sin mirar la caja",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones el código inferior está borrado por el uso tras años en el baño. En ese caso, retira el cabezal viejo y examina el extremo superior del mango: esta comprobación visual te da la respuesta definitiva en cinco segundos."
+      ],
+      "bullets": [
+        "Varilla metálica fina con una pestaña plana en la base: es un Oral-B clásico (Vitality, Pro, Smart, Genius). Usa cabezales EB50, EB60, EB20, EB18 o EB25.",
+        "Cilindro plástico grueso y liso con imán interno: es un Oral-B iO. Solo admite cabezales iO Ultimate Clean, Gentle Care, Radiant White o Targeted Clean.",
+        "Vástago rectangular estrecho en un mango muy fino: es un Oral-B Pulsonic sónico. Solo admite cabezales Pulsonic SR32.",
+        "Tapa de pilas AA en la base: es un Oral-B DB4010 / Advance Power a pilas. A pesar de funcionar con pilas, utiliza cabezales estándar EB (como EB50 o EB20)."
+      ]
+    },
+    {
+      "heading": "Qué cargador comprar según tu código Type",
+      "level": 2,
+      "paragraphs": [
+        "Si has perdido el cargador en un viaje o necesitas una segunda base, la regla es sencilla. Todos los mangos estándar (3709, 3710, 3756, 3766, 3767) y los iO de gama entrada y media (iO 2 a iO 6, Type 3758) funcionan perfectamente sobre el cargador blanco inductivo clásico Type 3757.",
+        "La única excepción importante dentro de la gama moderna son los Oral-B iO 7, 8, 9 y 10. Estos modelos tienen la base totalmente plana con contactos magnéticos y requieren su cargador circular magnético de carga rápida (3 horas), siendo incompatibles con el pivote saliente del cargador 3757."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El código Type 3757 es un cepillo o un cargador?",
+      "answer": "Habitualmente el código Type 3757 corresponde a la base de carga inductiva estándar de Braun Oral-B, aunque también aparece impreso junto a variantes de la serie Pro. Es el cargador universal compatible con mangos Vitality, Pro, Smart, Genius e iO 2–6."
+    },
+    {
+      "question": "¿Puedo saber qué cabezal usa mi Oral-B si es un modelo Kids infantil?",
+      "answer": "Sí. La mayoría de cepillos Oral-B Kids (Frozen, Star Wars, Spider-Man, Marvel) llevan el código Type 3710 o 3709. Usan el anclaje estándar EB, por lo que aceptan tanto los cabezales infantiles EB10 más pequeños como cualquier cabezal de adulto EB50 o EB60."
+    },
+    {
+      "question": "¿Sirve un cargador de Oral-B Pro en un Oral-B iO 3 o iO 4?",
+      "answer": "Sí. Los modelos Oral-B iO 2, iO 3, iO 4, iO 5 e iO 6 mantienen la cavidad inferior compatible con el cargador inductivo tradicional Type 3757, aunque el tiempo de carga completa sigue siendo de unas 12 a 16 horas."
+    },
+    {
+      "question": "¿Dónde encuentro el código exacto para pedir una batería de repuesto?",
+      "answer": "Necesitarás el código Type de 4 dígitos de la base del mango. Por ejemplo, los Type 3756 y 3767 utilizan celdas de ion-litio de 3,7V soldadas, mientras que los antiguos Type 3709 y 3710 emplean baterías NiMH de 1,2V de formato AA o 4/5 AA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cabezales-oral-b-encias-sensibles-sangrantes",
+    "oral-b-sensi-ultrathin-eb60-sensitive-clean-analisis",
+    "tabla-compatibilidad-cabezales-oral-b-todos-los-modelos",
+    "por-que-cabezales-oral-b-estandar-no-sirven-en-io"
+  ],
+  "wordCount": 1243,
+  "readTime": "6 min de lectura"
+}

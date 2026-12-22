@@ -1,0 +1,166 @@
+{
+  "id": 55,
+  "slug": "llevar-cepillo-electrico-e-irrigador-en-avion-equipaje-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "¿Se Puede Llevar Cepillo Eléctrico e Irrigador en el Avión?",
+  "metaDescription": "Normativa real de AESA y TSA sobre baterías de Ion-Litio en cabina vs bodega, vaciado del irrigador portátil y bloqueo de viaje para que no se encienda solo.",
+  "primaryKeyword": "llevar cepillo electrico en avion equipaje de mano",
+  "secondaryKeywords": [
+    "irrigador bucal equipaje de mano avion",
+    "bateria litio cepillo maleta",
+    "tsa cepillo electrico",
+    "control seguridad aeropuerto cepillo"
+  ],
+  "amazonBrandsModels": [
+    "Estuche Rígido Universal Oral-B",
+    "Oclean Flow"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Baterías Li-Ion / NiMH (<100 Wh) aptas para cabina",
+    "compatibleHandles": "Oral-B, Philips Sonicare, Oclean, Waterpik WP-560",
+    "chargerCode": "Estuche viaje + bloqueo de botón",
+    "bristleType": "Normativa aérea AESA / IATA / TSA"
+  },
+  "recommendedProduct": {
+    "badge": "✈️ Imprescindible de Viaje",
+    "title": "Estuche de Viaje Rígido para Cepillo Eléctrico y 2 Cabezales",
+    "subtitle": "Carcasa rígida de EVA resistente a golpes que protege el botón de encendido y evita vibraciones accidentales dentro de la mochila.",
+    "features": [
+      "Protección rígida frente a presión en equipaje de mano",
+      "Alojamiento independiente para 1 mango y 2 cabezales (EB50/EB60)",
+      "Material lavable con orificios de ventilación higiénica"
+    ],
+    "queryES": "estuche viaje rigido cepillo electrico oral b",
+    "queryUS": "hard travel case electric toothbrush oral b",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes llevar tu cepillo eléctrico y tu irrigador bucal en el avión sin problemas. La normativa de IATA, AESA y TSA permite dispositivos con baterías de Ion-Litio o NiMH inferiores a 100 Wh tanto en equipaje de mano como en maleta facturada, aunque siempre es recomendable llevarlos en cabina por seguridad de la batería, con el depósito del irrigador completamente vacío y el bloqueo de viaje activado.",
+  "sections": [
+    {
+      "heading": "Equipaje de mano vs. maleta facturada: qué dice la normativa de baterías",
+      "level": 2,
+      "paragraphs": [
+        "La preocupación habitual al pasar el control de seguridad del aeropuerto surge por las baterías recargables internas. Según las directrices vigentes de la IATA (Asociación de Transporte Aéreo Internacional), la AESA en Europa y la TSA en Estados Unidos, los aparatos electrónicos portátiles de uso personal con baterías de Ion-Litio instaladas cuya capacidad no supere los 100 Wh (vatios-hora) están autorizados en cabina.",
+        "Para poner esa cifra en perspectiva, un cepillo eléctrico avanzado como un Oral-B iO 9 o un Philips Sonicare DiamondClean monta una celda de entre 2,5 y 4 Wh, y un irrigador inalámbrico como el Waterpik Cordless Advanced WP-560 ronda los 7 a 10 Wh. Están muy por debajo del límite legal de 100 Wh. No obstante, la normativa exige que las baterías de litio vayan protegidas contra activación accidental y recomienda transportarlas en el equipaje de mano para que la tripulación pueda actuar ante un hipotético sobrecalentamiento."
+      ],
+      "bullets": [
+        "Cepillos con batería integrada (Li-Ion o NiMH): permitidos en cabina y en bodega si están completamente apagados y protegidos en estuche rígido.",
+        "Cepillos a pilas alcalinas AA (Oral-B DB4 / Advance Power): sin restricciones ni en cabina ni en facturación.",
+        "Baterías de repuesto sueltas o powerbanks para cargar por USB: prohibidos en maleta facturada; deben viajar siempre en equipaje de mano."
+      ]
+    },
+    {
+      "heading": "Tabla rápida de requisitos en el control de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "En los escáneres de rayos X convencionales, un cepillo eléctrico y un irrigador portátil muestran un cilindro metálico (el motor y la batería) junto a bobinas de cobre, lo que a veces llama la atención del agente si va envuelto en ropa densa. Conocer cómo empaquetarlos evita que abran tu maleta."
+      ],
+      "table": {
+        "caption": "Condiciones de transporte aéreo para higiene bucal eléctrica",
+        "headers": [
+          "Dispositivo",
+          "Equipaje de mano",
+          "Maleta facturada",
+          "Requisito obligatorio"
+        ],
+        "rows": [
+          [
+            "Cepillo eléctrico (Li-Ion / NiMH)",
+            "Sí (recomendado)",
+            "Sí, con reserva",
+            "Botón bloqueado o estuche rígido anti-encendido"
+          ],
+          [
+            "Irrigador portátil inalámbrico",
+            "Sí (recomendado)",
+            "Sí, con reserva",
+            "Depósito 100 % vacío y seco; boquilla desmontada"
+          ],
+          [
+            "Irrigador de sobremesa (WP-660)",
+            "Sí (ocupa mucho)",
+            "Sí (sin restricción)",
+            "Sin batería interna; vaciar manguera y depósito"
+          ],
+          [
+            "Cabezales y boquillas de recambio",
+            "Sí",
+            "Sí",
+            "Sin partes eléctricas ni líquidos; guardar en funda"
+          ],
+          [
+            "Pasta dentífrica estándar",
+            "Sí (máx. 100 ml)",
+            "Sí (sin límite)",
+            "En cabina dentro de bolsa transparente de 1 litro"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo evitar que el cepillo empiece a vibrar solo en la maleta",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los incidentes más frecuentes en viajes es abrir la mochila al llegar al hotel y encontrar el cepillo descargado porque la presión de un libro o unos zapatos pulsó el botón de encendido durante tres horas. Además de agotar la batería, un dispositivo vibrando dentro de una maleta facturada puede activar protocolos de inspección manual en el aeropuerto.",
+        "La solución técnica varía según el fabricante. Muchos modelos de gama media y alta incorporan un bloqueo de viaje electrónico (Travel Lock) que deshabilita el botón principal hasta que lo mantienes pulsado o lo conectas a su base."
+      ],
+      "bullets": [
+        "Philips Sonicare (4100/5100/DiamondClean): mantén pulsado el botón de encendido durante 3 a 5 segundos mientras está en su cargador o apagado hasta oír dos pitidos cortos.",
+        "Oral-B iO (series 4 a 10): el menú o la pulsación prolongada de 3 segundos activa el icono de candado en pantalla (en iO 6/7/8/9/10); en modelos sin pantalla, usa siempre estuche rígido.",
+        "Oral-B Vitality / Pro 1 / Pro 3: no tienen bloqueo electrónico por software; es imprescindible transportarlos dentro de un estuche rígido con molde interior o retirar el cabezal y proteger el botón."
+      ],
+      "callout": {
+        "label": "Consejo de Viaje",
+        "text": "Si viajas menos de 10 días con un cepillo de Ion-Litio moderno (Oral-B Pro 3, iO, Sonicare o un Oclean Flow con 180 días de autonomía), puedes dejar la base de carga en casa y ahorrar espacio y problemas de voltaje en el extranjero."
+      }
+    },
+    {
+      "heading": "Preparación del irrigador bucal antes de embarcar",
+      "level": 2,
+      "paragraphs": [
+        "Los irrigadores portátiles como el Waterpik WP-560 o el Panasonic EW1511 cuentan con un depósito integrado que suele retener gotas de agua en el fondo de la bomba incluso tras vaciarlo por la tapa. En el control de seguridad de cabina, la regla de líquidos de 100 ml aplica al agua residual visible en recipientes.",
+        "Además, los cambios de presión barométrica en la bodega o durante el ascenso pueden expulsar el agua atrapada en el conducto interno y mojar tu ropa o documentos. Antes de guardar el irrigador, acciona el motor en vacío durante 3 o 4 segundos sobre el lavabo para purgar la bomba y deja la tapa del depósito abierta la noche previa para que se evapore toda humedad."
+      ]
+    },
+    {
+      "heading": "Cuidado con el voltaje si llevas la base de carga en vuelos internacionales",
+      "level": 2,
+      "paragraphs": [
+        "Si tu viaje supera las dos semanas y necesitas llevar la base cargadora, revisa la etiqueta inferior antes de meterla en la maleta. Mientras que la base Philips HX6100 y la base magnética Oral-B iO Type 3768 son multivoltaje (100–240 V) y funcionan en todo el mundo con un simple adaptador de clavija, la clásica base Braun Oral-B Type 3757 suele ser monovoltaje (220–240 V en Europa o 110–120 V en América). Enchufar una base europea de 220 V en Estados Unidos hará que cargue lentísimo o no cargue; enchufar una americana de 110 V en Europa quemará su bobina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que sacar el cepillo eléctrico de la mochila en el control del aeropuerto?",
+      "answer": "En aeropuertos con escáneres 3D modernos no hace falta sacar nada. En controles tradicionales con bandeja de líquidos y portátiles, normalmente puedes dejarlo dentro de la mochila, aunque si llevas un irrigador grande junto a cables conviene tenerlo accesible por si piden inspección visual."
+    },
+    {
+      "question": "¿El tubo de pasta de dientes cuenta como líquido en el equipaje de mano?",
+      "answer": "Sí. Para AESA y TSA, la pasta dentífrica se considera un gel/aerosol y debe ir en envase de máximo 100 ml (unos 75 ml es el tamaño estándar comercial) dentro de la bolsa transparente con cierre hermético."
+    },
+    {
+      "question": "¿Puedo llevar los cabezales de recambio puestos o mejor desmontados?",
+      "answer": "Es mucho mejor desmontar el cabezal y guardarlo en su capuchón protector o en la ranura del estuche. Si dejas el cabezal puesto bajo presión en la maleta, el eje metálico interno del mango puede sufrir torsiones y desalinearse."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-falla-cargador-o-bateria-cepillo-electrico",
+    "como-limpiar-cal-blanca-y-cerco-marron-cargador-oral-b",
+    "mejores-estuches-viaje-cepillo-electrico-oral-b-sonicare",
+    "cargador-oral-b-3757-vs-base-magnetica-io-3768"
+  ],
+  "wordCount": 1185,
+  "readTime": "6 min de lectura"
+}

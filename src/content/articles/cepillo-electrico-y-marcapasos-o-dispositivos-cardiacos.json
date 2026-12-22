@@ -1,0 +1,165 @@
+{
+  "id": 258,
+  "slug": "cepillo-electrico-y-marcapasos-o-dispositivos-cardiacos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "¿Es Seguro Usar Cepillo Eléctrico o Base Inductiva con Marcapasos?",
+  "metaDescription": "Qué indican los fabricantes (Oral-B y Philips) sobre campos electromagnéticos en motores magnéticos iO y bases inductivas, y precauciones de distancia.",
+  "primaryKeyword": "cepillo electrico con marcapasos es seguro",
+  "secondaryKeywords": [
+    "marcapasos cepillo electrico oral b io",
+    "iman oral b io marcapasos",
+    "precauciones dispositivos implantables",
+    "campo magnetico cepillo"
+  ],
+  "amazonBrandsModels": [
+    "Philips Sonicare 3100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Motores eléctricos, sistemas magnéticos iO y carga inductiva",
+    "compatibleHandles": "Oral-B iO, Oral-B Pro/Vitality, Philips Sonicare",
+    "chargerCode": "Precaución de distancia: 15 cm (6 pulgadas) en iO / cargadores",
+    "bristleType": "Uso normal de cabezales con supervisión cardiológica"
+  },
+  "recommendedProduct": {
+    "badge": "🔋 Alternativa sin Imán Externo Fuerte",
+    "title": "Philips Sonicare 3100 Serie (Motor Sónico Convencional)",
+    "subtitle": "Cepillo sónico con temporizador y sensor de presión que prescinde del acoplamiento magnético de alta intensidad de otros sistemas.",
+    "features": [
+      "Motor sónico estándar sin anillo magnético expuesto en el cabezal",
+      "Sensor de presión luminoso que protege encías sensibles",
+      "Base de carga USB compacta (mantener a >15 cm del implante al cargar)"
+    ],
+    "queryES": "Philips Sonicare 3100 cepillo electrico",
+    "queryUS": "Philips Sonicare 3100 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En general, usar un cepillo eléctrico convencional (Oral-B Vitality/Pro o Philips Sonicare) es seguro para portadores de marcapasos o desfibriladores implantables (DAI) si se mantiene una distancia mínima de 15 cm (6 pulgadas) respecto al implante torácico. La precaución es mayor con la gama Oral-B iO y con las bases de carga inductivas: los manuales de fabricante advierten expresamente mantener tanto el mango iO (por su motor magnético) como los cargadores a más de 15 cm del dispositivo cardíaco y consultar siempre al cardiólogo.",
+  "sections": [
+    {
+      "heading": "Qué dicen exactamente los manuales de Oral-B y Philips sobre marcapasos",
+      "level": 2,
+      "paragraphs": [
+        "Si revisas la letra pequeña del apartado de seguridad en los manuales oficiales de Braun Oral-B y Philips Sonicare, encontrarás advertencias específicas sobre interferencias electromagnéticas (EMI) en dispositivos médicos implantados, como marcapasos, desfibriladores automáticos implantables (DAI) o neuroestimuladores.",
+        "Ningún fabricante prohíbe de forma absoluta el cepillado eléctrico en pacientes con marcapasos modernos blindados, pero todos establecen una regla de distancia de seguridad —habitualmente de 15 centímetros (6 pulgadas)— entre el componente que genera el campo magnético y la zona del pecho donde está alojado el generador del implante."
+      ],
+      "table": {
+        "caption": "Nivel de campo magnético y precauciones por tecnología de cepillo",
+        "headers": [
+          "Tecnología / Componente",
+          "Fuente del campo",
+          "Riesgo potencial si se pega al pecho",
+          "Distancia mínima recomendada"
+        ],
+        "rows": [
+          [
+            "Oral-B iO (Series 2 a 10)",
+            "Motor lineal magnético + imanes en mango/cargador",
+            "Puede activar el modo imán temporal si toca el generador",
+            "> 15 cm (6 pulgadas) del implante"
+          ],
+          [
+            "Oral-B Pro / Vitality / Genius",
+            "Motor eléctrico DC estándar",
+            "Muy bajo durante el cepillado en boca",
+            "> 15 cm (evitar apoyar en el pecho)"
+          ],
+          [
+            "Philips Sonicare (2100 a 9900)",
+            "Transductor sónico + chip RFID en gama alta",
+            "Bajo en boca; mayor precaución en base de carga",
+            "> 15 cm (6 pulgadas)"
+          ],
+          [
+            "Base de carga inductiva (todas)",
+            "Bobina electromagnética de inducción continua",
+            "Campo electromagnético activo mientras carga",
+            "> 15–30 cm (no acercar al torso)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué el Oral-B iO requiere una vigilancia especial",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia técnica clave entre un Oral-B Pro 3 clásico y un Oral-B iO (desde el iO 3 hasta el iO 10) está en el interior del mango. Los modelos tradicionales usan un motor eléctrico giratorio unido por engranajes mecánicos de plástico al eje metálico del cabezal.",
+        "En cambio, la familia Oral-B iO emplea un accionamiento magnético lineal sin fricción, equipado con imanes de neodimio de alta potencia en el interior del mango y, en los modelos iO 7, 8, 9 y 10, un cargador magnético rápido con imán integrado. Muchos marcapasos y DAI incorporan un interruptor magnético interno (reed switch o sensor Hall) que cambia el modo de funcionamiento del implante cuando se acerca un imán fuerte a menos de unos centímetros de la piel."
+      ],
+      "callout": {
+        "label": "Regla práctica en el baño",
+        "text": "Durante el cepillado normal, la boca queda a más de 15–20 cm del marcapasos subcutáneo situado bajo la clavícula. El riesgo real ocurre si apoyas el mango encendido contra el pecho mientras te abrochas la bata, si guardas el cepillo iO en el bolsillo superior de la camisa o si te inclinas sobre la base de carga inductiva."
+      }
+    },
+    {
+      "heading": "El papel de la base de carga inductiva y el Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se preocupan únicamente por la vibración del cabezal y olvidan el elemento que emite un campo electromagnético más constante: la base de carga inductiva. Tanto Oral-B como Philips cargan sus baterías mediante bobinas de inducción sin contactos metálicos expuestos para garantizar la estanqueidad IPX7.",
+        "Mientras el cepillo está reposando sobre la base enchufada, existe un acoplamiento magnético alterno continuo entre ambas bobinas. Por precaución, no coloques la base de carga en una estantería a la altura del pecho donde suelas inclinarte muy cerca, y manipula el cepillo cogiéndolo con la mano contraria al lado donde llevas implantado el marcapasos si necesitas recogerlo de una repisa baja."
+      ],
+      "bullets": [
+        "Bluetooth en cepillos inteligentes (Genius, iO, DiamondClean Smart): emite radiofrecuencia de muy baja potencia (BLE), similar a unos auriculares inalámbricos, pero sigue aplicándose la regla general de 15 cm respecto al implante.",
+        "Chip RFID BrushSync (Philips Sonicare): es un transpondedor pasivo de muy corto alcance (milímetros entre cabezal y cuello del cepillo) que no representa riesgo a distancia de uso normal."
+      ]
+    },
+    {
+      "heading": "Qué cepillo elegir si tienes un dispositivo cardíaco implantable",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a comprar un cepillo eléctrico nuevo tras la implantación de un marcapasos o DAI y prefieres minimizar cualquier presencia de imanes potentes en casa, los modelos sin acoplamiento magnético expuesto son la opción más tranquila.",
+        "Tanto un Philips Sonicare de gama de entrada/media (como el Sonicare 3100 o 4100) como un Oral-B Pro 3 o Vitality Pro utilizan motores convencionales sin el gran conjunto magnético del sistema iO, manteniendo una eficacia de limpieza excelente. Si además quieres evitar por completo la base de carga inductiva en el lavabo, existen modelos sónicos con carga directa por cable USB-C (como el Philips One HY1200 o ciertos modelos Oclean/Xiaomi con pines metálicos)."
+      ]
+    },
+    {
+      "heading": "Pasos recomendados antes de usar o cambiar de cepillo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los marcapasos actuales cuentan con blindaje metálico y filtros avanzados frente a interferencias domésticas, cada paciente y cada modelo de dispositivo cardíaco tiene especificaciones concretas.",
+        "Sigue estas pautas sencillas para cepillarte con total tranquilidad:"
+      ],
+      "bullets": [
+        "Consulta en tu próxima revisión cardiológica o revisa el manual específico de tu marcapasos/DAI el apartado de 'electrodomésticos con imanes y carga inductiva'.",
+        "Mantén siempre el mango y el cargador a un mínimo de 15 cm (preferiblemente 20–30 cm) de la zona pectoral donde está alojado el generador.",
+        "Si notas mareos, palpitaciones o cualquier sensación inusual mientras sostienes un cepillo eléctrico encendido cerca del torso, apágalo de inmediato y aléjalo.",
+        "Nunca guardes un cepillo eléctrico (especialmente un Oral-B iO) en el bolsillo delantero de una camisa o chaqueta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cepillo Oral-B iO si llevo marcapasos?",
+      "answer": "La mayoría de pacientes pueden usarlo manteniendo estrictamente el mango y el cargador magnético a más de 15 cm del implante en todo momento. No obstante, debido a que la tecnología iO incorpora imanes potentes en el mango y en las bases rápidas (iO 7–10), debes confirmarlo antes con tu cardiólogo."
+    },
+    {
+      "question": "¿Qué distancia de seguridad hay que guardar entre el cepillo eléctrico y el marcapasos?",
+      "answer": "Los manuales de Oral-B, Philips Sonicare y los principales fabricantes de dispositivos cardíacos establecen una distancia mínima estándar de 15 centímetros (6 pulgadas) entre el motor/cargador del cepillo y el generador del marcapasos."
+    },
+    {
+      "question": "¿Es más seguro un cepillo sónico Philips Sonicare que un Oral-B rotatorio?",
+      "answer": "Respecto a un Oral-B iO con imanes lineales potentes, un Philips Sonicare convencional (como el 3100 o 4100) o un Oral-B Pro tradicional generan menos campo magnético estático por imanes de neodimio, aunque ambos requieren respetar los 15 cm de distancia con el implante y con su base de carga inductiva."
+    },
+    {
+      "question": "¿Puedo usar un irrigador bucal con marcapasos?",
+      "answer": "Sí, los irrigadores bucales de sobremesa o portátiles funcionan con una pequeña bomba de agua eléctrica; basta con aplicar la misma precaución básica de no apoyar el motor encendido ni su base de carga directamente sobre el pecho donde se ubica el marcapasos."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-io-3-analisis-opiniones",
+    "oral-b-io-4-io-5-analisis-opiniones",
+    "oral-b-io-6-analisis-pantalla-interactiva",
+    "oral-b-io-8-io-9-analisis-gama-alta"
+  ],
+  "wordCount": 1242,
+  "readTime": "6 min de lectura"
+}

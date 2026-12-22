@@ -1,0 +1,161 @@
+{
+  "id": 224,
+  "slug": "higiene-dental-con-boca-seca-xerostomia-y-medicamentos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Higiene Dental con Boca Seca (Xerostomía): Cabezal y Productos",
+  "metaDescription": "Por qué la falta de saliva dispara las caries cervicales y cómo adaptar tu rutina con cabezales suaves, pastas sin lauril sulfato sódico (SLS) e irrigador.",
+  "primaryKeyword": "cepillo electrico boca seca xerostomia",
+  "secondaryKeywords": [
+    "pasta sin sls boca seca",
+    "xerostomia caries cuello diente",
+    "boca seca medicamentos higiene",
+    "cabezal suave mucosa seca"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Sensitive Clean EB60",
+    "Elmex Sensitive Professional"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Cabezal ultrasuave + dentífrico sin SLS",
+    "compatibleHandles": "Oral-B EB60 / Philips Sonicare S Sensitive / Manual suave",
+    "bristleType": "Filamentos cónicos ultrafinos (<= 0,10 mm)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Cabezal Suave Recomendado",
+    "title": "Oral-B Sensitive Clean EB60 (Pack de recambios)",
+    "subtitle": "Filamentos ultrafinos de baja fricción diseñados para limpiar el cuello dental sin erosionar mucosas secas ni encías sensibles.",
+    "features": [
+      "Cerdas centrales redondeadas combinadas con filamentos periféricos ultrafinos",
+      "Reduce la fricción mecánica cuando falta lubricación salival",
+      "Compatible con mangos rotatorios Oral-B Pro, Smart y Genius"
+    ],
+    "queryES": "oral b sensitive clean eb60 recambios",
+    "queryUS": "oral b sensitive clean replacement brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Con xerostomía o boca seca debes usar un cabezal eléctrico ultrasuave (como Oral-B Sensitive Clean EB60 o Sonicare S Sensitive), pasta dental sin lauril sulfato sódico (SLS) ni alcohol, y un dentífrico de baja abrasividad (RDA menor de 70) con al menos 1.450 ppm de flúor. La falta de saliva elimina el efecto tampón y la lubricación natural, disparando el riesgo de caries en el cuello del diente y microlesiones en la mucosa.",
+  "sections": [
+    {
+      "heading": "Por qué la falta de saliva dispara las caries cervicales y daña la mucosa",
+      "level": 2,
+      "paragraphs": [
+        "La saliva cumple tres funciones críticas que suelen pasar desapercibidas hasta que disminuyen: neutraliza los ácidos producidos por las bacterias en cuestión de minutos, aporta calcio y fosfatos para remineralizar el esmalte y lubrica las mejillas, la lengua y las encías durante el habla y el cepillado.",
+        "Cuando un paciente sufre xerostomía —muy frecuente por antihipertensivos, antidepresivos, antihistamínicos, tratamientos oncológicos o síndrome de Sjögren—, el pH bucal permanece ácido durante horas tras cada comida. Como consecuencia, la placa bacteriana se adhiere con mayor facilidad al margen gingival y aparecen caries agresivas justo en el cuello del diente, donde el esmalte es más fino o el cemento radicular queda expuesto."
+      ],
+      "callout": {
+        "label": "Alerta Clínica",
+        "text": "Si notas la lengua pegada al paladar al despertar o necesitas beber agua para tragar alimentos secos, no escupas en exceso ni uses pastas blanqueadoras abrasivas: tu esmalte está desprotegido frente al desgaste mecánico."
+      }
+    },
+    {
+      "heading": "Qué cabezal eléctrico elegir cuando no hay lubricación salival",
+      "level": 2,
+      "paragraphs": [
+        "Cepillarse con un cabezal de dureza media o con filamentos en ángulo agresivo sobre una mucosa reseca provoca microabrasiones en la encía y sensación de ardor inmediato. En cepillos eléctricos, la prioridad es bajar la fricción mecánica manteniendo una desorganización eficaz del biofilm junto a la línea gingival.",
+        "Si utilizas un mango oscilante-rotatorio de Oral-B, el recambio más seguro es el Sensitive Clean EB60 o la versión iO Gentle Care si usas la serie magnética. En ecosistemas sónicos como Philips Sonicare, el cabezal S Sensitive (HX6054) o el G3 Premium Gum Care ofrecen puntas muy flexibles que absorben el exceso de presión. Conviene activar siempre el modo Sensible del mango y humedecer el cabezal bajo el grifo durante diez segundos antes de aplicarlo sobre los dientes."
+      ],
+      "bullets": [
+        "Evita cabezales blanqueadores con copas de goma centrales (como Oral-B 3D White EB18), ya que generan mayor fricción en seco.",
+        "Asegúrate de que el mango tenga sensor de presión luminoso para no apretar contra cuellos sensibles.",
+        "Cambia el cabezal cada 2,5 o 3 meses; unas cerdas abiertas arañan la encía deshidratada."
+      ]
+    },
+    {
+      "heading": "Pastas dentales sin SLS y control del índice RDA",
+      "level": 2,
+      "paragraphs": [
+        "El lauril sulfato sódico (SLS) es el detergente responsable de la espuma abundante en la mayoría de dentífricos comerciales. Aunque en una boca con flujo salival normal suele tolerarse bien, en pacientes con xerostomía reseca todavía más la mucosa oral, favorece la descamación epitelial y aumenta la aparición de aftas dolorosas.",
+        "Además de descartar el SLS, hay que revisar la abrasividad relativa a la dentina (RDA). Los dentífricos blanqueadores o antitabaco suelen superar un RDA de 100-150, lo que combinado con la falta de saliva acelera la pérdida de tejido en la zona cervical. Busca fórmulas suaves con RDA por debajo de 70, flúor en concentración de 1.450 ppm (o superior bajo prescripción odontológica) y agentes humectantes como glicerina, xilitol o betaína."
+      ],
+      "table": {
+        "caption": "Ingredientes y parámetros recomendados frente a ingredientes a evitar en xerostomía",
+        "headers": [
+          "Componente",
+          "Recomendado en boca seca",
+          "Evitar siempre que sea posible"
+        ],
+        "rows": [
+          [
+            "Surfactante / Espumante",
+            "Cocamidopropil betaína o fórmulas sin detergente",
+            "Lauril sulfato sódico (SLS / Sodium Lauryl Sulfate)"
+          ],
+          [
+            "Abrasividad (RDA)",
+            "Baja (RDA 30–70)",
+            "Alta (RDA > 100, pastas blanqueadoras con carbón o sílice gruesa)"
+          ],
+          [
+            "Remineralizante",
+            "Flúor 1.450 ppm o hidroxiapatita + xilitol",
+            "Pastas sin flúor en pacientes con alto riesgo de caries"
+          ],
+          [
+            "Colutorio complementario",
+            "Sin alcohol, con flúor y agentes hidratantes",
+            "Enjuagues con etanol, mentol intenso o clorhexidina prolongada"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El papel del irrigador bucal y la limpieza interdental en boca seca",
+      "level": 2,
+      "paragraphs": [
+        "Sin saliva suficiente para arrastrar restos alimenticios entre las piezas, los espacios interproximales acumulan detritus fermentables con rapidez. El hilo dental tradicional sigue siendo útil, pero cuando las encías están frágiles o sensibles conviene combinarlo con cepillos interdentales de goma o alambre recubierto (siguiendo la codificación ISO 16409) y un irrigador bucal.",
+        "Usar el irrigador con agua tibia antes del cepillado nocturno —a presión suave o media, entre 30 y 55 PSI— ayuda a hidratar temporalmente la cavidad oral, desprende restos blandos sin fricción y deja las zonas interdentales despejadas para que el flúor de la pasta actúe mejor."
+      ]
+    },
+    {
+      "heading": "Rutina nocturna paso a paso para frenar la desmineralización",
+      "level": 2,
+      "paragraphs": [
+        "La noche es el momento más crítico para quien padece boca seca, porque durante el sueño la producción salival cae prácticamente a cero incluso en personas sanas. Si tomas medicación nocturna, organiza la higiene justo antes de acostarte.",
+        "Primero realiza la irrigación suave o pasa el cepillo interdental. Después cepilla durante dos minutos con tu cabezal ultrasuave húmedo y pasta sin SLS. Al terminar, escupe el exceso de pasta sin enjuagarte con agua para que el flúor permanezca recubriendo los cuellos dentales durante toda la noche. Si el médico o dentista te ha pautado gel hidratante oral o saliva artificial, aplícalo unos minutos después de finalizar el cepillado."
+      ],
+      "bullets": [
+        "Hidrátate con sorbos pequeños de agua a lo largo del día, evitando bebidas ácidas o con cafeína en exceso.",
+        "Mastica chicles sin azúcar con xilitol tras las comidas si tus glándulas salivales aún conservan capacidad de estímulo.",
+        "Acude a revisiones cada 4 o 6 meses para aplicar barniz de flúor profesional si han aparecido manchas blancas cervicales."
+      ]
+    }
+  ],
+  "recommendedProductFallback": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cepillo eléctrico rotatorio si tengo xerostomía?",
+      "answer": "Sí, siempre que montes un cabezal ultrasuave como el Oral-B Sensitive Clean EB60 o el iO Gentle Care, utilices el modo Sensible y no ejerzas presión manual. Humedecer bien el cabezal antes de encenderlo reduce la fricción sobre la encía seca."
+    },
+    {
+      "question": "¿Por qué me pica la boca con mi pasta de dientes habitual desde que tomo medicación?",
+      "answer": "El ardor suele deberse al lauril sulfato sódico (SLS) y a los aromas mentolados fuertes actuando sobre una mucosa sin película salival protectora. Cambiar a una pasta sin SLS formulada para sensibilidad o boca seca elimina esa molestia en pocos días."
+    },
+    {
+      "question": "¿Es bueno usar enjuague bucal después de cepillarme si tengo boca seca?",
+      "answer": "Depende del producto. Nunca uses colutorios con alcohol, ya que agravan la sequedad. Si usas uno sin alcohol con flúor, empléalo en otro momento del día —por ejemplo tras la comida— para no diluir la pasta fluorada de la noche."
+    },
+    {
+      "question": "¿Cada cuánto debo revisar mis dientes si sufro boca seca crónica?",
+      "answer": "Lo recomendable es acudir al dentista cada 4 o 6 meses en lugar de esperar al año completo. Las caries de cuello asociadas a xerostomía avanzan más rápido hacia el nervio porque se inician cerca de la dentina radicular."
+    }
+  ],
+  "relatedSlugs": [
+    "indice-rda-pasta-de-dientes-para-cepillo-electrico",
+    "orden-exacto-rutina-higiene-dental-nocturna-fluor",
+    "codigo-colores-iso-16409-cepillos-interdentales-medir-espacio",
+    "como-limpiar-ferula-descarga-o-alineadores-sin-rayarlos"
+  ],
+  "wordCount": 1206,
+  "readTime": "6 min de lectura"
+}

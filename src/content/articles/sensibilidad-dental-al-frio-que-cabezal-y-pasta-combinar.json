@@ -1,0 +1,165 @@
+{
+  "id": 210,
+  "slug": "sensibilidad-dental-al-frio-que-cabezal-y-pasta-combinar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Sensibilidad Dental al Frío: Qué Cabezal y Pasta Combinar",
+  "metaDescription": "Estrategia combinada: cabezal ultrasuave (EB60, iO Gentle Care o Sonicare G3), modo sensible, agua tibia en irrigador y pasta con nitrato potásico o arginina.",
+  "primaryKeyword": "sensibilidad dental al frio cepillo electrico",
+  "secondaryKeywords": [
+    "hipersensibilidad dentinaria solucion",
+    "duele frio dientes cepillo electrico",
+    "arginina nitrato potasico pasta",
+    "cabezal ultrasuave sensibilidad"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Sensitive Clean EB60",
+    "Elmex Sensitive Professional"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Cabezales Ultrasuaves + Baja Abrasividad",
+    "compatibleHandles": "Oral-B Pro/iO Gentle, Sonicare G3/S2",
+    "chargerCode": "Modo Sensible (baja frecuencia/rpm)",
+    "bristleType": "Fibras ultrafinas 0,01 mm (RDA < 50)"
+  },
+  "recommendedProduct": {
+    "badge": "🛡️ Pack Alivio Sensibilidad",
+    "title": "Oral-B Sensitive Clean EB60 + Pasta Dentífrica con Arginina / Nitrato Potásico",
+    "subtitle": "Combinación de cabezal con filamentos ultrafinos en pétalo y pasta de baja abrasividad (RDA bajo) para sellar túbulos dentinarios sin rayar el cuello dental.",
+    "features": [
+      "Cerdas ultrafinas de alta densidad que protegen encías retraídas",
+      "Compatible con todos los mangos rotatorios Oral-B (excepto iO)",
+      "Combinable con modo Sensible y dentífrico desensibilizante sin blanqueadores"
+    ],
+    "queryES": "Oral B Sensitive Clean EB60",
+    "queryUS": "Oral B Sensitive Gum Care brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La hipersensibilidad al frío al cepillarse aparece cuando la dentina queda expuesta en el cuello del diente y el estímulo térmico o mecánico activa los túbulos dentinarios. Para revertirla necesitas una estrategia triple: cambiar a un cabezal ultrasuave (Oral-B EB60, iO Gentle Care o Philips Sonicare S2/G3), activar el modo Sensible del mango sin presionar, y usar una pasta de baja abrasividad (RDA inferior a 50) con nitrato potásico, arginina o hidroxiapatita.",
+  "sections": [
+    {
+      "heading": "Por qué duele el frío y cómo empeora el problema un cabezal inadecuado",
+      "level": 2,
+      "paragraphs": [
+        "La sensibilidad dental aguda al beber agua fría o inspirar aire fresco ocurre cuando el esmalte o el cemento radicular se desgastan en la zona cercana a la encía, dejando al descubierto miles de túbulos microscópicos conectados directamente con el nervio dental.",
+        "Usar un cepillo eléctrico con un cabezal de cerdas rígidas o láminas pulidoras (como Oral-B 3D White EB18 o FlossAction EB25) mientras aprietas contra la encía provoca un efecto lija sobre esa dentina blanda. El resultado es un desgaste progresivo en forma de cuña en el cuello dental que cronifica el dolor."
+      ],
+      "bullets": [
+        "Evita por completo cabezales con copas de goma pulidora o cerdas de firmeza alta.",
+        "Suspende temporalmente las pastas blanqueadoras con carbón activado o sílice de RDA alto (> 100).",
+        "No te cepilles inmediatamente después de tomar cítricos, refrescos o vino: espera 30 minutos a que la saliva neutralice el pH."
+      ]
+    },
+    {
+      "heading": "Qué cabezal ultrasuave elegir según tu marca de cepillo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "La elección del cabezal es el primer filtro mecánico para frenar la abrasión. Todos los fabricantes principales disponen de recambios específicos con filamentos de diámetro reducido (en torno a 0,10 mm o extremos cónicos de 0,01 mm) que se doblan suavemente antes de traumatizar el margen gingival.",
+        "En Oral-B clásico, el referente es el Sensitive Clean EB60 (que sustituyó al antiguo Sensi UltraThin); en la gama magnética Oral-B iO debes buscar el iO Gentle Care (con 4.000 filamentos dispuestos en anillo cóncavo). En Philips Sonicare, las opciones más amables son el S2 Sensitive (HX6052/HX6054) o el G3 Premium Gum Care (HX9054) trabajando en intensidad baja."
+      ],
+      "table": {
+        "caption": "Combinación recomendada de cabezal, modo y pasta según ecosistema",
+        "headers": [
+          "Ecosistema",
+          "Cabezal recomendado",
+          "Ajuste del mango",
+          "Pasta compatible (RDA bajo)"
+        ],
+        "rows": [
+          [
+            "Oral-B clásico (Pro / Smart)",
+            "Sensitive Clean EB60",
+            "Modo Sensible + sensor presión",
+            "Nitrato potásico 5 % o Arginina 8 %"
+          ],
+          [
+            "Oral-B iO Series",
+            "iO Gentle Care",
+            "Modo Sensible / Supersensible",
+            "Hidroxiapatita o Fluoruro estañoso"
+          ],
+          [
+            "Philips Sonicare",
+            "S2 Sensitive o G3 Gum Care",
+            "Intensidad Baja (1 luz LED)",
+            "Elmex Sensitive / Sensodyne"
+          ],
+          [
+            "Oclean / Xiaomi",
+            "Cabezal Sensitive (P1S / suave)",
+            "Modo Suave (nivel 1–12)",
+            "Pasta desensibilizante sin SLS agresivo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Principios activos en la pasta dental: nitrato potásico vs arginina",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pastas «para dientes sensibles» actúan igual, y elegir el compuesto correcto acelera el alivio. El nitrato potásico al 5 % actúa despolarizando las terminaciones nerviosas dentro del diente para que no transmitan la señal de dolor; ofrece una eficacia muy consolidada, pero tarda entre dos y tres semanas de uso continuo en notarse.",
+        "Por su parte, la arginina al 8 % combinada con carbonato cálcico (presente en fórmulas como Elmex Sensitive Professional) o la nano-hidroxiapatita y el fluoruro estañoso actúan por oclusión física: taponan físicamente la entrada de los túbulos dentinarios abiertos, logrando un alivio mucho más rápido, a menudo en pocos días."
+      ],
+      "callout": {
+        "label": "Protocolo Nocturno",
+        "text": "Tras el cepillado de la noche con tu pasta desensibilizante, escupe el exceso de espuma pero no te enjuagues con agua. Dejar una película fina del principio activo sobre el cuello dental multiplica su efecto reparador durante las horas de sueño."
+      }
+    },
+    {
+      "heading": "Ajuste del mango y temperatura del agua al enjuagar o irrigar",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve montar un cabezal EB60 o S2 si mantienes el cepillo en modo Blanqueamiento o Limpieza Profunda presionando con fuerza. Activa siempre el modo Sensible (que reduce la frecuencia de oscilaciones o vibraciones por minuto) y deja que el cabezal se deslice sin apretar, guiándolo a 45 grados hacia la encía.",
+        "Un detalle que marca una diferencia inmediata es la temperatura del agua: enjuagarte con agua fría del grifo en invierno o llenar el depósito de un irrigador bucal (como un Waterpik WP-660 o Bitvae C2) con agua fría dispara el dolor al instante. Utiliza agua tibia templada (alrededor de 32–36 °C) tanto para humedecer el cabezal antes de empezar como en el tanque del irrigador, y mantén la presión de este último en niveles suaves (20–45 PSI)."
+      ]
+    },
+    {
+      "heading": "Cuándo la sensibilidad al frío requiere visita al dentista",
+      "level": 2,
+      "paragraphs": [
+        "La combinación de cabezal ultrasuave y pasta desensibilizante resuelve la mayoría de casos leves o moderados causados por recesión gingival o técnica agresiva en un plazo de 2 a 4 semanas. Sin embargo, si el dolor al frío es muy localizado en un solo diente, dura más de 30 segundos tras retirar el estímulo o aparece también al morder, puede tratarse de una caries profunda, una fisura en el esmalte o un empaste filtrado que ningún cabezal podrá solucionar."
+      ],
+      "bullets": [
+        "Sensibilidad generalizada y fugaz al frío: suele responder bien a cabezal ultrasuave + pasta oclusiva.",
+        "Dolor punzante en una sola pieza que persiste tras el estímulo: requiere valoración clínica y radiografía.",
+        "Revisa también si aprietas los dientes por la noche (bruxismo), causa frecuente de microfracturas cervicales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor cabezal Oral-B si tengo mucha sensibilidad dental?",
+      "answer": "Para mangos rotatorios clásicos (Pro, Vitality, Smart, Genius) la mejor opción es el Oral-B Sensitive Clean EB60 por sus filamentos ultrafinos en pétalo. Si usas un mango Oral-B iO, debes elegir el cabezal iO Gentle Care combinado con el modo Sensible o Supersensible."
+    },
+    {
+      "question": "¿Es mejor un cepillo eléctrico rotatorio o uno sónico para dientes sensibles?",
+      "answer": "Ambos son seguros siempre que uses el cabezal ultrasuave específico y controles la presión. Muchos pacientes con retracción gingival perciben el movimiento sónico (con cabezal Philips Sonicare S2 o G3 en intensidad mínima) como un masaje más suave que el cabezal rotatorio, aunque un Oral-B con sensor de presión luminoso ayuda mucho a evitar apretar de más."
+    },
+    {
+      "question": "¿Puedo usar un irrigador bucal si me duelen los dientes con el agua fría?",
+      "answer": "Sí, pero debes llenar el depósito con agua tibia (nunca fría directa del grifo) y comenzar en el nivel de presión más bajo (15–30 PSI) dirigiendo el chorro hacia la unión diente-encía sin apuntar directamente a zonas de dentina muy expuesta."
+    },
+    {
+      "question": "¿Cuánto tarda en hacer efecto una pasta para sensibilidad dental?",
+      "answer": "Las fórmulas oclusivas con arginina o hidroxiapatita pueden reducir las molestias en 3 a 7 días, especialmente si se aplican sin enjuagar después. Las pastas basadas en nitrato potásico suelen necesitar entre 2 y 3 semanas de uso diario constante para alcanzar su eficacia máxima."
+    }
+  ],
+  "relatedSlugs": [
+    "codigo-colores-iso-16409-cepillos-interdentales-medir-espacio",
+    "como-limpiar-ferula-descarga-o-alineadores-sin-rayarlos",
+    "cuanta-pasta-dientes-poner-en-cabezal-electrico-adultos-ninos",
+    "como-usar-revelador-de-placa-para-auditar-tu-cepillado"
+  ],
+  "wordCount": 1186,
+  "readTime": "6 min de lectura"
+}

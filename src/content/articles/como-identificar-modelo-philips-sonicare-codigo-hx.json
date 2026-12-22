@@ -1,0 +1,186 @@
+{
+  "id": 98,
+  "slug": "como-identificar-modelo-philips-sonicare-codigo-hx",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-sonicare-y-otras-marcas",
+  "title": "Cómo Identificar tu Philips Sonicare por el Código HX del Mango",
+  "metaDescription": "Aprende a localizar e interpretar el código HX (HX3671, HX6807, HX6877, HX9911, HX9992) impreso en la base para pedir cabezales y cargadores sin error.",
+  "primaryKeyword": "codigo hx philips sonicare modelo",
+  "secondaryKeywords": [
+    "donde ver modelo philips sonicare",
+    "codigos hx sonicare",
+    "hx6807 hx9911 hx3671",
+    "identificar mango philips"
+  ],
+  "amazonBrandsModels": [
+    "Philips Sonicare C2 HX9024",
+    "Cargador Philips HX6100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Click-On estándar (eje metálico en D)",
+    "compatibleHandles": "Series 2100, 3100, 4100, 4300, 6100, 9000 y 9900",
+    "chargerCode": "Base inductiva HX6100 / Vaso o USB-C según serie",
+    "bristleType": "Depende del cabezal (C2, C3, W2, G3, A3)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Recambio universal Click-On",
+    "title": "Philips Sonicare C2 Optimal Plaque Defense (HX9024/10)",
+    "subtitle": "Pack de 4 cabezales originales compatibles con cualquier mango Philips Sonicare de sistema Click-On identificado con código HX actual.",
+    "features": [
+      "Compatible con series 2100, 3100, 4300, 6100, DiamondClean y Prestige",
+      "Microchip BrushSync integrado para aviso de sustitución",
+      "Filamentos de densidad media con perfil curvo para línea gingival"
+    ],
+    "queryES": "philips sonicare c2 hx9024 cabezales originales",
+    "queryUS": "philips sonicare c2 hx9024 replacement brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código modelo de cualquier cepillo Philips Sonicare empieza siempre por las letras HX seguidas de cuatro dígitos (por ejemplo, HX3671, HX6807 o HX9911) y viene grabado en la base inferior del mango, junto al hueco del cargador. Ese código determina la generación, el tipo de cargador compatible y si el mango integra sincronización BrushSync, aunque casi todos los modelos posteriores a 2012 comparten exactamente el mismo anclaje de cabezal Click-On.",
+  "sections": [
+    {
+      "heading": "Dónde se encuentra grabado el código HX y cómo leerlo sin lupa",
+      "level": 2,
+      "paragraphs": [
+        "Philips no imprime el nombre comercial en el cuerpo del cepillo eléctrico: en el frontal solo verás la marca Sonicare y los iconos de modo. Para identificar exactamente qué serie tienes en casa, debes girar el mango boca abajo y observar la base de plástico gris o blanca que rodea el hueco de carga inductiva.",
+        "Allí aparece una cadena alfanumérica con el formato HX seguido de cuatro cifras y, en ocasiones, una barra con dos dígitos adicionales (como HX6877/28). Las cuatro primeras cifras identifican la plataforma electrónica y la serie del cepillo; los dígitos posteriores a la barra indican únicamente el color del mango, el tipo de enchufe europeo o británico y los accesorios incluidos en la caja original."
+      ],
+      "bullets": [
+        "Base plana con hueco central redondo: corresponde a las series tradicionales compatibles con el cargador estándar HX6100 (ProtectiveClean, DailyClean, EasyClean, 3100).",
+        "Base lisa sin hueco profundo o con aro metálico inferior: corresponde a las gamas DiamondClean (carga por vaso inductivo o base plana) y 9900 Prestige.",
+        "Si el texto está desgastado por la cal del baño, pasa un bastoncillo humedecido en vinagre blanco y seca la base; el grabado láser suele recuperar el contraste al instante."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "No confundas el código del cargador (HX6100 en la base de carga) con el código del mango. El cargador HX6100 sirve para decenas de mangos distintos, pero no identifica si tu cepillo es un 3100 o un ProtectiveClean 6100."
+      }
+    },
+    {
+      "heading": "Mapa de prefijos HX: qué serie corresponde a cada numeración",
+      "level": 2,
+      "paragraphs": [
+        "La numeración HX sigue una lógica interna por familias. Conocer los bloques principales te ahorra errores al comprar bases de carga o estuches de viaje, ya que la compatibilidad de los cabezales es casi universal dentro del ecosistema Click-On, pero los cargadores cambian de voltaje y geometría entre generaciones."
+      ],
+      "table": {
+        "caption": "Equivalencia de códigos HX de Philips Sonicare",
+        "headers": [
+          "Rango / Código HX",
+          "Serie comercial",
+          "Sistema de cabezal",
+          "Cargador compatible"
+        ],
+        "rows": [
+          [
+            "HX3641 / HX3671 / HX3675",
+            "Series 2100 y 3100",
+            "Click-On estándar",
+            "Base USB compacta (no incluye adaptador pared)"
+          ],
+          [
+            "HX6511 / HX6711 / HX6730",
+            "EasyClean y HealthyWhite",
+            "Click-On estándar",
+            "Cargador inductivo clásico HX6100"
+          ],
+          [
+            "HX6803 / HX6807 / HX6857 / HX6877",
+            "ProtectiveClean 4300, 5100 y 6100",
+            "Click-On con soporte BrushSync",
+            "Cargador inductivo HX6100"
+          ],
+          [
+            "HX9332 / HX9352 / HX9362",
+            "DiamondClean clásica",
+            "Click-On estándar",
+            "Vaso de carga + base metálica CBA1001"
+          ],
+          [
+            "HX9911 / HX9912 / HX9924",
+            "DiamondClean 9000 / Smart",
+            "Click-On con soporte BrushSync",
+            "Vaso inductivo / disco de carga USB"
+          ],
+          [
+            "HX9992 / HX9996",
+            "9900 Prestige",
+            "Click-On (optimizado para A3)",
+            "Base metálica exclusiva + estuche USB-C"
+          ],
+          [
+            "HX5610 / HX5611 / HX5350",
+            "Essence (e-Series descatalogada)",
+            "Rosca atornillable (NO Click-On)",
+            "Cargador ancho específico e-Series"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué cambia entre cabezales compatibles según tu código HX",
+      "level": 2,
+      "paragraphs": [
+        "Si tu mango pertenece a cualquier serie moderna (HX36xx, HX65xx, HX68xx, HX93xx o HX99xx), puedes montar indistintamente cabezales C2 Optimal Plaque Defense (HX9024), C3 Premium Plaque Defense (HX9044), W2 Optimal White (HX6064), G3 Premium Gum Care (HX9054) o el A3 All-in-One (HX9092).",
+        "La diferencia práctica reside en el chip RFID integrado en la base del cabezal. Los mangos con prefijo HX68xx (ProtectiveClean) y HX99xx (DiamondClean 9000 y Prestige) leen ese microchip mediante inducción para activar dos funciones: seleccionar automáticamente el modo e intensidad adecuados y encender el LED de aviso cuando acumulas 180 minutos de uso efectivo (unos tres meses a razón de dos cepillados diarios)."
+      ],
+      "bullets": [
+        "En mangos sin BrushSync (como el EasyClean HX6511 o el 2100 HX3641), los cabezales con chip encajan y funcionan a 62.000 movimientos por minuto sin problema, aunque el mango no leerá el microchip.",
+        "Los mangos HX3671 (Serie 3100) sí integran aviso de sustitución BrushSync por tiempo y presión, pero no cambian de modo automáticamente porque tienen un único modo de limpieza."
+      ]
+    },
+    {
+      "heading": "El error más frecuente al comprar cargadores de repuesto por código",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que los cabezales Click-On se mantienen estandarizados, la base de carga se ha fragmentado en los últimos años. El clásico cargador blanco con pivote central HX6100 funciona con las series ProtectiveClean (HX68xx), HealthyWhite y EasyClean, pero no sirve para los modelos DiamondClean ni para la nueva serie 3100.",
+        "En concreto, el Philips Sonicare 3100 (HX3671) utiliza un cargador USB plano de clavija específica mucho más estrecha que el HX6100 tradicional. Intentar forzar un mango HX3671 en una base HX6100 impide la alineación de las bobinas de inducción y el cepillo nunca llega a cargar. Del mismo modo, las bases de vaso de los DiamondClean antiguos (HX93xx) trabajan a una frecuencia distinta que los DiamondClean 9000 (HX9911)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de pedir un cargador en Amazon, anota el código HX exacto de la base del cepillo y verifica la etiqueta del adaptador antiguo (por ejemplo, HX6100 o CBA1001). Un cargador incompatible puede sobrecalentar la batería de litio o no iniciar la carga."
+      }
+    },
+    {
+      "heading": "Cómo distinguir un mango e-Series antiguo de uno Click-On actual",
+      "level": 2,
+      "paragraphs": [
+        "Aún quedan en uso bastantes cepillos Philips Sonicare Essence (códigos HX5610, HX5611 o HX5350). Visualmente son fáciles de reconocer porque su cuello es ancho y lleva una rosca exterior sobre la que se atornilla un cabezal voluminoso con código HX7022.",
+        "Si al retirar el cabezal ves un vástago metálico fino de unos 4 milímetros con un lado plano en forma de D, tu cepillo es Click-On. Si ves una pieza de plástico roscada de casi dos centímetros de diámetro, estás ante un e-Series. En ese caso, los recambios C2, C3, W2 o A3 no encajarán de ninguna forma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El número después de la barra en HX6877/28 cambia la compatibilidad del cabezal?",
+      "answer": "No. Las dos cifras posteriores a la barra (/28, /29, /10) indican únicamente el acabado estético, el color del mango o el contenido del pack comercial (como estuche de viaje o número de cabezales incluidos). Todos los cabezales Click-On de Philips Sonicare encajan exactamente igual."
+    },
+    {
+      "question": "¿Qué hago si el código HX de la base de mi Sonicare se ha borrado?",
+      "answer": "Puedes identificarlo por tres rasgos físicos: forma del pivote de carga en la base (hueco profundo para HX6100 frente a base plana metálica), número de botones y LEDs frontales (1 modo en serie 3100/4300, 3 modos con 3 rayas de intensidad en 6100) y presencia de anillo metálico en el cuello."
+    },
+    {
+      "question": "¿Sirven los cabezales de la serie 9900 Prestige en un Sonicare 3100 HX3671?",
+      "answer": "Sí. El cabezal A3 All-in-One (HX9092) diseñado para el 9900 Prestige utiliza el mismo anclaje Click-On estándar y encaja perfectamente en el eje metálico del Sonicare 3100 HX3671 o del ProtectiveClean 4300, aunque estos mangos no aprovecharán la función adaptativa SenseIQ."
+    },
+    {
+      "question": "¿Un cargador HX6100 carga un Philips Sonicare DiamondClean HX9911?",
+      "answer": "No, la geometría de la base del DiamondClean 9000 es distinta y no encaja sobre el pivote saliente del cargador HX6100. Necesitas su base de carga plana original o el vaso inductivo compatible con la serie HX99xx."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cabezales-recambio-xiaomi-oclean",
+    "philips-sonicare-c2-vs-c3-vs-a3-all-in-one",
+    "mejores-recambios-cepillos-bitvae-fairywill-cecotec",
+    "philips-sonicare-c2-optimal-plaque-defense-hx9024-analisis"
+  ],
+  "wordCount": 1276,
+  "readTime": "7 min de lectura"
+}

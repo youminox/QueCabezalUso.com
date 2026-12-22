@@ -1,0 +1,167 @@
+{
+  "id": 254,
+  "slug": "como-saber-si-un-esterilizador-uv-c-es-real-o-led-azul",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Cómo Saber si un Esterilizador UV-C es Real o un Simple LED Azul",
+  "metaDescription": "Qué longitud de onda (260–280 nm) inactiva microorganismos realmente, precauciones para los ojos y por qué el secado previo sigue siendo imprescindible.",
+  "primaryKeyword": "esterilizador uv cepillo real o falso",
+  "secondaryKeywords": [
+    "longitud onda uv c 275 nm",
+    "luz azul falsa esterilizador",
+    "eficacia uv cepillos dientes",
+    "comprar esterilizador uv seguro"
+  ],
+  "amazonBrandsModels": [
+    "Esterilizador UV-C Portátil USB-C"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Cámara UV-C de 260–280 nm (diodo o lámpara de cuarzo)",
+    "compatibleHandles": "Universal para cabezales Oral-B, iO, Sonicare y manuales",
+    "chargerCode": "Alimentación USB-C 5V o soporte de pared",
+    "bristleType": "Compatible con nailon y PBT tras secado previo"
+  },
+  "recommendedProduct": {
+    "badge": "🔬 UV-C Real Verificado",
+    "title": "Esterilizador Portátil UV-C para Cabezales (275 nm con Apagado Automático)",
+    "subtitle": "Cámara compacta con diodo UV-C real de 260–280 nm, microinterruptor de seguridad al abrir la tapa y ventilador de secado.",
+    "features": [
+      "Longitud de onda germicida certificada entre 265 y 280 nm",
+      "Sensor magnético de seguridad que apaga el diodo al abrir",
+      "Batería recargable por USB-C con ciclo automático de 3–5 minutos"
+    ],
+    "queryES": "esterilizador UV-C cepillo dientes 275nm portatil",
+    "queryUS": "UV-C toothbrush sanitizer 275nm portable",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un esterilizador UV-C real emite radiación ultravioleta profunda entre 260 y 280 nm (habitualmente 275 nm) capaz de dañar el ADN/ARN de bacterias y virus; su diodo emite una luz tenue violácea o casi invisible y suele llevar un sensor que la apaga al abrir la tapa. Si el aparato proyecta una luz azul brillante intensa que sigue encendida con la tapa abierta y no incluye especificaciones de nanómetros, casi con seguridad es un LED azul decorativo (400–470 nm) sin capacidad germicida real.",
+  "sections": [
+    {
+      "heading": "La física detrás del UV-C real: por qué importan los nanómetros",
+      "level": 2,
+      "paragraphs": [
+        "No toda la luz ultravioleta desinfecta. El espectro UV se divide en tres franjas principales según su longitud de onda: UV-A (315–400 nm), UV-B (280–315 nm) y UV-C (100–280 nm). La banda germicida efectiva para inactivar microorganismos en la superficie de las cerdas de un cepillo eléctrico se concentra entre los 260 y los 280 nanómetros, con un pico de absorción máxima del ADN microbiano en torno a los 265 nm.",
+        "Fabricar diodos LED que emitan realmente a 270–275 nm requiere semiconductores de nitruro de aluminio y galio (AlGaN) y encapsulados con ventana de cuarzo, ya que el plástico acrílico o el policarbonato común bloquean la radiación UV-C. Por eso, muchos esterilizadores ultrabaratos sustituyen el costoso chip UV-C por un simple LED azul o violeta de 405–460 nm que cuesta céntimos y solo aporta un efecto estético."
+      ],
+      "table": {
+        "caption": "Comparativa de longitudes de onda en esterilizadores de cepillos",
+        "headers": [
+          "Tipo de emisor",
+          "Longitud de onda",
+          "Color visible",
+          "Efecto germicida en cerdas"
+        ],
+        "rows": [
+          [
+            "LED UV-C real (AlGaN)",
+            "265 – 280 nm",
+            "Muy tenue (casi invisible o violeta pálido)",
+            "Alto (inactiva bacterias y hongos por exposición directa)"
+          ],
+          [
+            "Lámpara de mercurio UV-C",
+            "253,7 nm",
+            "Azul-violáceo suave (tubo de cuarzo)",
+            "Muy alto (habitual en bases de sobremesa con enchufe)"
+          ],
+          [
+            "LED UV-A / Violeta",
+            "365 – 405 nm",
+            "Violeta brillante intenso",
+            "Nulo o mínimo sobre biofilm dental"
+          ],
+          [
+            "LED Azul estándar",
+            "450 – 470 nm",
+            "Azul eléctrico muy luminoso",
+            "Nulo (puramente decorativo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cinco señales prácticas para detectar un esterilizador falso",
+      "level": 2,
+      "paragraphs": [
+        "Sin un espectrómetro de laboratorio o tiras dosimétricas UV-C calibradas, el usuario doméstico puede identificar la mayoría de imitaciones observando detalles constructivos y de seguridad obligatorios en cualquier dispositivo UV-C auténtico.",
+        "Presta atención a cómo se comporta el aparato nada más sacarlo de la caja y qué componentes incorpora en la ventana del emisor:"
+      ],
+      "bullets": [
+        "Ausencia de sensor de apertura: la radiación UV-C real de 275 nm es dañina para la córnea y la piel. Cualquier equipo serio incluye un microinterruptor magnético o mecánico que apaga la luz al instante si abres la tapa. Si puedes mirar el LED encendido directamente con la puerta abierta, desconfía.",
+        "Luz azul cegadora: el UV-C es invisible al ojo humano. Los diodos de 275 nm apenas emiten un resplandor azul-violáceo muy débil como subproducto. Si ilumina todo el baño de azul intenso, es un LED visible de 450 nm.",
+        "Lente de plástico transparente en lugar de cuarzo o chip plano: un LED UV-C auténtico suele venir en un encapsulado metálico cuadrado con ventana plana de vidrio de cuarzo, nunca con la clásica cúpula epoxi de 5 mm.",
+        "Precio sospechosamente bajo en packs múltiples: un chip UV-C real tiene un coste de fabricación muy superior al de un LED azul; dispositivos completos por debajo de 6–8 euros rara vez montan un emisor de 275 nm verdadero.",
+        "Falta de especificación de longitud de onda: si la ficha técnica solo dice 'luz UV' o 'luz desinfectante' sin indicar 254 nm o 260–280 nm, el fabricante evita comprometerse legalmente."
+      ],
+      "callout": {
+        "label": "Prueba casera orientativa con papel o billete",
+        "text": "Aunque no mide exactamente 275 nm, los LED de 365–395 nm hacen brillar intensamente los hilos de seguridad fluorescentes de un billete de euro o la tinta de un rotulador subrayador. La radiación UV-C pura apenas genera fluorescencia visible en comparación con el UV-A, aunque muchos chips combinados emiten algo de cola espectral."
+      }
+    },
+    {
+      "heading": "El error más común: meter el cabezal mojado en una caja cerrada",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando compras un esterilizador UV-C genuino con diodo de 275 nm, su eficacia depende de la línea de visión directa. La luz ultravioleta no penetra en gotas gruesas de agua ni atraviesa restos de pasta dentífrica incrustados en la base de los penachos.",
+        "Además, encerrar un cabezal recién usado y empapado dentro de un estuche hermético crea una cámara húmeda perfecta para la proliferación de mohos y bacterias anaerobias una vez termina el ciclo de 3 minutos. Los modelos mejor diseñados combinan un pequeño ventilador o rendijas de ventilación activa con el ciclo UV-C."
+      ],
+      "bullets": [
+        "Aclara el cabezal bajo el chorro de agua tras el cepillado para eliminar pasta y saliva.",
+        "Sacude vigorosamente el cabezal y seca el exceso de agua con una toalla limpia o papel antes de cerrarlo.",
+        "Si el esterilizador no tiene ventilación ni secador térmico, deja la tapa entreabierta después del ciclo."
+      ]
+    },
+    {
+      "heading": "Seguridad ocular, degradación del plástico y desgaste de cerdas",
+      "level": 2,
+      "paragraphs": [
+        "La radiación UV-C es ionizante a nivel superficial y provoca fotoqueratitis (irritación dolorosa de la córnea) si se observa de forma directa durante varios segundos. Nunca anules el imán de seguridad de la tapa para comprobar si el diodo funciona mientras miras hacia dentro.",
+        "En cuanto al cabezal de tu cepillo eléctrico (Oral-B CrossAction EB50, iO Ultimate Clean o Philips Sonicare W2), la exposición breve de 3 a 5 minutos diarios a 275 nm no deforma las cerdas de nailon ni el PBT en el plazo habitual de 3 meses de vida útil. Sin embargo, los plásticos ABS blancos de carcasas baratas pueden amarillear ligeramente con el paso de los meses."
+      ]
+    },
+    {
+      "heading": "¿Realmente necesitas un esterilizador UV-C en el baño?",
+      "level": 2,
+      "paragraphs": [
+        "Para una persona sana en su domicilio habitual, el secado al aire en posición vertical —lejos del radio de salpicaduras del inodoro— ya reduce drásticamente la carga bacteriana del cabezal entre cepillados, porque la mayoría de microorganismos orales no sobreviven a la desecación.",
+        "El esterilizador UV-C real aporta valor práctico sobre todo en baños compartidos sin ventilación, durante viajes donde el cabezal pasa horas guardado en neceseres cerrados, o en personas inmunodeprimidas que buscan una barrera adicional tras infecciones respiratorias o periodontales activas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De qué color es la luz de un esterilizador UV-C real?",
+      "answer": "La radiación UV-C (260–280 nm) es completamente invisible para el ojo humano. Los diodos y lámparas reales emiten únicamente un resplandor azul-violáceo muy tenue y apagado debido a emisiones residuales cercanas a 400 nm, nunca una luz azul brillante intensa."
+    },
+    {
+      "question": "¿Cuánto tiempo debe durar un ciclo de desinfección UV-C?",
+      "answer": "En esterilizadores portátiles con LED de 275 nm situados a pocos centímetros del cabezal, los ciclos efectivos suelen durar entre 3 y 6 minutos. Ciclos de apenas 10 o 15 segundos en aparatos de batería pequeña suelen ser insuficientes para alcanzar la dosis energética necesaria."
+    },
+    {
+      "question": "¿El UV-C estropea los cabezales Oral-B iO o Philips Sonicare con chip?",
+      "answer": "No daña el chip RFID BrushSync de Sonicare ni el acoplamiento magnético de Oral-B iO, ya que la radiación UV-C no atraviesa el plástico del cuerpo del cabezal ni afecta a la electrónica pasiva interna. Solo actúa en la superficie externa expuesta directamente a la luz."
+    },
+    {
+      "question": "¿Sustituye el esterilizador UV-C al cambio de cabezal cada 3 meses?",
+      "answer": "No. La luz UV-C reduce microorganismos superficiales, pero no repara filamentos abiertos, desgastados o con las puntas redondeadas dañadas por la fricción. Debes seguir cambiando el cabezal cada 90 días o antes si las cerdas se deforman."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-se-calienta-el-cargador-inductivo-cepillo-electrico",
+    "cuanta-electricidad-consume-cargador-cepillo-enchufado-ano",
+    "como-elegir-soporte-pared-cepillo-electrico-sin-taladrar",
+    "mejores-estuches-viaje-cepillo-electrico-oral-b-sonicare"
+  ],
+  "wordCount": 1310,
+  "readTime": "7 min de lectura"
+}

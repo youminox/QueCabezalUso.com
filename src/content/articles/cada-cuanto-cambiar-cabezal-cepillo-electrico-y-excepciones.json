@@ -1,0 +1,165 @@
+{
+  "id": 45,
+  "slug": "cada-cuanto-cambiar-cabezal-cepillo-electrico-y-excepciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Cada Cuánto Cambiar el Cabezal del Cepillo Eléctrico y Excepciones",
+  "metaDescription": "Regla de los 3 meses y 5 casos reales en los que debes tirar el cabezal antes: gripe, faringitis, herpes labial, cerdas dobladas u ortodoncia.",
+  "primaryKeyword": "cada cuanto cambiar cabezal cepillo electrico",
+  "secondaryKeywords": [
+    "cambiar cabezal despues gripe",
+    "vida util recambio cepillo",
+    "cuando renovar cabezal",
+    "senales cabezal gastado"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50",
+    "Philips Sonicare C2 HX9024"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oral-B Clásico/iO y Philips Sonicare Click-On",
+    "compatibleHandles": "Todos los cepillos eléctricos recargables",
+    "chargerCode": "No aplica",
+    "bristleType": "Filamentos indicadores con desgaste cromático"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Pack de Renovación Anual",
+    "title": "Oral-B CrossAction Pack 10 Cabezales con Tecnología CleanMaximiser (EB50)",
+    "subtitle": "Recambios originales con filamentos que cambian de verde a amarillo para avisar exactamente cuando pierden eficacia mecánica.",
+    "features": [
+      "Cubre más de dos años completos de renovaciones trimestrales",
+      "Filamentos CleanMaximiser con indicador visual de desgaste",
+      "Compatible con todos los mangos Oral-B excepto la serie iO"
+    ],
+    "queryES": "Oral-B CrossAction EB50 pack 10 cabezales",
+    "queryUS": "Oral-B CrossAction replacement brush heads 10 pack",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla clínica estándar es cambiar el cabezal del cepillo eléctrico cada 3 meses (unos 90 días o 180 cepillados de dos minutos). Sin embargo, debes sustituirlo antes si has pasado una infección respiratoria o bucal (gripe, faringitis, amigdalitis, herpes labial o candidiasis), si las cerdas se abren hacia los lados antes de tiempo, si llevas ortodoncia fija o si los filamentos indicadores han perdido su color.",
+  "sections": [
+    {
+      "heading": "Por qué los 3 meses no son un truco comercial sino física del nailon",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual sospechar que la recomendación de renovar el recambio cada tres meses busca simplemente vender más paquetes de cabezales. Sin embargo, los ensayos de laboratorio sobre filamentos de nailon Tynex muestran que, tras unos 180 ciclos de 2 minutos sometidos a 8.800–62.000 movimientos por minuto, las puntas redondeadas de las cerdas sufren microfracturas y desgaste por fricción.",
+        "Cuando la punta micro-pulida del filamento se desgasta y se astilla, pierde su capacidad de barrer el biofilm del surco gingival y se vuelve más áspera para la encía. Además, la base de los mechones acumula progresivamente restos orgánicos, calcio salival y biopelícula bacteriana que no se eliminan por completo con el aclarado diario bajo el grifo."
+      ],
+      "bullets": [
+        "Un cabezal nuevo mantiene las puntas redondeadas y los mechones compactos para penetrar entre los dientes.",
+        "Pasados 90 días de uso doble diario, la eficacia de eliminación de placa cae de forma medible incluso si el cabezal parece limpio a simple vista.",
+        "Tanto las cerdas azules Indicator de Sonicare como las verdes CleanMaximiser de Oral-B están calibradas para desteñirse alrededor de las 12 semanas."
+      ]
+    },
+    {
+      "heading": "Las 5 excepciones clínicas para tirar el cabezal antes de los 3 meses",
+      "level": 2,
+      "paragraphs": [
+        "Los 90 días aplican únicamente a un adulto sano con técnica de cepillado suave y sin aparatología metálica en boca. En estas cinco situaciones concretas conviene desechar el cabezal de inmediato, aunque lleve solo dos o tres semanas estrenado."
+      ],
+      "table": {
+        "caption": "Cuándo adelantar el cambio del cabezal eléctrico y motivo clínico",
+        "headers": [
+          "Situación o señal",
+          "Momento exacto de cambio",
+          "Riesgo si no lo cambias"
+        ],
+        "rows": [
+          [
+            "Gripe, faringitis, COVID o anginas",
+            "Al finalizar los síntomas agudos",
+            "Reservorio viral/bacteriano en las cerdas húmedas"
+          ],
+          [
+            "Herpes labial o aftas infecciosas",
+            "Al remitir la lesión activa",
+            "Autoinoculación y reaparición del brote en el labio"
+          ],
+          [
+            "Cerdas abiertas en abanico (< 6 semanas)",
+            "En cuanto pierdan la verticalidad",
+            "Daño en encías por puntas dobladas y nula limpieza"
+          ],
+          [
+            "Ortodoncia fija con brackets (OD17)",
+            "Cada 4 a 6 semanas",
+            "Los arcos y aletas metálicas cortan y deforman el nailon"
+          ],
+          [
+            "Cabezal caído al suelo o tocado por otro",
+            "De inmediato (o desinfección previa)",
+            "Contaminación cruzada de flora oral ajena o ambiental"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué ocurre si tu cabezal se abre antes de cumplir un mes",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que los mechones exteriores de tu Oral-B EB50 o de tu Philips Sonicare C2 se doblan hacia fuera en apenas tres o cuatro semanas, el problema no es la calidad del recambio sino un exceso crónico de fuerza al cepillar.",
+        "Cuando aplastas las cerdas contra el esmalte, no limpias con las puntas redondeadas sino con los laterales del filamento, lo que reduce drásticamente el arrastre de placa e irrita el margen gingival. Si tu cepillo no tiene sensor de presión, prueba a usar temporalmente un cabezal más suave (como el Oral-B Sensitive Clean EB60 o el Sonicare G3 Gum Care) y reduce la fuerza sujetando el mango con la yema de tres dedos."
+      ],
+      "callout": {
+        "label": "Señal de Alarma",
+        "text": "Un cabezal aplastado en abanico después de 20 días es el aviso visual más claro de que estás apretando demasiado. Cambiar solo el cabezal sin corregir la presión acabará provocando retracción de encías."
+      }
+    },
+    {
+      "heading": "Cómo interpretar los sistemas de aviso: CleanMaximiser y BrushSync",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que tengas que apuntar la fecha en el calendario, las dos marcas líderes integran recordatorios automáticos. En Oral-B, los cabezales actuales incorporan filamentos CleanMaximiser que pasan progresivamente de color verde intenso a amarillo pálido conforme pierden rigidez y se desgastan por el uso real.",
+        "Por su parte, Philips Sonicare utiliza dos vías: las cerdas azules Indicator que se blanquean desde la punta hacia la base, y el microchip BrushSync en los cabezales modernos (C2, C3, W2, G3, A3). Cuando usas un mango compatible como el ProtectiveClean 4300 o el DiamondClean 9000, el cepillo registra el tiempo exacto de cepillado y la presión aplicada; al acumular el equivalente a tres meses de desgaste real, enciende un icono ámbar en el mango y emite un pitido breve."
+      ]
+    },
+    {
+      "heading": "Errores al intentar 'esterilizar' cabezales viejos para alargar su vida",
+      "level": 2,
+      "paragraphs": [
+        "Hervir un cabezal eléctrico en agua o meterlo en el lavavajillas para alargar su uso más allá de los tres meses es contraproducente. Las altas temperaturas deforman el nailon Tynex, ablandan los anillos de retención internos y pueden despegar el microchip RFID en los modelos Sonicare o dañar los engranajes internos del cabezal rotatorio Oral-B.",
+        "Para el mantenimiento diario basta con enjuagar el cabezal bajo el chorro de agua fría o tibia con el motor encendido durante dos segundos, sacudir el exceso de humedad y dejarlo secar en vertical al aire libre, lejos de otros cepillos para que las cerdas no se toquen entre sí."
+      ],
+      "bullets": [
+        "Evita guardar el cabezal húmedo dentro de un capuchón plástico cerrado de forma permanente: la humedad estancada multiplica el crecimiento fúngico.",
+        "Si compartes baño, mantén los cabezales separados en un soporte ventilado para evitar contaminación cruzada.",
+        "En hogares con niños pequeños, revisa sus cabezales cada 6 semanas porque suelen morder las cerdas mientras se cepillan."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si solo uso el cepillo eléctrico por la noche puedo cambiar el cabezal cada 6 meses?",
+      "answer": "Aunque la mitad de uso reduce el desgaste mecánico del nailon, las bacterias y la humedad del baño siguen colonizando la base de los mechones con el paso de los meses. Como máximo margen higiénico, no conviene alargar un mismo cabezal más allá de 4 meses."
+    },
+    {
+      "question": "¿Qué hago cuando se enciende la luz de cambio de cabezal en mi Sonicare?",
+      "answer": "Al colocar un cabezal nuevo con chip BrushSync, el mango lo detecta automáticamente y resetea el contador. Si usas un cabezal sin chip o compatible y la luz sigue encendida, consulta el manual de tu modelo para hacer el reset manual manteniendo pulsado el botón correspondiente."
+    },
+    {
+      "question": "¿Por qué los cabezales de ortodoncia duran menos que los normales?",
+      "answer": "Los brackets metálicos, los arcos de acero y las ligaduras actúan como pequeñas cuchillas sobre los filamentos de nailon. Un cabezal estándar o específico como el Oral-B Ortho Care OD17 suele perder su geometría en 4 a 6 semanas de uso diario."
+    },
+    {
+      "question": "¿Sirve sumergir el cabezal en colutorio con alcohol después de una gripe?",
+      "answer": "Puede reducir puntualmente la carga superficial, pero no garantiza la eliminación completa de virus o bacterias alojadas en la base de los mechones ni repara las cerdas ya desgastadas. Tras una infección respiratoria o herpes labial, lo más seguro es estrenar recambio nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-cepillarse-con-cepillo-electrico-rotatorio-vs-sonico",
+    "tecnologia-2d-3d-magnetica-io-y-sonica-diferencias",
+    "como-calcular-gasto-anual-recambios-cepillo-electrico",
+    "por-que-sangran-encias-al-empezar-con-cepillo-electrico"
+  ],
+  "wordCount": 1206,
+  "readTime": "6 min de lectura"
+}

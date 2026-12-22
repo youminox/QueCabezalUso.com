@@ -1,0 +1,164 @@
+{
+  "id": 238,
+  "slug": "por-que-se-calienta-el-cargador-inductivo-cepillo-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "¿Es Normal Que se Caliente el Cargador Inductivo del Cepillo?",
+  "metaDescription": "Diferencia entre tibieza normal por acoplamiento electromagnético (35–42 °C) y sobrecalentamiento peligroso por voltaje incorrecto o base defectuosa.",
+  "primaryKeyword": "se calienta cargador cepillo electrico normal",
+  "secondaryKeywords": [
+    "base carga oral b caliente",
+    "temperatura normal carga inductiva",
+    "seguridad electrica bano",
+    "cargador compatible calienta mucho"
+  ],
+  "amazonBrandsModels": [
+    "Cargador Original Braun 3757"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Carga inductiva sin contactos (Qi / propietaria)",
+    "compatibleHandles": "Braun Oral-B 3757, Philips Sonicare HX6100",
+    "chargerCode": "Type 3757 (220–240 V) / USB 5V",
+    "bristleType": "Rango seguro 35–42 °C en carga"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Repuesto original seguro y sellado",
+    "title": "Cargador Base Original Braun Oral-B Type 3757",
+    "subtitle": "Base inductiva oficial sellada IP67 para baños húmedos, con regulación térmica estable y compatibilidad con mangos Vitality, Pro, Smart y Genius.",
+    "features": [
+      "Sellado hermético resistente a salpicaduras de agua en el lavabo",
+      "Acoplamiento inductivo calibrado para evitar sobrecalentar baterías NiMH y Li-Ion",
+      "Compatible con la mayoría de modelos Oral-B clásicos (no válido para base magnética iO)"
+    ],
+    "queryES": "cargador original Oral B Braun 3757",
+    "queryUS": "Oral B original charger 3757",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, es completamente normal que tanto la base inductiva como la parte inferior del cepillo eléctrico se entibien hasta alcanzar entre 35 °C y 42 °C durante la carga, debido a las pérdidas térmicas del acoplamiento electromagnético sin cables. Sin embargo, si el plástico quema al tacto (>50 °C), huele a resina quemada o se calienta en exceso con el cepillo quitado, debes desenchufarlo de inmediato por fallo interno o incompatibilidad de voltaje.",
+  "sections": [
+    {
+      "heading": "Por qué se genera calor en una base sin contactos metálicos",
+      "level": 2,
+      "paragraphs": [
+        "Los cepillos eléctricos de Oral-B, Philips Sonicare y la mayoría de modelos sónicos prescinden de pines metálicos expuestos en la base para evitar cortocircuitos en un entorno húmedo como el cuarto de baño. En su lugar, utilizan carga inductiva: una bobina de cobre dentro de la base genera un campo magnético alterno que induce una corriente en otra bobina situada en el fondo del mango.",
+        "Este proceso de transferencia inalámbrica tiene una eficiencia energética de entre el 55 % y el 70 %, inferior a la de un cable USB directo. El porcentaje de energía que no llega a la batería se disipa inevitablemente en forma de calor tanto en el núcleo de ferrita del cargador como en el circuito rectificador del cepillo."
+      ],
+      "bullets": [
+        "Baterías NiMH (modelos antiguos como Vitality D12): disipan más calor al final de la carga porque absorben corriente de mantenimiento constante.",
+        "Baterías Li-Ion (Pro 3, Genius, iO, Sonicare): cargan más rápido al principio con algo de tibieza y cortan la corriente al llegar al 100 %.",
+        "El plástico sellado IPX7 actúa como aislante térmico, reteniendo parte de ese calor en la base del mango."
+      ]
+    },
+    {
+      "heading": "Tabla de temperaturas: cuándo es tibieza normal y cuándo hay peligro",
+      "level": 2,
+      "paragraphs": [
+        "La mano humana empieza a percibir un objeto como desagradablemente caliente a partir de los 45 °C y siente dolor térmico hacia los 50 °C. Medir la sensación térmica al tacto ayuda a distinguir el funcionamiento normal de un defecto eléctrico."
+      ],
+      "table": {
+        "caption": "Guía de diagnóstico térmico en cargadores inductivos dentales",
+        "headers": [
+          "Temperatura aproximada",
+          "Sensación al tacto",
+          "Estado",
+          "Qué debes hacer"
+        ],
+        "rows": [
+          [
+            "25 °C – 32 °C",
+            "Apenas templado",
+            "Normal (en reposo o carga finalizada)",
+            "Ninguna acción necesaria"
+          ],
+          [
+            "35 °C – 42 °C",
+            "Tibio, similar a la piel o un cargador de móvil",
+            "Normal durante carga activa",
+            "Dejar completar el ciclo de carga"
+          ],
+          [
+            "45 °C – 50 °C",
+            "Caliente, incómodo tras 5 segundos",
+            "Precaución (posible cargador genérico mal calibrado)",
+            "Revisar ventilación, voltaje y estado de batería"
+          ],
+          [
+            "> 55 °C o con olor",
+            "Quema al tacto / plástico deformado",
+            "Peligro eléctrico",
+            "Desenchufar inmediatamente y sustituir la base"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Causas frecuentes de sobrecalentamiento anormal",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cargador supera esa barrera de tibieza normal, suele deberse a uno de cuatro factores técnicos muy concretos. El primero es utilizar un cargador compatible barato de terceros con bobinas mal blindadas o sin protección térmica NTC, muy habituales en reemplazos genéricos sin certificación CE real.",
+        "El segundo factor es la degradación interna de la batería del propio cepillo: una celda NiMH o de litio con más de 4 años puede desarrollar resistencia interna elevada o cortocircuito parcial, pidiendo corriente continua a la base sin alcanzar nunca la tensión de corte."
+      ],
+      "bullets": [
+        "Diferencia de frecuencia/voltaje al viajar: enchufar una base europea de 220–240 V en EE. UU. (110 V) la deja sin fuerza, pero enchufar una base americana de 110 V en Europa (230 V) sin transformador la quema en minutos.",
+        "Objetos metálicos sobre la base: dejar horquillas, anillos o monedas encima del pivote inductivo genera corrientes parásitas (efecto Foucault) que recalientan el metal y derriten el plástico.",
+        "Alineación defectuosa: colocar un mango iO sobre una base 3757 o viceversa impide el acoplamiento correcto y provoca calentamiento ineficiente."
+      ],
+      "callout": {
+        "label": "Advertencia de Seguridad",
+        "text": "Nunca utilices el cargador si el cable de alimentación está agrietado junto a la base o si notas condensación de agua dentro de la carcasa. Un cargador inductivo defectuoso debe desecharse en un punto limpio."
+      }
+    },
+    {
+      "heading": "Cómo cuidar el cargador para alargar su vida útil y la de la batería",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las bases originales como la Braun 3757 o la Philips HX6100 están diseñadas para permanecer conectadas sin riesgo eléctrico, el calor residual constante acelera el envejecimiento químico de las baterías de iones de litio. Si tu cepillo tiene indicador LED de batería llena, desenchufar la base entre ciclos o cargarlo solo cuando parpadee en rojo reduce el estrés térmico.",
+        "Además, limpia periódicamente el pivote plástico y el hueco inferior del cepillo para eliminar restos de pasta dentífrica y cal. Esa suciedad solidificada separa unos milímetros ambas bobinas, obligando al sistema a trabajar con menor eficiencia y generando más calor del necesario."
+      ]
+    },
+    {
+      "heading": "Diferencias térmicas entre la base clásica 3757 y la base magnética iO",
+      "level": 2,
+      "paragraphs": [
+        "Si vienes de un Oral-B Pro o Vitality antiguo y acabas de pasar a un Oral-B iO 7, 8, 9 o 10, notarás que el cargador magnético rápido (Type 3768) se comporta distinto. Al cargar el cepillo en apenas 3 horas en lugar de 16–22 horas, transfiere mayor potencia en menos tiempo.",
+        "Durante la primera hora de carga rápida es habitual notar una tibieza más marcada en la zona donde el imán sujeta el mango. Una vez completada la carga al 100 %, la electrónica inteligente del iO corta el flujo principal y la base vuelve a temperatura ambiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso dejar el cepillo eléctrico cargando toda la noche?",
+      "answer": "No, los cargadores originales cuentan con aislamiento eléctrico y regulación de corriente para uso continuo nocturno. En modelos modernos con batería de litio, el circuito detiene la carga al llegar al 100 % para evitar sobrecargas."
+    },
+    {
+      "question": "¿Por qué mi cargador compatible de Amazon se calienta más que el original?",
+      "answer": "Muchos cargadores genéricos económicos emplean bobinas con menor sección de cobre y componentes rectificadores de baja eficiencia, disipando más energía en forma de calor. Si supera los 45 °C al tacto, conviene sustituirlo por una base original."
+    },
+    {
+      "question": "¿Se puede mojar la base del cargador inductivo?",
+      "answer": "Las bases originales están selladas contra salpicaduras ocasionales del lavabo (IPX4–IP67 según modelo), pero nunca deben sumergirse en agua ni colocarse dentro de la ducha. Si cae al agua estando enchufada, desconecta el diferencial antes de tocarla."
+    },
+    {
+      "question": "¿Es normal que la base esté tibia incluso sin el cepillo encima?",
+      "answer": "Una base inductiva enchufada consume en reposo alrededor de 1 vatio para mantener el circuito oscilador listo, lo que puede darle una tibieza muy leve (apenas 2–3 °C sobre el ambiente). Si está claramente caliente en vacío, la bobina o el condensador interno están averiados."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-falla-cargador-o-bateria-cepillo-electrico",
+    "llevar-cepillo-electrico-e-irrigador-en-avion-equipaje-mano",
+    "como-limpiar-cal-blanca-y-cerco-marron-cargador-oral-b",
+    "mejores-soportes-organizadores-cabezales-y-esterilizadores-uv"
+  ],
+  "wordCount": 1152,
+  "readTime": "6 min de lectura"
+}

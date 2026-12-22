@@ -1,0 +1,164 @@
+{
+  "id": 166,
+  "slug": "como-funciona-sensor-presion-cepillo-electrico-gramos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Cómo Funciona el Sensor de Presión en Cepillos Eléctricos",
+  "metaDescription": "Cuánta fuerza en gramos (150–250 g) basta para limpiar sin desgastar el cuello dental y diferencias entre sensores mecánicos, vibratorios y ópticos 360°.",
+  "primaryKeyword": "sensor de presion cepillo electrico como funciona",
+  "secondaryKeywords": [
+    "luz roja oral b",
+    "cuanta fuerza cepillar dientes",
+    "sensor presion sonicare",
+    "evitar abrasion dental"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Pro 3 3500",
+    "Oral-B iO 5"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Control de Fuerza (150–250 g)",
+    "compatibleHandles": "Oral-B Pro 3 / iO y Philips Sonicare 4300+",
+    "bristleType": "Filamentos medios/suaves sin flexión excesiva"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Cepillo con Sensor 360°",
+    "title": "Oral-B Pro 3 3500 / Oral-B iO 5 con Sensor de Presión Inteligente",
+    "subtitle": "Modelos con anillo luminoso visible desde cualquier ángulo que reducen la velocidad automáticamente al superar los ~200–250 gramos.",
+    "features": [
+      "Anillo LED 360° (rojo en Pro 3; rojo/verde/blanco en iO) para corregir la fuerza al instante",
+      "Freno automático de pulsaciones para proteger el esmalte cervical y la encía",
+      "Batería de Ion-Litio con autonomía de más de 2 semanas"
+    ],
+    "queryES": "Oral-B Pro 3 3500 sensor presion",
+    "queryUS": "Oral-B Pro 3000 pressure sensor",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sensor de presión en un cepillo eléctrico mide la fuerza con la que apoyas el cabezal sobre el diente y te avisa —con una luz roja, un cambio de vibración o un frenado del motor— cuando superas el umbral seguro de unos 200 a 250 gramos. Con un cepillo eléctrico basta aplicar entre 100 y 150 gramos de presión (el peso aproximado de una naranja pequeña) para que los filamentos barran la placa sin provocar retracción gingival ni abrasión cervical.",
+  "sections": [
+    {
+      "heading": "Por qué cepillar fuerte no limpia más (y daña el cuello del diente)",
+      "level": 2,
+      "paragraphs": [
+        "Quienes pasan de un cepillo manual a uno eléctrico suelen arrastrar el hábito de frotar con energía contra los dientes. Sin embargo, cuando presionas un cabezal eléctrico con demasiada fuerza, ocurren dos efectos contraproducentes: primero, las puntas redondeadas de las cerdas se doblan lateralmente, perdiendo eficacia de barrido; segundo, la fricción repetida desgasta el cemento y la dentina expuesta en la unión con la encía.",
+        "A medio plazo, ese exceso de fuerza combinado con pastas dentífricas de índice RDA elevado produce lesiones cervicales no cariosas (muescas en forma de cuña junto a la encía) y recesión gingival irreversible que deja al descubierto la raíz sensible al frío."
+      ],
+      "bullets": [
+        "Fuerza óptima de trabajo: entre 100 y 150 gramos (apoyo suave guiando el cabezal).",
+        "Umbral de activación habitual del sensor: entre 200 y 250 gramos (unos 2 a 2,5 Newtons).",
+        "Fuerza habitual sin control en cepillado manual agresivo: supera con frecuencia los 400–600 gramos."
+      ]
+    },
+    {
+      "heading": "Tipos de sensores de presión: mecánicos, vibratorios y ópticos 360°",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sensores de presión funcionan igual ni ofrecen la misma precisión. Mientras que los modelos básicos de entrada (como Oral-B Vitality Pro o Philips Sonicare 3100 sin alerta luminosa) carecen de control activo, las gamas medias y altas implementan tres tecnologías principales."
+      ],
+      "table": {
+        "caption": "Comparativa de sistemas de detección de presión por marca y gama",
+        "headers": [
+          "Sistema de sensor",
+          "Cómo detecta la fuerza",
+          "Respuesta al usuario",
+          "Modelos representativos"
+        ],
+        "rows": [
+          [
+            "Mecánico-electrónico clásico (trasero)",
+            "Microinterruptor activado al bascular el eje del cabezal",
+            "Enciende LED rojo trasero y corta las pulsaciones",
+            "Oral-B Pro 1 (solo frena) y Pro 2000 antiguos"
+          ],
+          [
+            "Anillo luminoso 360° + freno motor",
+            "Sensor interno en el eje motriz de mayor sensibilidad",
+            "Ilumina todo el collarín en rojo visible en el espejo y reduce velocidad",
+            "Oral-B Pro 3 3000/3500, Smart y Genius"
+          ],
+          [
+            "Sensor inteligente tricolor (iO)",
+            "Medición continua en el accionamiento magnético lineal",
+            "Blanco (poca fuerza), Verde (óptima 100–200 g), Rojo (exceso >250 g)",
+            "Oral-B iO 3, iO 4, iO 5, iO 6, iO 7, iO 8, iO 9, iO 10"
+          ],
+          [
+            "Sensor piezoeléctrico / háptico sónico",
+            "Mide la caída de amplitud de vibración del vástago metálico",
+            "Cambia el ritmo de vibración (pulsación intermitente) y sonido",
+            "Philips Sonicare ProtectiveClean 4300/5100/6100 y DiamondClean"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El sistema tricolor de Oral-B iO frente a la luz roja clásica",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los cepillos con sensor tradicional solo actúan por límite superior: permanecen apagados hasta que te pasas de fuerza y entonces encienden la luz roja. Esto enseña a no apretar demasiado, pero no confirma si estás aplicando la presión mínima necesaria para que el cabezal trabaje bien.",
+        "La serie Oral-B iO (desde el iO 3 hasta el iO 10) resolvió ese vacío con un indicador de tres estados en el anillo del cuello. Cuando apoyas el cabezal en el rango óptimo, el anillo se ilumina en verde (o en el color elegido si usas iO 6–10); si apenas rozas el diente queda en blanco y si superas el umbral de seguridad cambia a rojo mientras el motor frena automáticamente las microvibraciones."
+      ],
+      "callout": {
+        "label": "Prueba Casera",
+        "text": "Si quieres calibrar tu mano, apoya el cabezal de tu cepillo eléctrico sobre una báscula de cocina digital: la fuerza ideal de cepillado equivale a marcar entre 100 y 150 gramos en la pantalla."
+      }
+    },
+    {
+      "heading": "Cómo funciona el sensor háptico en Philips Sonicare y Oclean",
+      "level": 2,
+      "paragraphs": [
+        "En cepillos sónicos como los Philips Sonicare ProtectiveClean 4300 o DiamondClean 9000, el mecanismo es distinto al de Oral-B porque no hay oscilación rotatoria, sino un vástago metálico que vibra a 31.000 movimientos por minuto. Cuando aprietas demasiado el cabezal contra el esmalte, la resistencia mecánica frena ligeramente esa amplitud de vibración.",
+        "La electrónica interna detecta esa carga extra en el motor magnético y altera de inmediato el patrón de pulsación: notarás un zumbido intermitente distinto en la mano y en los modelos superiores se ilumina el anillo inferior en ámbar o púrpura. Marcas como Oclean (en sus modelos X Pro Elite) también combinan la reducción automática de frecuencia con alertas visuales en la pantalla táctil."
+      ]
+    },
+    {
+      "heading": "Por qué un cabezal desgastado falsea la sensación de presión",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un sensor de presión calibrado a la perfección, usar un cabezal más allá de los 3 meses distorsiona tu técnica. Cuando los filamentos pierden su elasticidad original y se abren hacia los lados, el usuario tiende inconscientemente a apretar más para sentir la misma fricción sobre la placa.",
+        "Además, si el cuello de un cabezal compatible de baja calidad tiene holgura en el eje, parte de la fuerza se disipa antes de activar el interruptor mecánico del mango. Mantener recambios en buen estado y con el ajuste firme es clave para que el sensor responda exactamente cuando debe."
+      ],
+      "bullets": [
+        "Cambia el cabezal cada 3 meses o en cuanto las cerdas exteriores empiecen a abrirse.",
+        "Sujeta el mango con tres dedos como si fuera un bolígrafo, no con el puño cerrado.",
+        "Deja que el motor haga el trabajo deslizando el cabezal diente a diente durante 2 segundos por cara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Oral-B Vitality Pro tiene sensor de presión?",
+      "answer": "No. El Oral-B Vitality Pro (y los antiguos Vitality 100) incorpora temporizador de 2 minutos y modo sensible de menor velocidad, pero carece de luz roja o freno motor por exceso de presión. El modelo más económico de Oral-B con sensor de presión luminoso 360° es el Pro 3 3000/3500."
+    },
+    {
+      "question": "¿Qué significa que el cepillo Oral-B iO no se ponga verde aunque lo apoye?",
+      "answer": "Significa que estás aplicando menos de ~100 gramos de fuerza (la luz permanece blanca) o que estás usando un modo con el anillo configurado en otro color. Cuando ejerces una presión suave y constante dentro de la ventana óptima, el LED cambia a verde y pasa a rojo si aprietas en exceso."
+    },
+    {
+      "question": "¿Se puede estropear el sensor de presión si se cae el cepillo?",
+      "answer": "Un golpe fuerte contra el suelo puede desalinear el resorte interno o el eje magnético del mango. Si tras una caída la luz roja se queda fija aunque el cabezal no toque nada, o no salta nunca al apretar fuerte, es señal de daño mecánico en el conjunto del eje."
+    },
+    {
+      "question": "¿Realmente hace falta sensor de presión si ya uso cabezal suave?",
+      "answer": "Sí ayuda mucho. Aunque un cabezal ultrasuave como el Oral-B EB60 o el Sonicare G2 reduce el riesgo de abrasión, apretar por encima de 250 gramos aplasta los filamentos y sigue dañando las encías finas con el paso de los meses."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-vitality-pro-vs-oral-b-pro-3-3000",
+    "oral-b-io-3-vs-io-5-vs-io-6-diferencias",
+    "oral-b-io-8-vs-oral-b-io-9-diferencias",
+    "philips-sonicare-3100-vs-protectiveclean-4300"
+  ],
+  "wordCount": 1238,
+  "readTime": "6 min de lectura"
+}

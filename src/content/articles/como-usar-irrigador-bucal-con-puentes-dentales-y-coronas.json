@@ -1,0 +1,160 @@
+{
+  "id": 190,
+  "slug": "como-usar-irrigador-bucal-con-puentes-dentales-y-coronas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Cómo Limpiar Debajo de un Puente Dental Fijo con Irrigador",
+  "metaDescription": "Cómo dirigir el chorro con boquilla Plaque Seeker bajo el póntico de un puente fijo para eliminar restos que causan mal aliento e inflamación gingival.",
+  "primaryKeyword": "irrigador bucal para puentes dentales",
+  "secondaryKeywords": [
+    "limpiar debajo puente dental",
+    "higiene coronas fijas irrigador",
+    "superfloss e irrigador",
+    "mal olor puente dental"
+  ],
+  "amazonBrandsModels": [
+    "Waterpik PS-100E Plaque Seeker"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Boquilla Plaque Seeker (PS-100E) con tres penachos de cerdas",
+    "compatibleHandles": "Irrigadores Waterpik de sobremesa (WP-100, WP-660) y portátiles",
+    "chargerCode": "Presión recomendada: 30–60 PSI (nivel medio-bajo a medio)",
+    "bristleType": "Tres mechones suaves integrados en la punta de irrigación"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Boquilla Específica para Puentes",
+    "title": "Boquillas Waterpik PS-100E Plaque Seeker (Pack de Recambio)",
+    "subtitle": "Punta diseñada con tres penachos de filamentos suaves que barren la placa adherida bajo los pónticos y alrededor de coronas mientras el agua arrastra los restos.",
+    "features": [
+      "Tres mechones finos para desorganizar placa bajo puentes fijos",
+      "Compatible con la mayoría de irrigadores Waterpik (WP-660, WP-100, WP-560)",
+      "Anillas de colores para identificar fácilmente cada boquilla"
+    ],
+    "queryES": "waterpik ps 100e plaque seeker boquillas",
+    "queryUS": "waterpik ps 100e plaque seeker tips",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar debajo de un puente dental fijo con irrigador bucal, utiliza una boquilla Plaque Seeker (como la Waterpik PS-100E) o una punta estándar a presión media (30–60 PSI), coloca la boquilla en ángulo de 90 grados respecto al espacio entre el póntico y la encía, y recorre la base tanto por la cara externa (vestibular) como por la interna (lingual o palatina). Esto expulsa los restos fermentables que provocan halitosis y gingivitis sin dañar el cemento de las coronas.",
+  "sections": [
+    {
+      "heading": "Por qué un puente dental fijo acumula mal olor y placa oculta",
+      "level": 2,
+      "paragraphs": [
+        "En un puente dental fijo tradicional, las coronas laterales (pilares) se apoyan sobre dientes tallados o implantes, mientras que la pieza central suspendida (el póntico) descansa suavemente sobre la encía para imitar un diente natural. Ese contacto casi cerrado deja un túnel microscópico donde el cepillo eléctrico convencional no puede entrar.",
+        "Con cada comida, fibras musculares, restos de pan y bacterias anaerobias quedan atrapados bajo la base del póntico. Al descomponerse en un entorno sin oxígeno, generan compuestos sulfurados volátiles responsables del mal aliento localizado, sabor metálico o sangrado al tocar la zona."
+      ],
+      "bullets": [
+        "El hilo dental normal no puede pasar verticalmente entre los dientes unidos de un puente.",
+        "El estancamiento prolongado bajo el póntico inflama la mucosa y puede favorecer caries en el margen de los pilares naturales.",
+        "El agua a presión controlada penetra en espacios irregulares sin necesidad de forzar hilos rígidos."
+      ]
+    },
+    {
+      "heading": "Qué boquilla elegir y a qué presión regular el irrigador",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la boquilla clásica de chorro fino (JT-100E en Waterpik) logra arrastrar restos sueltos de comida, no siempre despega la biopelícula pegajosa adherida a la cara inferior de la porcelana o del circonio. Para ese trabajo resulta mucho más eficaz la boquilla Plaque Seeker (PS-100E), que incorpora tres pequeños penachos de cerdas alrededor del orificio de salida del agua.",
+        "En cuanto a la potencia, evita empezar al máximo (90–100 PSI) directamente sobre la mucosa que sostiene el puente. Trabaja en un rango intermedio (niveles 4 a 6 en un Waterpik WP-660, equivalentes a unos 40–60 PSI), suficiente para atravesar el túnel bajo el póntico sin provocar dolor ni traumatizar la encía."
+      ],
+      "table": {
+        "caption": "Guía de boquillas y presiones para puentes y coronas fijas",
+        "headers": [
+          "Tipo de boquilla",
+          "Código habitual (Waterpik)",
+          "Presión recomendada",
+          "Función principal en puentes"
+        ],
+        "rows": [
+          [
+            "Plaque Seeker",
+            "PS-100E",
+            "40 – 60 PSI (Media)",
+            "Barrido mecánico suave bajo el póntico y márgenes"
+          ],
+          [
+            "Estándar / Clásica",
+            "JT-100E",
+            "45 – 70 PSI (Media)",
+            "Arrastre de restos sólidos de comida entre pilares"
+          ],
+          [
+            "Pik Pocket (Subgingival)",
+            "PP-100E",
+            "10 – 25 PSI (Mínima)",
+            "Lavado muy suave si hay bolsa o inflamación aguda"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Técnica paso a paso para limpiar el póntico y los márgenes de coronas",
+      "level": 2,
+      "paragraphs": [
+        "Coloca agua tibia en el depósito del irrigador para evitar molestias térmicas si alguno de los dientes pilares conserva vitalidad y tiene ligera sensibilidad al frío. Inclínate sobre el lavabo con los labios semicerrados para contener las salpicaduras.",
+        "Sigue siempre un recorrido ordenado desde la zona posterior hacia la anterior para no dejarte ningún margen de corona sin repasar."
+      ],
+      "bullets": [
+        "Paso 1: Apoya la punta de la boquilla suavemente en el borde donde el puente toca la encía, formando un ángulo de 90 grados con la línea gingival.",
+        "Paso 2: Enciende el flujo de agua y desliza la boquilla despacio siguiendo la silueta de la corona pilar, deteniéndote unos 3 segundos justo debajo de cada póntico para que el chorro atraviese hacia el otro lado.",
+        "Paso 3: Repite exactamente el mismo trazado por la cara interna (palatina o lingual), ya que muchos restos quedan encajados en el talón posterior del puente.",
+        "Paso 4: En las coronas individuales, rodea el cuello donde la funda se une a la encía para mantener el surco libre de placa calcificada."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si llevas tiempo sin limpiar debajo de un puente fijo, es normal que la encía sangre ligeramente los primeros 3 o 4 días al pasar el irrigador. Si el sangrado no remite tras una semana de higiene diaria, consulta con tu dentista."
+      }
+    },
+    {
+      "heading": "¿El irrigador sustituye al Superfloss o a los cepillos interdentales?",
+      "level": 2,
+      "paragraphs": [
+        "El irrigador bucal es un aliado extraordinario para puentes fijos porque llega sin esfuerzo a zonas posteriores donde enhebrar un hilo dental resulta incómodo. Sin embargo, cuando el espacio bajo el póntico es muy pegajoso o hay placa densa adherida, combinarlo con hilo esponjoso tipo Superfloss o un cepillo interdental del calibre adecuado ofrece una limpieza mecánica completa.",
+        "La pauta más práctica es usar el irrigador cada noche después del cepillado eléctrico y pasar el Superfloss al menos 2 o 3 veces por semana para comprobar que no queda película adherida en la cara inferior del póntico."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes que comprometen las coronas y la encía",
+      "level": 2,
+      "paragraphs": [
+        "Un miedo común es que el chorro del irrigador pueda descementar una corona o aflojar un puente fijo. Un puente correctamente cementado soporta presiones masticatorias decenas de veces superiores a las de un irrigador doméstico; si una corona se mueve al pasar el agua, es señal de que el cemento ya estaba filtrado o roto previamente.",
+        "Lo que sí debes evitar es introducir a la fuerza una boquilla rígida dentro de la encía, usar la presión máxima en el modo puntual desde el primer día o descuidar la limpieza de la propia boquilla, que debe enjuagarse y secarse tras cada sesión para no acumular moho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede el irrigador bucal despegar una corona o un puente dental?",
+      "answer": "No. Un puente o corona bien cementado resiste fuerzas muy superiores a los 40–70 PSI de un irrigador doméstico. Si una prótesis se suelta durante la irrigación, significa que ya existía una filtración o pérdida de cemento previa que requería revisión dental."
+    },
+    {
+      "question": "¿Es mejor usar agua sola o añadir colutorio en el depósito para limpiar un puente?",
+      "answer": "Para el uso diario basta con agua tibia. Si tu dentista te indica usar enjuague con clorhexidina por inflamación alrededor del puente, puedes añadir una pequeña proporción diluida de forma puntual y aclarar siempre el circuito interno del irrigador pasando agua limpia después."
+    },
+    {
+      "question": "¿Cada cuánto hay que cambiar la boquilla Plaque Seeker PS-100E?",
+      "answer": "Al llevar tres pequeños penachos de cerdas que rozan contra la porcelana y la encía, se recomienda sustituir la boquilla Plaque Seeker cada 3 meses, antes que las boquillas estándar de plástico liso que duran hasta 6 meses."
+    },
+    {
+      "question": "¿Qué hago si el puente toca tan fuerte la encía que no pasa ni el hilo Superfloss?",
+      "answer": "Cuando un póntico presiona demasiado la mucosa (póntico en silla de montar muy ajustado), el irrigador con boquilla estándar o Plaque Seeker en ángulo de 45–90 grados sigue siendo la mejor herramienta para lavar el margen perimetral sin lastimar la encía con hilos rígidos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-desinfectar-boquillas-irrigador-y-guardarlas-sin-moho",
+    "mejores-irrigadores-bucales-sobremesa-portatiles",
+    "mejores-irrigadores-bucales-portatiles-viaje",
+    "mejores-boquillas-recambio-waterpik-jt100-od100-ps100"
+  ],
+  "wordCount": 1188,
+  "readTime": "6 min de lectura"
+}

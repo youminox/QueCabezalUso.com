@@ -1,0 +1,167 @@
+{
+  "id": 212,
+  "slug": "como-evitar-manchas-de-cafe-te-y-vino-sin-danar-el-esmalte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Cómo Evitar Manchas de Café, Té y Vino Sin Abrasar el Esmalte",
+  "metaDescription": "Hábitos sencillos tras beber café (enjuague con agua, no cepillar de inmediato) combinados con cabezales pulidores 3D White/W2 y dentífricos seguros.",
+  "primaryKeyword": "evitar manchas cafe dientes cepillo electrico",
+  "secondaryKeywords": [
+    "quitar manchas cafe dientes seguro",
+    "polifenoles te manchan esmalte",
+    "blanquear dientes sin abrasivos",
+    "cabezal antimanchas"
+  ],
+  "amazonBrandsModels": [
+    "Philips Sonicare W2 HX6064",
+    "Oral-B 3D White EB18"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Cabezales pulidores específicos (3D White EB18 / Sonicare W2 HX6064)",
+    "compatibleHandles": "Oral-B rotatorios clásicos / Philips Sonicare Click-On",
+    "bristleType": "Copa pulidora central o filamentos en diamante de densidad media"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Control de Tinciones",
+    "title": "Philips Sonicare W2 Optimal White (HX6064)",
+    "subtitle": "Cabezal con penacho central de cerdas en diamante de alta densidad diseñado para pulir tinciones superficiales de café y té sin recurrir a pastas muy abrasivas.",
+    "features": [
+      "Cerdas en corte diamante para mayor contacto superficial",
+      "Sincronización BrushSync en mangos Sonicare compatibles",
+      "Seguro para uso diario sobre esmalte sano y carillas"
+    ],
+    "queryES": "Philips Sonicare W2 Optimal White HX6064",
+    "queryUS": "Philips Sonicare W2 Optimal White HX6064",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar manchas de café, té o vino sin desgastar el esmalte, el error principal es cepillarse justo después de beber: la acidez reblandece la superficie dental y el cepillo acelera la abrasión. Enjuaga la boca con agua limpia al terminar la taza, espera 30 minutos antes de cepillar y combina un dentífrico de RDA moderado (<100) con un cabezal pulidor suave o medio usado sin exceso de presión.",
+  "sections": [
+    {
+      "heading": "Por qué el café, el té y el vino manchan tanto (y el papel de la película adquirida)",
+      "level": 2,
+      "paragraphs": [
+        "Las manchas provocadas por bebidas oscuras son tinciones extrínsecas: no nacen dentro del diente, sino que se fijan sobre la película adquirida (una fina capa de proteínas salivales que recubre el esmalte de forma natural) y sobre el biofilm o placa bacteriana que no se ha retirado del todo.",
+        "El café, el té negro o verde y el vino tinto son ricos en cromógenos y polifenoles llamados taninos. Cuando el pH de la bebida es ácido —el café ronda pH 4,8–5,2 y el vino tinto baja hasta pH 3,3–3,7—, se produce una ligera desmineralización temporal de la capa más externa del esmalte, aumentando su microporosidad y facilitando que esos pigmentos se anclen."
+      ],
+      "bullets": [
+        "El té negro suele teñir más rápido que el café porque concentra mayor proporción de taninos reactivos con las proteínas salivales.",
+        "Las zonas con placa calcificada (sarro supragingival) o microfisuras del esmalte retienen el pigmento con mucha más intensidad que una superficie pulida.",
+        "Añadir leche al café o al té reduce ligeramente la capacidad de tinción porque la caseína se une a parte de los polifenoles antes de que toquen el diente."
+      ]
+    },
+    {
+      "heading": "La regla de los 30 minutos: por qué no debes cepillarte justo después",
+      "level": 2,
+      "paragraphs": [
+        "La reacción instintiva tras tomar un espresso o una copa de vino tinto es correr al baño a cepillarse para que no quede pigmento. Sin embargo, esa costumbre provoca más daño que beneficio a medio plazo. Durante los primeros 20 a 30 minutos tras la ingesta ácida, la hidroxiapatita superficial del esmalte está parcialmente reblandecida.",
+        "Si pasas un cepillo eléctrico a 8.800 oscilaciones o 31.000 vibraciones por minuto en ese momento, estás sumando abrasión mecánica a un ataque químico previo. El resultado con los años es un esmalte más delgado que deja transparentar el tono amarillento de la dentina subyacente: justo el efecto contrario al que buscabas."
+      ],
+      "callout": {
+        "label": "Protocolo inmediato tras la taza",
+        "text": "Nada más terminar el café, el té o el vino, haz un buche vigoroso con agua mineral o del grifo durante 15 segundos y trágalo o escúpelo. Esto neutraliza gran parte de la acidez, arrastra cromógenos libres y estimula la saliva sin tocar mecánicamente el esmalte."
+      }
+    },
+    {
+      "heading": "Qué cabezal eléctrico usar para pulir manchas sin rayar el esmalte",
+      "level": 2,
+      "paragraphs": [
+        "Un cepillo eléctrico bien utilizado elimina la película pigmentada antes de que se endurezca, sin necesidad de frotar con fuerza. Existen cabezales diseñados específicamente para mejorar el pulido superficial mediante la geometría y densidad de sus filamentos, evitando depender de pastas altamente abrasivas.",
+        "En Oral-B, el 3D White (EB18) incorpora una copa de elastómero central que retiene la pasta y pule las caras vestibulares, aunque conviene alternarlo si tienes sensibilidad. En Philips Sonicare, el W2 Optimal White (HX6064) agrupa un parche central de cerdas en corte diamante con mayor densidad de puntas por milímetro cuadrado para barrer tinciones superficiales con suavidad sónica."
+      ],
+      "table": {
+        "caption": "Estrategia combinada según perfil dental y frecuencia de consumo",
+        "headers": [
+          "Perfil del usuario",
+          "Cabezal recomendado",
+          "Índice RDA de la pasta",
+          "Frecuencia de uso"
+        ],
+        "rows": [
+          [
+            "Esmalte sano, 2–3 cafés al día",
+            "Philips Sonicare W2 (HX6064) o Oral-B EB18",
+            "Moderado (70–100 RDA)",
+            "Diario (sin apretar el mango)"
+          ],
+          [
+            "Sensibilidad al frío o encías retraídas",
+            "Oral-B Sensitive Clean (EB60) o Sonicare G3",
+            "Bajo (<70 RDA)",
+            "Diario, priorizando enjuague con agua tras beber"
+          ],
+          [
+            "Carillas de porcelana o composite",
+            "Cabezal suave estándar (EB60 / C2 / iO Gentle)",
+            "Bajo (<50–70 RDA)",
+            "Diario (evitar copas de goma abrasivas sobre composite)"
+          ],
+          [
+            "Tinciones antiguas ya fijadas",
+            "Limpieza profesional en clínica + mantenimiento",
+            "Moderado tras profilaxis",
+            "Profilaxis cada 6–12 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El peligro de los dentífricos de carbón activado y el índice RDA",
+      "level": 2,
+      "paragraphs": [
+        "La abrasividad relativa de la dentina (RDA) mide cuánto material retira una pasta dental durante el cepillado. Las pastas convencionales con flúor suelen moverse entre 50 y 90 RDA, un rango seguro para uso diario con cepillo eléctrico. En cambio, muchas pastas «blanqueadoras extremas», polvos de carbón activado o mezclas caseras con bicarbonato y limón superan los 150–200 RDA o combinan acidez con fricción.",
+        "Usar un polvo abrasivo junto con la alta frecuencia de un cepillo eléctrico multiplica el desgaste del esmalte cervical (la zona pegada a la encía), creando muescas sensibles que, paradójicamente, acumulan aún más manchas de café. Si quieres mejorar el tono, busca pastas con sílice hidratada de baja abrasividad, polifosfatos (como pirofosfato o hexametafosfato sódico) o enzimas que dificultan la fijación del pigmento sin lijar el diente."
+      ]
+    },
+    {
+      "heading": "Cinco hábitos diarios que reducen las tinciones a la mitad",
+      "level": 2,
+      "paragraphs": [
+        "La prevención real ocurre entre cepillados. Modificar pequeños gestos cotidianos reduce drásticamente el tiempo de contacto entre los polifenoles de la bebida y tu esmalte sin obligarte a renunciar al café de la mañana.",
+        "Recuerda además que la higiene interdental es clave: las manchas de vino tinto y té se notan primero en los contornos entre dientes, donde el cepillo eléctrico no llega y la placa retenida actúa como una esponja para el colorante."
+      ],
+      "bullets": [
+        "Bebe el café o el té en un tramo corto de 10–15 minutos en lugar de ir dando sorbos durante dos horas seguidas.",
+        "Intercala sorbos de agua sin gas mientras tomas vino tinto para diluir cromógenos y equilibrar el pH salival.",
+        "Utiliza hilo dental, cepillos interdentales o irrigador por la noche para eliminar el biofilm interproximal donde se fija el tinte.",
+        "Evita el tabaco combinado con café: el alquitrán crea una matriz pegajosa que multiplica la fijación de taninos.",
+        "Sustituye el cabezal cada 3 meses; unas cerdas abiertas pierden eficacia limpiadora y dejan película residual lista para teñirse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cabezal Oral-B 3D White EB18 desgasta el esmalte si lo uso todos los días?",
+      "answer": "En un esmalte sano y sin apretar el cepillo, el EB18 no desgasta el esmalte por sí solo. El riesgo aparece si lo combinas con una pasta muy abrasiva (RDA alto) o si aplicas demasiada presión. Si tienes cuellos dentales expuestos o sensibilidad, es mejor alternarlo con un Sensitive Clean EB60."
+    },
+    {
+      "question": "¿Sirve usar pajita para evitar que el café manche los dientes?",
+      "answer": "En café frío o té helado, beber con pajita orientada hacia el tercio medio de la lengua reduce el contacto directo con las caras visibles de incisivos y caninos. Aun así, conviene enjuagarse con agua después para limpiar los restos que quedan en la saliva."
+    },
+    {
+      "question": "¿Un cepillo eléctrico quita las manchas de café que ya llevan meses?",
+      "answer": "Puede atenuar tinciones superficiales recientes adheridas a la película dental, pero cuando el pigmento ya se ha integrado en sarro calcificado o en microporos antiguos, ningún cabezal doméstico lo eliminará por completo. En ese caso hace falta una higiene profesional con ultrasonidos y aeropulidor de eritritol o bicarbonato."
+    },
+    {
+      "question": "¿Es mejor un cabezal sónico o uno rotatorio para evitar manchas?",
+      "answer": "Ambos son eficaces si se usan con buena técnica y sin exceso de presión. Los rotatorios de Oral-B con copa pulidora (EB18) actúan de forma muy localizada diente a diente, mientras que los sónicos como Sonicare W2 (HX6064) cubren mayor superficie con vibración de alta frecuencia y suelen ser algo más gentiles con encías finas."
+    }
+  ],
+  "relatedSlugs": [
+    "cada-cuanto-cambiar-un-cepillo-interdental-y-como-enjuagarlo",
+    "como-quitar-sarro-y-manchas-de-cafe-en-ferula-de-descarga",
+    "por-que-no-debes-usar-tu-cabezal-electrico-para-limpiar-ferulas",
+    "colutorio-con-alcohol-vs-sin-alcohol-y-cuando-usarlo"
+  ],
+  "wordCount": 1315,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,172 @@
+{
+  "id": 94,
+  "slug": "que-cabezal-oral-b-usar-con-retraccion-gingival",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Qué Cabezal Oral-B Usar si Tienes Retracción de Encías",
+  "metaDescription": "Criterios odontológicos para elegir filamentos ultrafinos, modo sensible y técnica sin presión cuando hay cuellos dentales expuestos o recesión gingival.",
+  "primaryKeyword": "cabezal oral b retraccion encias",
+  "secondaryKeywords": [
+    "recesion gingival cepillo electrico",
+    "cuellos dentales expuestos oral b",
+    "sensibilidad cuello diente",
+    "cabezal mas suave oral b"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Sensitive Clean EB60",
+    "Oral-B iO Gentle Care"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oral-B Clásico (EB60) / Oral-B iO magnético (Gentle Care)",
+    "compatibleHandles": "Vitality, Pro, Smart, Genius (EB60) y serie iO (Gentle Care)",
+    "chargerCode": "N/A",
+    "bristleType": "Filamentos ultrafinos de 0,01 mm con punta redondeada"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Cabezal Recomendado para Encías Retraídas",
+    "title": "Oral-B Sensitive Clean (EB60) Pack Original",
+    "subtitle": "El cabezal de referencia de Oral-B para cuellos dentales expuestos: anillo exterior de filamentos ultrafinos suaves y centro delicado.",
+    "features": [
+      "Filamentos ultrafinos de 0,01 mm que limpian el margen sin erosionar la dentina",
+      "Compatible con todos los mangos rotatorios Oral-B (excepto serie iO)",
+      "Reduce el trauma mecánico en zonas con recesión gingival"
+    ],
+    "queryES": "Oral-B Sensitive Clean EB60 Original",
+    "queryUS": "Oral-B Sensitive Gum Care EB60 Brush Heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tienes retracción de encías, debes usar el cabezal Oral-B Sensitive Clean (EB60) en mangos clásicos (Vitality, Pro, Smart, Genius) o el Oral-B iO Gentle Care si utilizas un cepillo de la serie iO. Ambos emplean filamentos ultrafinos que limpian el surco gingival sin desgastar la dentina radicular expuesta, siempre combinados con el modo Sensible y presión por debajo de los 150 gramos.",
+  "sections": [
+    {
+      "heading": "Por qué un cuello dental expuesto exige cambiar de cabezal",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la encía se retrae, deja al descubierto el cemento radicular y la dentina del cuello del diente. A diferencia del esmalte de la corona —el tejido más duro del cuerpo humano—, la dentina es mucho más blanda, porosa y contiene túbulos microscópicos conectados directamente con el nervio dental.",
+        "Si continúas cepillando esa zona con un cabezal de filamentos medios o duros, o con un diseño pensado para pulir manchas, la fricción repetida excava muescas en forma de cuña en la base del diente (lesiones cervicales no cariosas) y dispara la hipersensibilidad al frío. El objetivo clínico con recesión gingival es retirar la placa bacteriana con el mínimo rozamiento posible."
+      ],
+      "bullets": [
+        "Esmalte dental: alta resistencia a la abrasión mecánica.",
+        "Dentina y cemento expuestos: se desgastan hasta 5 veces más rápido ante filamentos rígidos o pastas abrasivas.",
+        "Riesgo adicional: un cepillado agresivo sobre encía fina empeora la pérdida de inserción gingival."
+      ]
+    },
+    {
+      "heading": "Comparativa de cabezales Oral-B ante la recesión gingival",
+      "level": 2,
+      "paragraphs": [
+        "No todos los recambios de Oral-B son seguros cuando ya existe retracción. La tabla siguiente clasifica los modelos oficiales según su idoneidad clínica para cuellos expuestos."
+      ],
+      "table": {
+        "caption": "Idoneidad de cabezales Oral-B para retracción de encías",
+        "headers": [
+          "Cabezal Oral-B",
+          "Sistema compatible",
+          "Tipo de filamento",
+          "Apto para retracción",
+          "Motivo clínico"
+        ],
+        "rows": [
+          [
+            "Sensitive Clean (EB60)",
+            "Clásico (Type 3756/3757/3766/3767)",
+            "Ultrafinos 0,01 mm + centro suave",
+            "Sí (Primera elección)",
+            "Mínima fricción sobre dentina y margen gingival"
+          ],
+          [
+            "iO Gentle Care",
+            "Oral-B iO (Type 3758/3776)",
+            "4.000 filamentos ultrafinos cóncavos",
+            "Sí (Primera elección iO)",
+            "Se adapta al contorno del cuello sin clavarse"
+          ],
+          [
+            "Precision Clean (EB20)",
+            "Clásico",
+            "Estándar medios-suaves",
+            "Con precaución",
+            "Válido solo sin presión excesiva; más firme que EB60"
+          ],
+          [
+            "CrossAction (EB50)",
+            "Clásico",
+            "Angulados a 16° firmeza media",
+            "No recomendado",
+            "El ángulo cruzado aporta rigidez excesiva en cuellos sensibles"
+          ],
+          [
+            "3D White (EB18)",
+            "Clásico",
+            "Copa pulidora de goma + cerdas firmes",
+            "Evitar",
+            "La copa de elastómero aumenta la abrasión sobre la dentina"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo configurar tu cepillo eléctrico para frenar el desgaste",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el cabezal Oral-B Sensitive Clean (EB60) o el iO Gentle Care es solo la mitad de la solución; la otra mitad depende de cómo trabaje el mango. Las oscilaciones por minuto del modo Limpieza Diaria (hasta 8.800 oscilaciones y 40.000 pulsaciones en modelos 3D) pueden resultar excesivas si el usuario aprieta el mango contra la encía.",
+        "Activa siempre el modo 'Sensible' o 'Extra Sensible' si tu cepillo dispone de selector de modos (presente desde Oral-B Pro 3, Smart, Genius y toda la serie iO a partir del iO 4). Si utilizas un Oral-B Vitality básico de un solo modo, extrema la suavidad: limita el contacto a un roce ligero y apoya el cabezal diente a diente sin frotar."
+      ],
+      "callout": {
+        "label": "Alerta del Sensor de Presión",
+        "text": "En modelos con sensor luminoso (Pro 3, Smart, Genius o iO), el LED rojo salta en torno a los 2 Newtons (~200 gramos). Con retracción gingival, intenta mantener una presión aún menor: entre 100 y 150 gramos, dejando que el motor haga todo el trabajo."
+      }
+    },
+    {
+      "heading": "Técnica de cepillado y pasta dental compatible",
+      "level": 2,
+      "paragraphs": [
+        "Con un cepillo eléctrico rotatorio-oscilante nunca debes hacer movimientos de sierra horizontales (de izquierda a derecha) sobre los cuellos dentales. Ese hábito heredado del cepillo manual, sumado a la vibración del motor, acelera el desgaste radicular. Simplemente apoya el cabezal redondo inclinado unos 45 grados hacia la línea de la encía, mantén cada cara del diente de 2 a 3 segundos y desliza suavemente hacia el siguiente diente.",
+        "Presta igual atención al dentífrico. Evita pastas blanqueadoras, con carbón activado o bicarbonato grueso, cuyo índice de abrasividad dentinaria relativa (RDA) suele superar los 100-150 puntos. Busca pastas específicas para sensibilidad dental con RDA bajo (entre 30 y 60) y agentes oclusivos como nitrato potásico, fluoruro de estaño o hidroxiapatita."
+      ],
+      "bullets": [
+        "No te cepilles inmediatamente después de tomar cítricos, café o refrescos ácidos: espera 30 minutos para que la saliva remineralice la superficie.",
+        "Renueva el cabezal EB60 o Gentle Care cada 2,5 o 3 meses; cuando los filamentos ultrafinos se abren, pierden flexibilidad y raspan más.",
+        "Si usas irrigador bucal como complemento, mantenlo en el nivel 1 o 2 y dirige el chorro en ángulo perpendicular al diente, nunca apuntando a presión hacia el fondo de la encía retraída."
+      ],
+      "callout": {
+        "label": "Cuándo Consultar al Periodoncista",
+        "text": "Si observas que la retracción avanza milímetro a milímetro cada pocos meses, sientes movilidad leve o aparece dolor punzante al respirar aire frío, pide una valoración periodontal: en recesiones moderadas o severas puede ser necesario un injerto de encía o un sellado cervical con resina."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cabezal Oral-B Sensitive Clean (EB60) limpia igual de bien la placa que el CrossAction?",
+      "answer": "Sí, siempre que respetes los 2 minutos de cepillado y guíes el cabezal diente por diente. Aunque sus filamentos ultrafinos son más suaves, mantienen una alta densidad que penetra muy bien en el surco gingival sin dañar la encía retraída."
+    },
+    {
+      "question": "¿Puedo usar un cabezal EB60 en un Oral-B iO?",
+      "answer": "No. Los cepillos Oral-B iO tienen un eje magnético más ancho y un sistema de acople exclusivo. Si tienes un Oral-B iO y sufres retracción de encías, debes comprar específicamente el cabezal Oral-B iO Gentle Care."
+    },
+    {
+      "question": "¿El cepillo eléctrico puede hacer que la encía vuelva a crecer?",
+      "answer": "No. Una vez que la encía se ha retraído y se ha perdido tejido o hueso de soporte, ningún cepillo ni pasta hace que vuelva a su posición original. Usar un cabezal ultrasuave sin presión sirve para frenar el avance de la recesión y evitar el desgaste de la raíz."
+    },
+    {
+      "question": "¿Es mejor un cabezal Oral-B iO Ultimate Clean o Gentle Care para encías sensibles?",
+      "answer": "Para encías sensibles o con retracción gingival, el iO Gentle Care es claramente superior. Tiene 4.000 filamentos ultrafinos y una forma cóncava más amable con el cuello dental, mientras que el Ultimate Clean incorpora haces más firmes orientados al arrastre intenso de placa."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-cabezales-oral-b-estandar-no-sirven-en-io",
+    "como-saber-modelo-oral-b-codigo-type-base-mango",
+    "como-limpiar-cabezal-oral-b-io-moho-negro-mal-olor"
+  ],
+  "wordCount": 1105,
+  "readTime": "6 min de lectura"
+}

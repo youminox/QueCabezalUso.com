@@ -1,0 +1,173 @@
+{
+  "id": 54,
+  "slug": "como-saber-si-falla-cargador-o-bateria-cepillo-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Cómo Saber si Falla el Cargador o la Batería de tu Cepillo",
+  "metaDescription": "Pruebas caseras en 2 minutos (calentamiento leve inductivo, luz LED, limpieza de base y prueba cruzada) antes de comprar un cargador de repuesto innecesario.",
+  "primaryKeyword": "como saber si falla cargador o bateria cepillo electrico",
+  "secondaryKeywords": [
+    "probar cargador inductivo sin multimetro",
+    "mi oral b no carga luz",
+    "fallo base carga sonicare",
+    "bateria muerta o cargador roto"
+  ],
+  "amazonBrandsModels": [
+    "Cargador Original Braun 3757",
+    "Cargador Philips HX6100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Inducción electromagnética sellada (sin pines metálicos)",
+    "compatibleHandles": "Oral-B Vitality/Pro (3757), iO (3768), Sonicare (HX6100)",
+    "chargerCode": "Braun 3757 / Philips HX6100",
+    "bristleType": "Diagnóstico eléctrico de mango y base"
+  },
+  "recommendedProduct": {
+    "badge": "🔌 Repuesto Original Verificado",
+    "title": "Cargador Original Braun Oral-B Type 3757",
+    "subtitle": "Base inductiva oficial europea de 220-240V compatible con la mayoría de mangos Oral-B Vitality, Pro, Smart y Genius.",
+    "features": [
+      "Bobina inductiva sellada IPX7 resistente a salpicaduras",
+      "Compatible con mangos Braun Type 3709, 3756, 3766 y 3767",
+      "Enchufe europeo estándar sin riesgo de sobrecalentamiento"
+    ],
+    "queryES": "cargador original braun oral b 3757",
+    "queryUS": "oral b charger 3757 genuine",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si falla el cargador o la batería de tu cepillo eléctrico sin herramientas, coloca el mango sobre la base durante 20 minutos: si la parte inferior del mango y la espiga del cargador se templan ligeramente (32–38 °C), la bobina inductiva funciona y el problema está en la batería agotada del mango. Si todo permanece completamente frío y sin luz LED tras limpiar la cal, el fallo reside en la base o el cable.",
+  "sections": [
+    {
+      "heading": "Por qué los cepillos eléctricos no usan pines metálicos visibles",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los cepillos eléctricos modernos —desde un Oral-B Vitality con base Braun Type 3757 hasta un Philips Sonicare con cargador HX6100 o un Oral-B iO con disco magnético Type 3768— utilizan carga por inducción electromagnética. En lugar de contactos metálicos expuestos que se oxidarían bajo el chorro del grifo, la base alberga una bobina primaria que genera un campo magnético alterno, y la base del mango esconde una bobina secundaria que convierte ese campo en corriente continua para recargar la celda interna.",
+        "Este diseño sellado IPX7 protege al usuario frente a descargas eléctricas en el cuarto de baño, pero complica el diagnóstico visual. Cuando un cepillo deja de encender o no muestra el piloto LED de carga, no puedes simplemente mirar si hay un pin doblado o medir voltaje directo con un polímetro convencional sobre la espiga de plástico."
+      ],
+      "bullets": [
+        "Base inductiva tradicional (Braun 3757 / Philips HX6100): transfiere unos 0,9 a 1,5 W de forma continua; tarda entre 12 y 22 horas en llenar baterías NiMH o Li-Ion.",
+        "Base magnética de carga rápida (Oral-B iO 3768): emplea un acoplamiento inductivo de mayor frecuencia que completa la carga en 3 horas.",
+        "Carga directa USB-C (Oclean, modelos de viaje): incorpora pines protegidos bajo tapa de silicona o puerto sellado; aquí el fallo suele deberse a humedad o cable defectuoso."
+      ]
+    },
+    {
+      "heading": "Prueba 1: el test térmico de los 20 minutos (sin multímetro)",
+      "level": 2,
+      "paragraphs": [
+        "La inducción electromagnética nunca tiene una eficiencia del 100 %: parte de la energía transferida se disipa en forma de calor suave en la interfaz entre la base y el mango. Esta física básica ofrece el método casero más fiable para comprobar si la base sigue viva sin abrir la carcasa sellada.",
+        "Desenchufa la base 10 minutos para que esté a temperatura ambiente, enchúfala en una toma de pared que hayas verificado previamente (con una lámpara o cargador de móvil) y coloca el mango encima. Espera exactamente 20 minutos y toca la unión entre ambos componentes."
+      ],
+      "bullets": [
+        "Base y culote del mango ligeramente tibios (32–38 °C): la bobina primaria y secundaria están acoplando energía. El cargador funciona; el fallo está en la celda de batería interna o en el circuito BMS del mango.",
+        "Base fría como el mármol y mango frío: no hay transferencia de campo magnético. Puede deberse a un cable partido junto al enchufe, a la placa rectificadora quemada en la base o a una bobina secundaria desoldada por caída dentro del mango.",
+        "Base muy caliente (>45 °C) con olor a plástico: cortocircuito en espiras o uso de un cargador de 110V enchufado en red de 220V. Desenchufa de inmediato."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Una batería de Níquel-Metal Hidruro (NiMH) como la de los Oral-B Vitality 100 o Pro 600 antiguos suele perder capacidad tras 500 ciclos (unos 2,5 a 3 años), mientras que una celda de Ion-Litio (Oral-B Pro 3 3500, Smart, iO o Sonicare ProtectiveClean) soporta entre 800 y 1.000 ciclos antes de degradarse."
+      }
+    },
+    {
+      "heading": "Prueba 2: interpretación del LED de carga y síntomas de batería muerta",
+      "level": 2,
+      "paragraphs": [
+        "El comportamiento del indicador luminoso al apoyar el mango en la base aporta pistas definitivas. Un LED que no se enciende al instante no siempre significa cargador roto: cuando una batería de Ion-Litio cae por debajo de su umbral mínimo de seguridad (2,5 V), el circuito de protección entra en modo reposo y necesita entre 15 y 30 minutos de goteo lento antes de reactivar el parpadeo verde o blanco.",
+        "Por el contrario, si el cepillo parpadea normalmente durante horas, pero al retirarlo de la base se apaga a los 10 segundos de cepillado o pierde fuerza de oscilación en cuanto presionas sobre las muelas, el cargador está sano y la batería interna ha perdido su capacidad de retención."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según síntomas de luz LED, temperatura y autonomía",
+        "headers": [
+          "Síntoma observado",
+          "Temperatura tras 20 min",
+          "Causa más probable",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "LED apagado desde el primer segundo",
+            "Base y mango fríos",
+            "Cable partido, enchufe sin corriente o base 3757/HX6100 averiada",
+            "Probar en otro enchufe; si sigue frío, sustituir base"
+          ],
+          [
+            "LED tarda 15-20 min en encender y luego carga",
+            "Tibia (32-36 °C)",
+            "Descarga profunda de batería Li-Ion tras semanas sin uso",
+            "Dejar cargar 24 horas seguidas sin interrupción"
+          ],
+          [
+            "LED verde/blanco fijo pero dura 15 segundos fuera",
+            "Tibia (32-38 °C)",
+            "Batería NiMH o Li-Ion agotada por fin de vida útil",
+            "Reemplazar cepillo o cambiar celda interna si es reparable"
+          ],
+          [
+            "LED rojo parpadeando rápido en la base",
+            "Fría o tibia",
+            "Error de placa por humedad interna o incompatibilidad de base",
+            "Secar 48h en lugar ventilado y verificar modelo Type"
+          ],
+          [
+            "Carga intermitente al mover el mango",
+            "Variable",
+            "Costra de cal/pasta en el hueco o cable interno fisurado",
+            "Limpiar espiga con vinagre blanco o probar base cruzada"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Prueba 3: limpieza de cal y verificación del enchufe de baño",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por muerto un cargador, inspecciona la cavidad inferior del mango y la superficie de la base. La acumulación de pasta dentífrica seca y cal crea un espesor físico de varios milímetros que separa las dos bobinas más allá del rango óptimo de acoplamiento inductivo (que apenas tolera 2–3 mm de distancia efectiva).",
+        "Asimismo, comprueba el enchufe específico del espejo del baño. Muchos muebles de baño integran tomas de afeitado limitadas a baja potencia o conectadas al interruptor de la luz principal: si apagas la luz al salir, el cepillo deja de recibir corriente durante toda la noche."
+      ],
+      "bullets": [
+        "Limpia el hueco inferior del mango y la espiga del cargador con un bastoncillo humedecido en vinagre blanco para disolver restos calcificados.",
+        "Conecta la base directamente a un enchufe de pared estándar en otra habitación durante una noche completa para descartar fallos en la toma del baño.",
+        "Revisa el tramo de cable justo donde entra en la base de plástico: las torsiones repetidas al enrollar el cable suelen partir el conductor de cobre interno."
+      ]
+    },
+    {
+      "heading": "Prueba 4: test cruzado con otro mango o base compatible",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes en casa otro cepillo de la misma familia o conoces a alguien que use Oral-B o Sonicare, la prueba cruzada elimina cualquier margen de error en diez segundos. Todas las bases estándar Braun Type 3757 son intercambiables entre sí para mangos Vitality, Pro, Smart y Genius (no así con la serie iO, que requiere base magnética Type 3768).",
+        "En Philips Sonicare, la base estándar HX6100 funciona con la mayoría de mangos EasyClean, ProtectiveClean y 4100/5100/6100, aunque los modelos DiamondClean de vaso de carga o estuche USB utilizan protocolos inductivos distintos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cargador Oral-B antiguo (3757) con un cepillo Oral-B iO nuevo?",
+      "answer": "No. La serie Oral-B iO (iO 3, iO 4, iO 5, iO 6, iO 7, iO 8, iO 9 y iO 10) elimina el hueco inferior de espiga y utiliza una base plana magnética (Type 3768). El mango iO no encaja físicamente en la espiga de la base 3757 ni acopla su bobina."
+    },
+    {
+      "question": "¿Cuánto dura realmente la batería de un cepillo eléctrico antes de morir?",
+      "answer": "Las baterías NiMH presentes en gamas de entrada (Vitality 100, Pro 500 antiguos) suelen degradarse entre los 2 y 3 años de uso diario. Las baterías de Ion-Litio (Oral-B Pro 3, Smart, iO y Philips Sonicare ProtectiveClean) mantienen buena autonomía durante 4 a 6 años."
+    },
+    {
+      "question": "¿Es malo dejar el cepillo eléctrico siempre enchufado en la base?",
+      "answer": "En modelos antiguos con batería NiMH conviene descargarlo por completo cada 6 meses para evitar pérdida de capacidad. En modelos modernos con Ion-Litio el circuito corta la carga al 100 %, aunque desconectar la base unos días al mes alarga ligeramente la vida de la celda."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-no-enchufar-cargador-oral-b-110v-en-220v",
+    "llevar-cepillo-electrico-e-irrigador-en-avion-equipaje-mano",
+    "como-limpiar-cal-blanca-y-cerco-marron-cargador-oral-b",
+    "mejores-estuches-viaje-cepillo-electrico-oral-b-sonicare"
+  ],
+  "wordCount": 1404,
+  "readTime": "7 min de lectura"
+}

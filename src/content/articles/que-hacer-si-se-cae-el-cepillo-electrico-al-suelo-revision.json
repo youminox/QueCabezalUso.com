@@ -1,0 +1,161 @@
+{
+  "id": 284,
+  "slug": "que-hacer-si-se-cae-el-cepillo-electrico-al-suelo-revision",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Qué Revisar si se te Cae el Cepillo Eléctrico y Vibra Diferente",
+  "metaDescription": "Comprobaciones rápidas del eje descentrado, grietas en el cabezal y estanqueidad tras una caída fuerte sobre suelo de baldosa.",
+  "primaryKeyword": "se me cayo el cepillo electrico y falla",
+  "secondaryKeywords": [
+    "eje doblado cepillo electrico",
+    "golpe cepillo electrico ruido",
+    "cabezal agrietado",
+    "comprobar mango caida"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50",
+    "Philips Sonicare C2 HX9024"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Eje metálico rotatorio (Oral-B) y vástago sónico (Sonicare)",
+    "compatibleHandles": "Mangos Braun Oral-B (Type 3756/3757/3767), iO, Philips Sonicare",
+    "chargerCode": "Base inductiva sellada IPX7",
+    "bristleType": "Descartar cabezal ante cualquier fisura en el cuello plástico"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Recambio de Comprobación Segura",
+    "title": "Cabezal Original Oral-B CrossAction EB50 (Pack 4)",
+    "subtitle": "Si tras una caída el cepillo hace ruido metálico, probar un cabezal original nuevo permite confirmar al instante si el daño está en el plástico del recambio o en el eje del mango.",
+    "features": [
+      "Encaje calibrado de fábrica sin holguras",
+      "Anillo de color identificador para evitar confusiones",
+      "Cerdas CrissCross a 16° para uso diario"
+    ],
+    "queryES": "Oral-B CrossAction EB50 pack original",
+    "queryUS": "Oral-B CrossAction EB50 replacement heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu cepillo eléctrico cae al suelo y vibra distinto o suena más fuerte, retira primero el cabezal y enciende el mango en vacío durante dos segundos. Si el eje metálico gira o vibra recto y silencioso, el golpe solo rompió el engranaje interno del cabezal y basta con sustituirlo. Si el mango traquetea o el eje oscila descentrado, hay un daño mecánico interno o pérdida de estanqueidad.",
+  "sections": [
+    {
+      "heading": "Prueba rápida de 10 segundos: aislar el mango del cabezal",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cepillo eléctrico impacta contra el suelo cerámico del baño, casi siempre cae de cabeza porque el peso de la batería y las bobinas induce un giro en el aire, o bien golpea lateralmente por la zona del cuello. El primer impulso suele ser encenderlo tal cual para ver si funciona, pero hacerlo con un cabezal fracturado puede forzar la transmisión.",
+        "Desmonta el cabezal y observa el vástago metálico desnudo bajo buena luz. Activa el botón de encendido un par de segundos sin apoyar nada sobre el eje. Esta maniobra divide inmediatamente el diagnóstico entre un recambio roto (solución barata) y una avería en el cuerpo del cepillo."
+      ],
+      "bullets": [
+        "Mango silencioso sin cabezal: el mecanismo interno está intacto; el ruido venía del acoplamiento plástico roto dentro del cabezal.",
+        "Chasquido o traqueteo metálico sin cabezal: se ha soltado o descentrado el contrapeso, la leva excéntrica o el tornillo de fijación del transductor (muy común en modelos sónicos).",
+        "Eje doblado a simple vista: si el vástago describe un cono al girar, forzará cualquier cabezal nuevo y transmitirá vibración molesta a los dientes."
+      ]
+    },
+    {
+      "heading": "Daños típicos en Oral-B (oscilante-rotacional) vs Philips Sonicare (sónico)",
+      "level": 2,
+      "paragraphs": [
+        "La arquitectura interna de ambos sistemas reacciona de forma muy distinta ante un golpe seco. En los modelos rotacionales de Braun Oral-B (como Vitality Pro, Pro 3 o Smart, chasis Type 3756/3757), un motor eléctrico mueve un engranaje que transforma la rotación en oscilación alternativa. Un golpe fuerte puede fisurar la corona dentada interior del propio cabezal o doblar ligeramente el pasador metálico superior.",
+        "En los cepillos sónicos de Philips Sonicare u Oclean, el vástago no gira, sino que vibra impulsado por un electroimán y un imán permanente acoplado a un muelle laminar. Una caída sobre baldosa suele aflojar el pequeño tornillo que sujeta el imán al eje o desalinear el entrehierro magnético, provocando un sonido de campanilleo agudo y pérdida brusca de amplitud en las cerdas."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según síntoma tras una caída",
+        "headers": [
+          "Síntoma detectado",
+          "Causa probable",
+          "¿Es seguro seguir usándolo?",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Ruido fuerte solo con el cabezal puesto",
+            "Engranaje interno del cabezal roto o cuello fisurado",
+            "No con ese cabezal",
+            "Desechar cabezal y probar uno nuevo"
+          ],
+          [
+            "Campanilleo metálico en mango sónico",
+            "Tornillo del transductor flojo o imán desalineado",
+            "No recomendado (pierde eficacia)",
+            "Tramitar garantía o revisar fijación si está fuera de garantía"
+          ],
+          [
+            "Grieta fina en la carcasa plástica del mango",
+            "Pérdida de sellado IPX7",
+            "Riesgo de cortocircuito por humedad",
+            "No mojar bajo el grifo; sustituir mango"
+          ],
+          [
+            "El LED parpadea pero el motor no arranca",
+            "Soldadura de batería o placa rota",
+            "No",
+            "Contactar servicio técnico; no abrir baterías de litio dañadas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Inspección del cabezal: microfisuras y riesgo de pellizco",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando el cepillo suena exactamente igual que antes del golpe, conviene revisar el cabezal bajo una lámpara antes de volver a meterlo en la boca. El polipropileno rígido de los cabezales puede sufrir grietas capilares cerca de la base o en el cuello estrecho que une el anillo de cerdas con el tubo.",
+        "Una fisura invisible a primera vista se abre ligeramente con la vibración a 8.800 oscilaciones o 31.000 ciclos sónicos por minuto, pudiendo pellizcar la cara interna de la mejilla o el labio. Además, la saliva y la pasta dental penetran por esa grieta creando un reservorio de bacterias imposible de enjuagar."
+      ],
+      "callout": {
+        "label": "Alerta de Higiene",
+        "text": "Si el cabezal cayó directamente sobre el suelo del baño, aunque no veas grietas ni deformaciones en las cerdas, sustitúyelo si tiene más de un mes de uso o desinféctalo antes de usarlo. Nunca lo hiervas en agua caliente porque deformarías los filamentos de nailon."
+      }
+    },
+    {
+      "heading": "Comprobación de estanqueidad IPX7 y seguridad eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Los cepillos eléctricos modernos están sellados con juntas tóricas de goma en la base y alrededor del cuello metálico para cumplir con la certificación IPX7 (inmersión temporal). Un impacto lateral en la junta superior o en la tapa inferior de carga puede desplazar la goma medio milímetro sin romper el plástico exterior.",
+        "Durante los tres o cuatro días posteriores a la caída, observa si aparece condensación detrás de la ventana de los LEDs de batería o si el anillo de goma superior presenta algún levantamiento. Si entra agua salada o con flúor hasta la batería de iones de litio, el cepillo puede encenderse solo de madrugada o dejar de cargar en la base inductiva."
+      ]
+    },
+    {
+      "heading": "Casos especiales: Oral-B iO con accionamiento magnético",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos de la serie Oral-B iO (desde iO 2 hasta iO 10) utilizan un accionamiento magnético lineal sin fricción mecánica directa en el cabezal. Si un iO se cae al suelo, el anillo luminoso de presión o la pantalla OLED (en iO 6 en adelante) pueden quedar marcados, y el cabezal iO es algo más sensible a descentrarse en su alojamiento de imanes.",
+        "Comprueba que el sensor de presión sigue cambiando de blanco a verde y rojo al presionar suavemente el cabezal con el dedo. Si el cabezal iO vibra con un golpeteo seco contra la carcasa, prueba un recambio nuevo antes de dar por perdido el mango: en muchas ocasiones solo se ha partido una de las pestañas internas de guiado del cabezal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo intentar enderezar con unos alicates el eje metálico doblado?",
+      "answer": "No es recomendable. El eje está acoplado a rodamientos o láminas muy delicadas en el interior del mango; hacer palanca con alicates suele romper el sello de goma impermeable y desajustar aún más el motor o el transductor. Si está ligeramente torcido, el cepillo acabará rompiendo los cabezales nuevos."
+    },
+    {
+      "question": "¿Cubre la garantía de Oral-B o Philips una caída accidental?",
+      "answer": "Las garantías legales de fabricante (2 o 3 años según país) cubren defectos de fabricación, no golpes físicos ni roturas por caída. Sin embargo, si no hay marcas externas de impacto y el fallo es un ruido interno repentino, el servicio técnico oficial suele evaluar el mango en garantía."
+    },
+    {
+      "question": "¿Por qué mi Philips Sonicare hace mucho ruido justo después de caerse?",
+      "answer": "Es el fallo más habitual en cepillos sónicos tras un golpe: el tornillo interno que fija el bloque magnético al vástago metálico se afloja unas décimas de milímetro y el metal golpea contra el soporte plástico a 31.000 ciclos por minuto. Si no está en garantía, existen tutoriales técnicos para reapretarlo, aunque implica abrir el sellado inferior."
+    },
+    {
+      "question": "¿Es peligroso cargar el cepillo si tiene una pequeña grieta en la base?",
+      "answer": "La base inductiva no tiene contactos metálicos expuestos y funciona por campo magnético, por lo que no hay riesgo de descarga directa al tocarla seca. El peligro real es que entre agua dentro del mango durante el cepillado y provoque corrosión o cortocircuito en la batería de litio al recargarse."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-vitality-pro-analisis-opiniones",
+    "oral-b-io-2-analisis-opiniones",
+    "oral-b-io-3-analisis-opiniones",
+    "oral-b-io-4-io-5-analisis-opiniones"
+  ],
+  "wordCount": 1258,
+  "readTime": "6 min de lectura"
+}

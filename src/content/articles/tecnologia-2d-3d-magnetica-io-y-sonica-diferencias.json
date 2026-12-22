@@ -1,0 +1,169 @@
+{
+  "id": 44,
+  "slug": "tecnologia-2d-3d-magnetica-io-y-sonica-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Tecnologías de Cepillado: 2D, 3D, Magnética iO y Sónica Explicadas",
+  "metaDescription": "Qué hace exactamente cada motor (oscilación 2D, pulsación 3D, microvibración magnética iO y barrido hidrodinámico sónico) y qué evidencia existe.",
+  "primaryKeyword": "diferencia cepillo electrico 2d 3d magnetico sonico",
+  "secondaryKeywords": [
+    "que es tecnologia 3d oral b",
+    "como funciona motor magnetico io",
+    "que significa cepillo sonico",
+    "tipos cepillos electricos"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO 3",
+    "Philips Sonicare ProtectiveClean 4300"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oral-B Clásico (3756/3757), Oral-B iO (3768) y Sonicare Click-On",
+    "compatibleHandles": "Vitality (2D), Pro/Smart (3D), iO Series (Magnético) y Sonicare",
+    "chargerCode": "Braun 3757 (2D/3D) / Braun 3768 (iO) / HX6100 (Sónico)",
+    "bristleType": "Oscilación mecánica vs Microvibración lineal"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Salto Tecnológico Equilibrado",
+    "title": "Oral-B iO 3 Cepillo de Dientes Eléctrico con Tecnología Magnética",
+    "subtitle": "Motor magnético lineal silencioso con microvibraciones en las puntas de las cerdas y sensor de presión inteligente tricolor.",
+    "features": [
+      "Combina oscilación rotatoria con microvibraciones magnéticas sin engranajes",
+      "Sensor de presión luminoso (rojo: fuerte, blanco: suave, verde: óptimo)",
+      "Funcionamiento mucho más silencioso que la gama Oral-B Pro 3D tradicional"
+    ],
+    "queryES": "Oral-B iO 3 cepillo electrico",
+    "queryUS": "Oral-B iO Series 3 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tecnología 2D (Oral-B Vitality) solo oscila lateralmente; la 3D (Oral-B Pro y Smart) añade pulsaciones hacia delante y atrás para romper la placa; el sistema magnético iO sustituye los engranajes ruidosos por un motor lineal que transmite microvibraciones directas a las cerdas; y la tecnología sónica (Philips Sonicare, Oclean, Xiaomi) hace vibrar un cabezal alargado a unas 62.000 mov/min creando un barrido hidrodinámico.",
+  "sections": [
+    {
+      "heading": "Por qué no todos los motores limpian igual aunque todos vibren",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar fichas técnicas de cepillos eléctricos es fácil perderse entre cifras de marketing como '48.000 movimientos por minuto' o '62.000 pulsaciones'. Sin embargo, la eficacia clínica y la sensación en boca dependen de la arquitectura mecánica que hay dentro del mango: cómo se genera el movimiento y en qué ejes se desplazan los filamentos.",
+        "Hoy el mercado se divide en cuatro tecnologías bien diferenciadas. Conocer qué hace exactamente cada una te permite saber si estás pagando por una mejora real en silencio, control de encías y desorganización de placa o simplemente por extras de conectividad Bluetooth."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa de las 4 arquitecturas de motor",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume las especificaciones mecánicas, el nivel acústico y los modelos representativos de cada tecnología en el mercado actual."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre motores 2D, 3D, Magnético iO y Sónico",
+        "headers": [
+          "Tecnología",
+          "Movimiento físico",
+          "Frecuencia típica",
+          "Nivel de ruido",
+          "Modelos ejemplo"
+        ],
+        "rows": [
+          [
+            "Oscilación-Rotación 2D",
+            "Giro alterno izquierda-derecha (~45°)",
+            "7.600 osc/min",
+            "Alto (~68–72 dB)",
+            "Oral-B Vitality 100 / Pro"
+          ],
+          [
+            "3D (Oscilación + Pulsación)",
+            "Giro alterno + golpeteo axial frontal",
+            "8.800 osc + 40.000 puls/min",
+            "Alto (~68–74 dB)",
+            "Oral-B Pro 3 3500 / Smart 4"
+          ],
+          [
+            "Magnética Lineal iO",
+            "Oscilación suave + microvibración directa",
+            "Motor sin fricción magnética",
+            "Bajo (~58–62 dB)",
+            "Oral-B iO 3, iO 6, iO 9, iO 10"
+          ],
+          [
+            "Sónica (Transductor)",
+            "Barrido lateral de alta frecuencia",
+            "31.000 ciclos (62.000 mov/min)",
+            "Muy bajo (~52–58 dB)",
+            "Philips Sonicare, Xiaomi T500, Oclean"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tecnología 2D vs 3D en Oral-B: qué aporta realmente la tercera dimensión",
+      "level": 2,
+      "paragraphs": [
+        "La arquitectura 2D es la más básica de Braun Oral-B y sigue presente en la familia de entrada Vitality. Un motor rotativo convencional mueve un sistema de engranajes plásticos que hace oscilar el cabezal redondo hacia un lado y hacia el otro unas 7.600 veces por minuto. Limpia mucho mejor que un cepillo manual mal usado, pero carece de empuje frontal.",
+        "La tecnología 3D, presente en las gamas Pro (Pro 1, Pro 3 3500) y Smart, añade una tercera dimensión de movimiento: mientras el cabezal oscila a unas 8.800 veces por minuto, también pulsa hacia delante y hacia atrás hasta 40.000 o 45.000 veces por minuto. Esa micro-pulsación axial ayuda a fragmentar la placa adherida en zonas interproximales y fisuras antes de que el giro la barra."
+      ],
+      "bullets": [
+        "Ambos sistemas (2D y 3D) comparten exactamente los mismos cabezales clásicos (EB50, EB60, EB20, EB18, EB25).",
+        "La gama 3D suele incluir sensor de presión real que frena las pulsaciones si aprietas de más; la 2D básica no lo incluye.",
+        "Su principal inconveniente frente a iO o Sonicare es el ruido mecánico de los engranajes internos."
+      ]
+    },
+    {
+      "heading": "Motor magnético lineal Oral-B iO: adiós a los engranajes",
+      "level": 2,
+      "paragraphs": [
+        "Con la serie iO, Oral-B rediseñó por completo la transmisión interna. En lugar de un motor eléctrico acoplado a bielas y engranajes ruidosos, utiliza un accionamiento magnético sin fricción que envía la energía directamente a las puntas de las cerdas del cabezal iO (que no es compatible con los mangos antiguos).",
+        "En la práctica clínica, el movimiento del cabezal iO combina una oscilación rotatoria más fluida con microvibraciones constantes. Para el usuario, la diferencia más inmediata es acústica y táctil: desaparece el traqueteo metálico de la gama Pro y se obtiene una sensación de limpieza más suave sobre las encías, acompañada en toda la serie iO de un sensor de presión tricolor (blanco si falta presión, verde si es óptima, rojo si es excesiva)."
+      ],
+      "callout": {
+        "label": "Dato de Compatibilidad",
+        "text": "Los cabezales Oral-B iO (Ultimate Clean / Gentle Care) solo encajan en mangos iO, y los antiguos cabezales 2D/3D (EB50/EB60) no sirven en un mango iO debido al cambio de eje interno."
+      }
+    },
+    {
+      "heading": "Tecnología sónica: amplitud hidrodinámica y frecuencia real",
+      "level": 2,
+      "paragraphs": [
+        "Un cepillo sónico auténtico, como los Philips Sonicare (ProtectiveClean, DiamondClean), los Oclean o los Xiaomi T300/T500/T700, no gira. En su interior aloja un transductor electromagnético que hace oscilar una varilla de acero a 260 Hz (31.000 ciclos completos por minuto, equivalentes a 62.000 movimientos de ida y vuelta).",
+        "A esa frecuencia dentro de la banda audible, las cerdas barren lateralmente en arcos amplios y agitan la mezcla de pasta y saliva generando microburbujas (efecto hidrodinámico) que ayudan a desalojar restos en espacios interdentales y bajo el margen gingival. Sin embargo, para que funcione no basta con tener '31.000 vibraciones' en la caja: los modelos muy baratos con motores excéntricos de móvil vibran mucho en la mano pero apenas mueven la punta de las cerdas (amplitud pobre)."
+      ]
+    },
+    {
+      "heading": "Qué dice la evidencia científica: rotatorio frente a sónico",
+      "level": 2,
+      "paragraphs": [
+        "Las revisiones sistemáticas independientes (como los metaanálisis de la Colaboración Cochrane) muestran que tanto los cepillos oscilante-rotatorios como los sónicos de calidad superan claramente al cepillado manual en reducción de placa y gingivitis a medio y largo plazo.",
+        "En estudios comparativos directos entre gamas altas (Oral-B 3D/iO frente a Philips Sonicare), las diferencias clínicas en reducción de placa suelen ser pequeñas o ligeramente favorables al cabezal redondo en caras linguales y molares posteriores, mientras que muchos pacientes con encías sensibles, retracción gingival o preferencia por un tacto silencioso obtienen mejor adherencia diaria con un cabezal sónico o magnético iO."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cepillo ultrasónico es lo mismo que un cepillo sónico?",
+      "answer": "No. Un cepillo sónico (como Sonicare) vibra a unos 260 Hz dentro del rango audible y limpia por barrido mecánico de las cerdas. Un ultrasónico emite frecuencias superiores a 20.000 Hz (normalmente 1,6 MHz) apenas perceptibles al tacto y suele tener una adopción clínica mucho menor."
+    },
+    {
+      "question": "¿Merece la pena pasar de un Oral-B 3D (Pro 3) a un Oral-B iO?",
+      "answer": "Merece la pena si valoras mucho un funcionamiento silencioso, un tacto más suave en las encías y el indicador LED verde de presión óptima. En capacidad pura de arrastre de placa, un Pro 3 con cabezal EB50 ya ofrece un rendimiento excelente a menor coste de recambios."
+    },
+    {
+      "question": "¿Por qué algunos cepillos baratos dicen tener 40.000 vibraciones y limpian mal?",
+      "answer": "Muchos modelos sin marca usan motores rotativos con contrapeso excéntrico (como el vibrador de un teléfono) en lugar de un transductor magnético lineal. Hacen vibrar el mango entero, pero la amplitud de barrido en las cerdas cae en picado al apoyarlas sobre el diente."
+    }
+  ],
+  "relatedSlugs": [
+    "oral-b-vs-philips-sonicare-rotatorio-vs-sonico",
+    "como-cepillarse-con-cepillo-electrico-rotatorio-vs-sonico",
+    "cada-cuanto-cambiar-cabezal-cepillo-electrico-y-excepciones",
+    "como-calcular-gasto-anual-recambios-cepillo-electrico"
+  ],
+  "wordCount": 1158,
+  "readTime": "6 min de lectura"
+}

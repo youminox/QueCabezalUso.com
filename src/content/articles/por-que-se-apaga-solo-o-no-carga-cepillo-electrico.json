@@ -1,0 +1,166 @@
+{
+  "id": 206,
+  "slug": "por-que-se-apaga-solo-o-no-carga-cepillo-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cepillos-electricos",
+  "title": "Por Qué No Carga o se Apaga Solo tu Cepillo Eléctrico: Solución",
+  "metaDescription": "Checklist de 5 pasos para detectar modo bloqueo de viaje activo, batería agotada por fin de ciclo, fallo del cargador inductivo o filtración de humedad.",
+  "primaryKeyword": "cepillo electrico no carga o se apaga solo",
+  "secondaryKeywords": [
+    "quitar bloqueo viaje oral b",
+    "cepillo electrico parpadea rojo",
+    "no enciende cepillo electrico",
+    "resetear cepillo electrico"
+  ],
+  "amazonBrandsModels": [
+    "Braun Oral-B Cargador 3757",
+    "Cargador Philips HX6100"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Inducción magnética sin contactos expuestos",
+    "compatibleHandles": "Oral-B Pro/iO, Philips Sonicare, Oclean",
+    "chargerCode": "Braun 3757 / Philips HX6100",
+    "bristleType": "Diagnóstico electrónico y batería"
+  },
+  "recommendedProduct": {
+    "badge": "🔌 Repuesto Oficial",
+    "title": "Cargador Inductivo Original Braun Oral-B (Type 3757)",
+    "subtitle": "Base de carga inductiva compatible con la gran mayoría de cepillos recargables Oral-B Vitality, Pro, Smart y Genius (excepto gama iO).",
+    "features": [
+      "Sellado impermeable IPX7 seguro para encimeras húmedas de baño",
+      "Compatible con enchufe europeo estándar de 220–240V",
+      "Sustitución directa sin adaptadores cuando falla la bobina original"
+    ],
+    "queryES": "cargador original oral b 3757",
+    "queryUS": "Oral B charger 3757 replacement",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un cepillo eléctrico no enciende, parpadea en rojo o se apaga a los pocos segundos, en el 80 % de los casos no está averiado: tiene activado el bloqueo de viaje, la batería ha sufrido descarga profunda tras semanas sin uso, o el cargador inductivo (Braun 3757 o Philips HX6100) está cortado. Antes de desecharlo, comprueba el bloqueo de 3 segundos, déjalo 24 horas en la base y verifica la junta superior del eje.",
+  "sections": [
+    {
+      "heading": "Paso 1: Desactivar el bloqueo de viaje (el falso fallo más común)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de cepillos de gama media y alta —como Oral-B Smart, Genius, iO y Philips Sonicare DiamondClean o ProtectiveClean— incorporan un bloqueo electrónico de transporte para evitar que el motor se encienda accidentalmente dentro de la maleta.",
+        "Si pulsas el botón y el LED parpadea brevemente (a menudo en blanco o rojo acompañado de un pitido corto o un icono de candado) pero el cabezal no se mueve, el bloqueo está activo. Mantén pulsado el botón de encendido de forma continua entre 3 y 5 segundos hasta que el mango vibre una vez o el LED cambie de patrón. En modelos Oral-B iO con pantalla OLED, el propio panel muestra el símbolo de candado y confirma el desbloqueo al mantener presionado el botón principal."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "En algunos modelos Oral-B Genius o Smart, colocar el mango encendido sobre la base de carga conectada a la corriente también desactiva automáticamente el modo de bloqueo de viaje."
+      }
+    },
+    {
+      "heading": "Paso 2: Comprobar si la batería está en descarga profunda o fin de ciclo",
+      "level": 2,
+      "paragraphs": [
+        "Si el cepillo lleva meses guardado en un cajón, el voltaje de la celda de litio o NiMH cae por debajo del umbral mínimo de seguridad. Al apoyarlo en la base de carga, es normal que no ilumine ningún LED durante los primeros 15 a 30 minutos mientras el circuito recupera carga lenta.",
+        "Si tras 24 horas completas en el cargador el cepillo funciona con fuerza normal pero se apaga de golpe a los 20 o 30 segundos de cepillado (o el LED rojo de batería baja parpadea en cuanto tocas los dientes con presión), la batería ha alcanzado el final de su vida útil. Las baterías NiMH de gamas económicas como Oral-B Vitality suelen degradarse tras 2 o 3 años (unos 400–500 ciclos), mientras que las de iones de litio de Pro 3, iO o Sonicare duran entre 4 y 6 años."
+      ],
+      "bullets": [
+        "Batería en descarga profunda: no responde al inicio, pero revive tras 2–4 horas continuas en la base.",
+        "Batería agotada por edad: carga rápido al 100 % aparente, pero cae el voltaje en cuanto el motor encuentra resistencia contra el esmalte.",
+        "No intentes abrir mangos sellados ultrasónicamente sin experiencia: perderás la estanqueidad IPX7 y corres riesgo de cortocircuito en la celda de litio."
+      ]
+    },
+    {
+      "heading": "Paso 3: Descartar fallo del cargador inductivo o toma de corriente",
+      "level": 2,
+      "paragraphs": [
+        "Los cepillos eléctricos modernos no tienen clavijas metálicas expuestas sino transferencia inductiva. La bobina emisora está dentro de la base (por ejemplo, Braun Type 3757 para Oral-B clásicos, Type 3768 magnético para Oral-B iO o Philips HX6100 para Sonicare) y la receptora en la base del mango.",
+        "Un golpe en el cable justo a la salida de la base de plástico o una subida de tensión en el baño pueden quemar el fusible térmico interno del cargador sin que se aprecie ningún daño exterior. Además, recuerda que los cargadores no siempre son intercambiables: un Oral-B iO Series 4-9 no carga en una base 3757 de pivote central, y un cargador USB magnético de Oclean tampoco sirve para Xiaomi T500."
+      ],
+      "table": {
+        "caption": "Guía rápida de síntomas y diagnóstico según comportamiento del LED",
+        "headers": [
+          "Síntoma observado",
+          "Causa más probable",
+          "Solución recomendada"
+        ],
+        "rows": [
+          [
+            "Parpadea 2–3 veces al pulsar y no arranca",
+            "Bloqueo de viaje activado",
+            "Mantener pulsado encendido 3–5 segundos o poner en base"
+          ],
+          [
+            "No enciende luz al ponerlo en la base",
+            "Enchufe sin corriente, cargador averiado o descarga profunda",
+            "Probar otro enchufe, esperar 30 min o probar otra base compatible"
+          ],
+          [
+            "Carga normal pero se apaga a los 15 segundos",
+            "Batería degradada incapaz de entregar amperaje",
+            "Sustitución de batería en servicio técnico o renovación del mango"
+          ],
+          [
+            "Arranca solo o cambia de modo sin tocar botones",
+            "Filtración de humedad por junta superior rota",
+            "Secado completo 48 h; si persiste, placa dañada por sulfatación"
+          ],
+          [
+            "Se detiene un instante cada 30 segundos",
+            "Temporizador cuadrante normal (QuadPacer)",
+            "Funcionamiento normal: avisa para cambiar de cuadrante dental"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso 4: Detectar filtración de humedad y falsos contactos internos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cepillo se apaga solo de forma errática, se enciende en mitad de la noche o el botón pierde sensibilidad, revisa con buena luz la junta de goma que rodea el eje metálico superior donde encaja el cabezal. Usar el cepillo bajo el chorro directo de la ducha caliente o dejarlo sumergido en un vaso con agua acaba fatigando ese retén.",
+        "Cuando entra agua con pasta dental en el interior de la carcasa, la placa electrónica sufre corrosión (sulfatación) sobre los microinterruptores. Si notas condensación tras la ventanilla del LED o un sonido de motor ahogado, retira el cabezal y deja el mango en posición horizontal en un lugar seco y ventilado durante 48 horas antes de volver a cargarlo. Nunca uses secador de pelo a máxima temperatura porque derrite el sellado interno."
+      ]
+    },
+    {
+      "heading": "Paso 5: No confundir el temporizador de cuadrantes con una avería",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios que estrenan un cepillo eléctrico creen que el motor falla porque hace una micro-pausa cada 30 segundos y tres pausas seguidas al cumplir los 2 minutos. En realidad se trata del temporizador profesional integrado (QuadPacer en Oral-B y Smartimer/QuadPacer en Philips Sonicare).",
+        "Asimismo, en modelos con sensor de presión activo (Oral-B Pro 3, Smart, iO o Sonicare ProtectiveClean), cuando aprietas demasiado contra las encías el motor reduce automáticamente las revoluciones o pulsaciones para proteger el esmalte. Si notas pérdida repentina de potencia al apoyar el cabezal en los molares y se ilumina el anillo rojo, estás aplicando demasiada fuerza, no ante un fallo mecánico."
+      ],
+      "bullets": [
+        "Pausa breve cada 30 s: aviso para pasar al siguiente cuadrante de la boca.",
+        "Reducción de velocidad con luz roja: sensor de presión protegiendo las encías.",
+        "Apagado automático tras 2 min (en algunos modelos Xiaomi/Oclean): fin del ciclo programado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo se quita el bloqueo de viaje en un cepillo Oral-B o Philips Sonicare?",
+      "answer": "Mantén presionado el botón principal de encendido entre 3 y 5 segundos seguidos hasta que el mango emita una breve vibración o se apague el testigo de bloqueo. Si el modelo tiene dos botones, mantén pulsado el de encendido superior; en muchos casos también se desbloquea colocándolo un segundo sobre el cargador enchufado."
+    },
+    {
+      "question": "¿Puedo usar un cargador Oral-B 3757 antiguo con un cepillo Oral-B iO nuevo?",
+      "answer": "No. La serie Oral-B iO utiliza carga magnética rápida sobre una base plana específica (Type 3768 en iO 4 a iO 9, o base con anillo en iO 2/3), incompatible físicamente y eléctricamente con el pivote central del cargador clásico Braun 3757."
+    },
+    {
+      "question": "¿Es normal que el cepillo tarde varios minutos en encender la luz de carga si estaba totalmente descargado?",
+      "answer": "Sí. Cuando la batería cae por debajo de su voltaje mínimo de operación, el circuito de gestión realiza una precarga de seguridad a baja corriente antes de encender los LED indicadores. Déjalo conectado al menos 30 minutos antes de dar por hecho que el cargador está roto."
+    },
+    {
+      "question": "¿Tiene arreglo un cepillo eléctrico al que le ha entrado agua dentro?",
+      "answer": "Si acaba de ocurrir y aún no se ha sulfatado la placa, dejarlo secar 48 horas en posición horizontal sin cargarlo puede salvarlo temporalmente. Sin embargo, una vez rota la junta superior del eje o corroídos los contactos de la batería, la reparación no suele compensar el coste frente a un mango nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cepillos-electricos-oral-b-guia-gamas",
+    "mejores-cepillos-electricos-philips-sonicare-guia-gamas",
+    "oral-b-vs-philips-sonicare-rotatorio-vs-sonico",
+    "como-cepillarse-con-cepillo-electrico-rotatorio-vs-sonico"
+  ],
+  "wordCount": 1359,
+  "readTime": "7 min de lectura"
+}

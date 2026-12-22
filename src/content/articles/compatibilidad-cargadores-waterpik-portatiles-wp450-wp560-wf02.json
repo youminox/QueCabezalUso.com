@@ -1,0 +1,176 @@
+{
+  "id": 272,
+  "slug": "compatibilidad-cargadores-waterpik-portatiles-wp450-wp560-wf02",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Compatibilidad de Cargadores Waterpik Portátiles (WP-450 vs WP-560)",
+  "metaDescription": "Diferencias entre conector de 2 pines del WP-450, conector magnético de 4 horas del WP-560/580 y funcionamiento a pilas AA del Cordless Express WF-02.",
+  "primaryKeyword": "cargador compatible waterpik portatil",
+  "secondaryKeywords": [
+    "repuesto cargador waterpik wp 450",
+    "cargador magnetico wp 560",
+    "waterpik a pilas wf 02",
+    "perdi cable waterpik"
+  ],
+  "amazonBrandsModels": [
+    "Cable Magnético USB Waterpik WP-560/580"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Cargadores de 2 pines, magnético 4h y pilas AA",
+    "compatibleHandles": "Waterpik WP-450, WP-460, WP-560, WP-580, WF-02",
+    "chargerCode": "Conector 2-Pin (WP-450) / Magnético 5V (WP-560)",
+    "bristleType": "No aplica (irrigadores bucales portátiles)"
+  },
+  "recommendedProduct": {
+    "badge": "🔌 Repuesto Recomendado",
+    "title": "Cable Cargador Magnético USB Compatible Waterpik WP-560 / WP-562 / WP-580",
+    "subtitle": "Cable USB de 5 V con cabezal magnético rápido para recuperar la carga de la serie Cordless Advanced sin riesgo de polaridad invertida.",
+    "features": [
+      "Conector magnético de encaje directo para serie WP-560/580/582",
+      "Alimentación estándar USB-A 5V (apto para adaptadores y powerbanks)",
+      "Longitud de 1,2 metros con funda flexible resistente a salpicaduras"
+    ],
+    "queryES": "cargador magnetico compatible waterpik wp 560",
+    "queryUS": "waterpik wp 560 magnetic charger cord replacement",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cargadores de irrigadores portátiles Waterpik no son intercambiables entre generaciones. El WP-450 utiliza un conector físico de 2 pines planos con transformador de 3V a 4,5V según versión, el WP-560/580 emplea un cable magnético de carga rápida de 4 horas (5V USB o adaptador propio), y el WF-02 Cordless Express funciona exclusivamente con 3 pilas AA sin puerto de carga.",
+  "sections": [
+    {
+      "heading": "Por qué no puedes usar el cargador de un Waterpik en otro modelo portátil",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se extravía el cable de un irrigador portátil Waterpik durante un viaje, el error más frecuente es pedir el primer cargador genérico que aparece en Amazon sin comprobar la familia exacta del mango. A diferencia de los cepillos eléctricos Oral-B de base inductiva casi universal, Waterpik ha utilizado tres arquitecturas eléctricas distintas en sus modelos inalámbricos.",
+        "Mezclar cargadores incompatibles no solo impide que el conector encaje físicamente: en el caso de los modelos con clavija de dos pines o conector redondo coaxial, aplicar un voltaje superior al especificado por la batería interna de NiMH o Li-Ion puede disparar la protección térmica de la placa o degradar las celdas en pocos ciclos."
+      ],
+      "bullets": [
+        "Verifica siempre el código impreso en la base inferior del depósito o mango (ejemplo: WP-450E2, WP-560EU, WF-02).",
+        "Comprueba el voltaje de salida (V) y amperaje (mA) antes de conectar un transformador de terceros.",
+        "Nunca sumerjas la zona de pines metálicos si el tapón de goma del WP-450 no está bien cerrado."
+      ]
+    },
+    {
+      "heading": "Tabla de compatibilidad de cargadores Waterpik portátiles",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume el sistema de alimentación, el tipo de batería interna y el tiempo de carga completo de las principales series portátiles de Waterpik comercializadas en Europa y América."
+      ],
+      "table": {
+        "caption": "Guía técnica de alimentación y cargadores Waterpik portátiles",
+        "headers": [
+          "Serie / Modelo",
+          "Tipo de conector",
+          "Voltaje / Alimentación",
+          "Tiempo de carga",
+          "Batería interna"
+        ],
+        "rows": [
+          [
+            "WP-450 / WP-460 / WP-462 (Cordless Plus)",
+            "Clavija propietaria 2 pines (con tapón de goma)",
+            "Adaptador pared 3V–4,5V DC (según revisión)",
+            "24 horas (carga lenta)",
+            "NiMH recargable"
+          ],
+          [
+            "WP-560 / WP-562 / WP-563 / WP-580 (Cordless Advanced)",
+            "Conector magnético frontal de 2 contactos",
+            "5V DC (adaptador incluido o cable USB 5V)",
+            "4 horas (carga rápida)",
+            "NiMH alta capacidad / Li-Ion según mercado"
+          ],
+          [
+            "WP-360 (Cordless)",
+            "Clavija 2 pines (formato clásico)",
+            "Adaptador pared 3V DC",
+            "24 horas",
+            "NiMH recargable"
+          ],
+          [
+            "WF-02 / WF-03 (Cordless Express / Freedom)",
+            "Sin puerto de carga",
+            "3 pilas alcalinas o recargables AA (4,5V total)",
+            "Inmediato (cambio de pilas)",
+            "Pilas AA reemplazables"
+          ],
+          [
+            "WF-10 (Cordless Select)",
+            "Conector magnético USB (similar a WP-560)",
+            "5V USB estándar",
+            "4 horas",
+            "Recargable integrada"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Precaución Eléctrica",
+        "text": "Si tu WP-450 es antiguo (batería NiMH de 24h) y compras un repuesto USB de 5V sin regulador interno, asegúrate de que el anuncio especifique compatibilidad explícita con WP-450/WP-462 y no solo 5V directos."
+      }
+    },
+    {
+      "heading": "Waterpik WP-450 y WP-460: el conector clásico de 2 pines y sus revisiones",
+      "level": 2,
+      "paragraphs": [
+        "La familia Cordless Plus (WP-450 blanco, WP-460 negro, WP-462 azul) utiliza una toma hembra protegida por un tapón de silicona en la parte frontal o lateral del cuerpo. El cargador original termina en una pieza rectangular redondeada con dos clavijas metálicas paralelas.",
+        "Un detalle técnico importante al buscar repuesto es distinguir entre la versión europea (220–240 V en el enchufe de pared) y la americana (120 V). Muchos cargadores originales antiguos llevaban transformador fijo de 120 V únicamente; si compras hoy un repuesto compatible para viajar, busca cables conversores USB-A con electrónica reductora integrada o adaptadores multivoltaje 100–240 V."
+      ]
+    },
+    {
+      "heading": "Waterpik WP-560 y WP-580: ventajas del sistema magnético de 4 horas",
+      "level": 2,
+      "paragraphs": [
+        "Con la serie Cordless Advanced (WP-560, WP-562, WP-563, WP-580), Waterpik eliminó el incómodo tapón de goma e introdujo dos contactos metálicos sellados en el frontal que atraen magnéticamente el cable de carga. Este diseño soporta inmersión en ducha (IPX7) sin riesgo de que entre humedad en un puerto abierto.",
+        "Además de reducir el tiempo de carga de 24 horas a solo 4 horas, el sistema magnético funciona a 5 V, lo que ha permitido la aparición de cables USB compatibles muy económicos. Si el imán repele el cable al acercarlo, simplemente gíralo 180 grados; la polaridad magnética impide conectarlo al revés."
+      ],
+      "bullets": [
+        "Seca los dos puntos dorados del mango antes de acoplar el imán para evitar electrólisis y sulfatación.",
+        "Usa un cargador de móvil estándar de 5V / 1A o 5V / 2A si utilizas un cable USB compatible.",
+        "Evita cargadores USB-C PD de carga ultrarrápida sin negociación de voltaje si el cable no es USB-A estándar."
+      ]
+    },
+    {
+      "heading": "Waterpik WF-02 Cordless Express: sin cable, pero con un matiz sobre pilas",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el cargador para un Waterpik WF-02 o WF-03 y no encuentras ningún orificio en el cuerpo, no se trata de un defecto de fabricación. Estos modelos prescinden por completo de batería interna soldada y de circuito de carga: funcionan mediante un compartimento estanco inferior que aloja tres pilas tamaño AA.",
+        "Puedes usar pilas alcalinas convencionales de 1,5 V o pilas recargables NiMH AA (1,2 V cada una) cargadas en un cargador externo. Ten en cuenta que con pilas alcalinas nuevas la presión máxima del chorro es ligeramente superior al principio, mientras que con pilas recargables NiMH mantendrás una curva de voltaje más estable durante todo el ciclo de uso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el cargador magnético del WP-560 para el Waterpik WP-450?",
+      "answer": "No. El WP-450 utiliza un puerto físico empotrado de dos pines y carga lenta a bajo voltaje, mientras que el WP-560 usa dos contactos magnéticos planos en la superficie del mango con carga rápida de 4 horas."
+    },
+    {
+      "question": "¿Puedo cargar mi Waterpik WP-560 con el cargador del móvil?",
+      "answer": "Sí, siempre que utilices un cable adaptador USB compatible con el conector magnético del WP-560 y lo conectes a un adaptador de pared USB estándar de 5V (1A o 2A). Nunca conectes cables sin adaptador específico."
+    },
+    {
+      "question": "¿Por qué mi Waterpik WP-450 no carga aunque esté enchufado 24 horas?",
+      "answer": "Si el LED no parpadea o la bomba se detiene tras diez segundos, suele deberse a dos causas: sulfatación en los dos pines del puerto de carga por humedad residual, o agotamiento definitivo de las celdas NiMH internas tras 3–4 años de uso."
+    },
+    {
+      "question": "¿El Waterpik WF-02 incluye cable de carga en la caja?",
+      "answer": "No. El modelo Cordless Express WF-02 funciona exclusivamente con 3 pilas AA incluidas o reemplazables, por lo que no dispone de puerto de carga ni requiere transformador de corriente."
+    }
+  ],
+  "relatedSlugs": [
+    "estuche-viaje-rigido-universal-oral-b-pro-vitality-io-analisis",
+    "como-cambiar-manguera-rota-waterpik-wp100-wp660-paso-a-paso",
+    "soporte-organizador-4-cabezales-oral-b-base-3757-analisis",
+    "esterilizador-uv-c-portatil-usb-cabezales-analisis"
+  ],
+  "wordCount": 1126,
+  "readTime": "6 min de lectura"
+}

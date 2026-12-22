@@ -1,0 +1,160 @@
+{
+  "id": 140,
+  "slug": "irrigador-bucal-para-sarro-duro-lo-quita-realmente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "¿El Irrigador Bucal Quita el Sarro Duro o Solo la Placa Blanda?",
+  "metaDescription": "Aclaramos el mito más extendido: el irrigador elimina placa blanda y restos para evitar que se mineralicen, pero el cálculo dental duro solo sale en clínica.",
+  "primaryKeyword": "el irrigador bucal quita el sarro",
+  "secondaryKeywords": [
+    "quitar sarro en casa irrigador",
+    "placa bacteriana vs sarro",
+    "calculo dental limpieza",
+    "prevenir sarro con irrigador"
+  ],
+  "amazonBrandsModels": [
+    "Waterpik WP-660EU"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Chorro pulsátil 10–100 PSI",
+    "compatibleHandles": "Sobremesa y portátiles (Waterpik / Oral-B)",
+    "chargerCode": "Boquilla estándar JT-100E / OD-100E",
+    "bristleType": "Elimina biofilm blando, no cálculo mineral"
+  },
+  "recommendedProduct": {
+    "badge": "💧 Referencia en prevención",
+    "title": "Waterpik Ultra Professional WP-660EU",
+    "subtitle": "Irrigador de sobremesa con 10 niveles de presión (10–100 PSI) y 1.400 pulsaciones/min para frenar la mineralización de la placa.",
+    "features": [
+      "10 ajustes continuos de presión para encías sensibles o limpieza profunda",
+      "Depósito de 650 ml con más de 90 segundos de autonomía",
+      "Incluye boquillas JT-100E, PS-100E (implantes) y OD-100E (ortodoncia)"
+    ],
+    "queryES": "waterpik wp 660 irrigador bucal",
+    "queryUS": "waterpik wp 660 water flosser",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, un irrigador bucal no puede eliminar el sarro duro (cálculo dental mineralizado) ya adherido al esmalte o bajo la encía. Su chorro de agua pulsátil a 30–100 PSI está diseñado para desorganizar la placa bacteriana blanda y arrastrar restos de comida en espacios interdentales y bolsas periodontales, evitando precisamente que esa placa se calcifique en sarro con el paso de los días. Una vez formado el cálculo sólido, solo un higienista o dentista puede retirarlo con ultrasonidos y curetas.",
+  "sections": [
+    {
+      "heading": "Diferencia física entre placa bacteriana blanda y sarro mineralizado",
+      "level": 2,
+      "paragraphs": [
+        "Para entender el límite real de un irrigador conviene distinguir dos estados de un mismo proceso biológico. La placa dental (biofilm) es una película blanda, pegajosa e incolora formada por bacterias, proteínas salivales y restos microscópicos que se acumula cada día sobre el esmalte y en el surco gingival.",
+        "Cuando esa placa permanece sin alterarse entre 24 y 72 horas, los iones de calcio y fosfato presentes en la saliva precipitan sobre ella y la endurecen. El resultado es el sarro o cálculo dental: una costra porosa de fosfato cálcico cristalizado con una dureza comparable a la de la dentina, unida mecánicamente al diente."
+      ],
+      "bullets": [
+        "Placa bacteriana blanda: textura gelatinosa, invisible o blanco-amarillenta, vulnerable al cepillo, seda dental y chorro de agua pulsátil.",
+        "Sarro supragingival: depósito duro visible sobre todo detrás de los incisivos inferiores y en molares superiores cerca de los conductos salivales.",
+        "Sarro subgingival: cálculo oscuro y muy adherido debajo de la línea de la encía, imposible de alcanzar o desprender con agua a presión doméstica."
+      ]
+    },
+    {
+      "heading": "Por qué subir la presión a 100 PSI no rompe el cálculo dental",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente pensar que poniendo un Waterpik WP-660 al nivel 10 (alrededor de 90–100 PSI y 1.400 pulsaciones por minuto) el chorro terminará arrancando la placa calcificada. En la práctica clínica ocurre justo lo contrario: la fuerza hidráulica necesaria para fracturar cristales de hidroxiapatita y fosfato cálcico destruiría por completo el epitelio de la encía antes de mover un milímetro de sarro.",
+        "Los aparatos de profilaxis en clínica dental emplean puntas metálicas piezoeléctricas que vibran entre 25.000 y 45.000 Hz mediante cavitación, rompiendo el enlace mineral sin cortar el tejido blando. Un irrigador doméstico trabaja a presiones seguras para la mucosa oral y su acción es estrictamente hidrodinámica sobre biopelículas no calcificadas."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad",
+        "text": "Nunca intentes forzar la punta de plástico de una boquilla estándar JT-100E como si fuera una cureta metálica contra un trozo de sarro, ni uses limpiadores ultrasónicos baratos de internet sin formación: puedes rayar el esmalte y provocar recesión gingival irreversible."
+      }
+    },
+    {
+      "heading": "Comparativa de acción: placa blanda frente a sarro consolidado",
+      "level": 2,
+      "paragraphs": [
+        "La tabla siguiente resume qué puede resolver cada herramienta de higiene en casa y cuándo resulta imprescindible acudir a una tartrectomía profesional."
+      ],
+      "table": {
+        "caption": "Eficacia real de las herramientas de higiene sobre placa y sarro",
+        "headers": [
+          "Herramienta",
+          "Acción sobre placa blanda",
+          "Acción sobre sarro duro",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Cepillo eléctrico (Oral-B / Sonicare)",
+            "Alta en caras libres y oclusales",
+            "Nula",
+            "2 veces al día durante 2 minutos"
+          ],
+          [
+            "Irrigador bucal (45–75 PSI)",
+            "Muy alta en interdentales, puentes y ortodoncia",
+            "Nula (solo previene su formación)",
+            "1 vez al día por la noche tras el cepillado"
+          ],
+          [
+            "Hilo o cepillo interdental",
+            "Muy alta en puntos de contacto estrechos",
+            "Nula",
+            "Diario en zonas con contacto dental apretado"
+          ],
+          [
+            "Ultrasonidos en clínica dental",
+            "Completa",
+            "Completa (supra y subgingival)",
+            "Cada 6–12 meses según indicación profesional"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo usar el irrigador para frenar la aparición de nuevo sarro",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no borre el cálculo antiguo, el irrigador es uno de los mejores aliados preventivos tras una limpieza dental en clínica. Si se utiliza cada noche antes o después del cepillado eléctrico, interrumpe el ciclo de maduración de la placa en las zonas donde el cepillo no llega: cara lingual de los incisivos inferiores, márgenes de coronas, implantes y alrededor de brackets.",
+        "La técnica correcta consiste en inclinar el cabezal del irrigador a 90 grados respecto al eje del diente y recorrer la línea de la encía deteniéndose dos segundos en cada espacio interdental. Con una presión media de 50 a 70 PSI (niveles 5 a 7 en un sobremesa estándar) es suficiente para desestructurar el biofilm sin irritar la papila."
+      ],
+      "bullets": [
+        "Usa agua tibia para evitar sensibilidad en cuellos dentales expuestos.",
+        "Empieza por la cara interna de los dientes inferiores, la zona con mayor flujo salival y tendencia al sarro.",
+        "Combina boquilla estándar JT-100E con punta Pik Pocket (PP-100E) a presión mínima solo si tu dentista te indicó irrigar bolsas periodontales."
+      ]
+    },
+    {
+      "heading": "Qué pasa si notas que se desprende algo blanco al irrigar",
+      "level": 2,
+      "paragraphs": [
+        "Algunas personas afirman que el irrigador 'les quitó un trozo de sarro' durante los primeros días de uso. En la gran mayoría de los casos, lo que expulsa el chorro de agua son restos compactados de comida fibrosa, detritos de placa gruesa deshidratada o pequeños fragmentos de cálculo superficial que ya estaban semidesprendidos por inflamación gingival.",
+        "Si ves un fragmento sólido caer de detrás de un diente tras pasar el agua, conviene revisar la zona con un espejo o pedir cita de revisión: a veces indica que una placa de sarro antiguo se ha fracturado parcialmente dejando un borde afilado que acumulará aún más bacterias si no se pule en clínica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El irrigador bucal sustituye a la limpieza dental del dentista?",
+      "answer": "No. El irrigador reduce de forma notable la gingivitis, el sangrado y la formación de nueva placa interdental, pero no sustituye a la tartrectomía periódica en clínica. Sirve precisamente para espaciar y facilitar las limpiezas profesionales manteniendo las encías desinflamadas."
+    },
+    {
+      "question": "¿Sirve añadir vinagre, bicarbonato o colutorio al depósito para disolver el sarro?",
+      "answer": "No debes añadir vinagre ni bicarbonato: los ácidos desmineralizan el esmalte sano y los polvos abrasivos obstruyen la bomba interna del irrigador. Puedes usar agua tibia sola o una pequeña proporción de colutorio sin alcohol aclarando siempre el circuito con agua limpia al terminar."
+    },
+    {
+      "question": "¿Es mejor usar el irrigador antes o después del cepillo eléctrico?",
+      "answer": "Ambos órdenes son válidos, aunque muchos periodoncistas recomiendan irrigar primero para desalojar restos gruesos y permitir que el flúor de la pasta dental penetre mejor durante el cepillado posterior sin ser arrastrado por el chorro de agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-irrigadores-oral-b-oxyjet-waterjet-aquacare",
+    "mejores-irrigadores-panasonic-cecotec-bitvae",
+    "mejores-irrigadores-bucales-sobremesa-deposito-familiar",
+    "mejores-centros-dentales-cepillo-electrico-e-irrigador"
+  ],
+  "wordCount": 1096,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,244 @@
+{
+  "id": 87,
+  "slug": "oral-b-io-4-io-5-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cepillos-electricos",
+  "title": "Oral-B iO 4 y iO 5: Análisis, Diferencias y App Bluetooth",
+  "metaDescription": "Analizamos los modelos intermedios Oral-B iO 4 y iO 5: modos de cepillado, seguimiento por Bluetooth, tiempo de carga con base 3757 y si compensan sobre iO 3.",
+  "primaryKeyword": "oral b io 4 io 5",
+  "secondaryKeywords": [
+    "diferencia io 4 y io 5",
+    "opiniones oral b io 5",
+    "io 4 bluetooth",
+    "cargador oral b io 5"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B iO 5",
+    "Oral-B iO 4",
+    "Oral-B iO 6"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Anclaje magnético Oral-B iO",
+    "compatibleHandles": "Solo cabezales iO (Ultimate Clean / Gentle Care)",
+    "chargerCode": "Base inductiva 3757 (12-16 h)",
+    "bristleType": "Microvibraciones + oscilación-rotación"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Equilibrio Gama Media iO",
+    "title": "Oral-B iO 5 Cepillo Eléctrico con IA 3D y Bluetooth (Base 3757)",
+    "subtitle": "Motor magnético lineal idéntico al de la gama alta, 5 modos de limpieza y seguimiento en tiempo real de 6 zonas en la app Oral-B.",
+    "features": [
+      "Sensor de presión inteligente tricolor (rojo, blanco y verde óptimo)",
+      "5 modos integrados: Limpieza Diaria, Sensible, Extrasensible, Blanqueamiento y Limpieza Intensa",
+      "Compatible con todos los cabezales Oral-B iO (Ultimate Clean, Gentle Care, Radiant White)"
+    ],
+    "queryES": "Oral-B iO 5 cepillo electrico",
+    "queryUS": "Oral-B iO Series 5 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Oral-B iO 4 y el iO 5 comparten exactamente el mismo motor magnético silencioso, la batería de 12-14 días y la base de carga inductiva lenta Type 3757 que el iO 3, pero añaden conectividad Bluetooth. La diferencia práctica entre ambos está en el número de modos (4 en el iO 4 frente a 5 en el iO 5) y en el seguimiento de cepillado por IA: el iO 5 monitoriza 6 zonas bucales en tiempo real en la app, mientras que el iO 4 solo registra tiempo y presión.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama media Oral-B iO frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Modos / Pantalla",
+      "App y Seguimiento",
+      "Cargador / Tiempo",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Oral-B iO 5",
+        "5 modos / LED iconos",
+        "Bluetooth + IA 6 zonas",
+        "Base 3757 (12–16 h)",
+        "Quien busca IA sin pagar pantalla OLED"
+      ],
+      [
+        "Oral-B iO 4",
+        "4 modos / Sin pantalla",
+        "Bluetooth básico (sin mapa)",
+        "Base 3757 (12–16 h)",
+        "Usuario que solo quiere app básica y modo extrasensible"
+      ],
+      [
+        "Oral-B iO 3",
+        "3 modos / Sin pantalla",
+        "Sin Bluetooth",
+        "Base 3757 (12–16 h)",
+        "Mejor relación calidad-precio sin móvil en el baño"
+      ],
+      [
+        "Oral-B iO 6",
+        "5 modos / Pantalla OLED",
+        "Bluetooth + IA 6 zonas",
+        "Base 3757 (12–16 h)",
+        "Quien prefiere ver batería y temporizador en el mango"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oral-B iO 5 (Type 3758 / Serie Media con IA)",
+      "badge": "Mejor Gama Media iO",
+      "bestFor": "Usuarios que quieren control de zonas en la app sin subir al precio del iO 6",
+      "compatibility": "Cabezales Oral-B iO únicamente; base de carga estándar Type 3757",
+      "priceRange": "95–135 € / 99–130 $",
+      "keySpecs": [
+        "Motor magnético lineal sin escobillas (oscilación + microvibraciones)",
+        "5 modos: Diario, Intenso, Sensible, Extrasensible y Blanqueamiento",
+        "Anillo LED tricolor de presión y seguimiento IA de 6 zonas vía Bluetooth",
+        "Autonomía real de ~12 a 14 días (carga completa en 12–16 h)"
+      ],
+      "pros": [
+        "Misma eficacia de limpieza mecánica que los iO 8 y iO 9",
+        "Incluye modo Extrasensible y guía de 6 zonas en pantalla del móvil",
+        "Indicadores luminosos frontales de modo seleccionado sin encender la app"
+      ],
+      "cons": [
+        "Mantiene el cargador lento Type 3757 de hasta 16 horas",
+        "No muestra el porcentaje exacto de batería en el mango (solo LED rojo al bajar del 15 %)"
+      ],
+      "analysis": "El Oral-B iO 5 ocupa el punto dulce para quien valora la tecnología magnética de Oral-B pero quiere corregir hábitos de cepillado con el teléfono. A diferencia del iO 3 y del iO 4, el iO 5 incorpora sensores de movimiento capaces de identificar en cuál de las 6 zonas de la boca estás cepillando (arcada superior e inferior dividida en izquierda, centro y derecha) y mostrarlo en tiempo real en la aplicación Oral-B. En el uso diario, la sensación en boca es idéntica a la de un iO 9: las microvibraciones hacen que el cabezal se deslice por el margen gingival sin el golpeteo seco de los antiguos Oral-B Pro. Su punto débil es compartido con toda la gama media: sigue usando la base inductiva clásica Type 3757 con tetón plástico, que tarda toda la noche en completar la carga y acumula algo de cal si no se seca tras su uso.",
+      "queryES": "Oral-B iO 5 cepillo electrico",
+      "queryUS": "Oral-B iO Series 5 electric toothbrush"
+    },
+    {
+      "name": "Oral-B iO 4 (Serie Intermedia Bluetooth)",
+      "badge": "Alternativa Económica con App",
+      "bestFor": "Quienes desean 4 modos (incluido Extrasensible) y registro básico en la app",
+      "compatibility": "Cabezales Oral-B iO; base inductiva Type 3757",
+      "priceRange": "80–115 € / 85–110 $",
+      "keySpecs": [
+        "4 modos: Limpieza Diaria, Blanqueamiento, Sensible y Extrasensible",
+        "Conectividad Bluetooth para historial de duración y presión",
+        "Sensor de presión inteligente verde/rojo/blanco",
+        "Batería de iones de litio con carga estándar 3757"
+      ],
+      "pros": [
+        "Añade modo Extrasensible respecto al iO 3, útil en encías retraídas",
+        "Suele encontrarse en ofertas agresivas por debajo de 90 €",
+        "Estuche de viaje básico incluido en la mayoría de packs"
+      ],
+      "cons": [
+        "El Bluetooth no tiene reconocimiento posicional de zonas (solo cronómetro y avisos de presión)",
+        "Sin iconos iluminados de modo en el mango; hay que memorizar el orden o mirar la app"
+      ],
+      "analysis": "El Oral-B iO 4 es un escalón intermedio algo peculiar dentro del catálogo. Técnicamente añade el cuarto modo de limpieza (Extrasensible) y un módulo Bluetooth respecto al iO 3, pero carece del acelerómetro avanzado del iO 5 para mapear la boca en 3D. En la práctica, si abres la app de Oral-B mientras te cepillas con un iO 4, verás un temporizador circular de 2 minutos y alertas si aprietas demasiado, pero no sabrás si te dejaste los molares inferiores sin repasar. Por ello, solo compensa comprarlo cuando su precio en oferta es prácticamente igual al del iO 3 (diferencia inferior a 10 €) o si necesitas específicamente el modo Extrasensible para sensibilidad dental aguda y no te interesa la guía por zonas.",
+      "queryES": "Oral-B iO 4 cepillo electrico",
+      "queryUS": "Oral-B iO Series 4 electric toothbrush"
+    },
+    {
+      "name": "Oral-B iO 6 (Con Pantalla Interactiva OLED)",
+      "badge": "Salto con Pantalla en el Mango",
+      "bestFor": "Usuarios que no quieren usar el móvil en el baño pero exigen ver batería y modo",
+      "compatibility": "Cabezales Oral-B iO; base inductiva Type 3757",
+      "priceRange": "120–160 € / 129–159 $",
+      "keySpecs": [
+        "Pantalla interactiva monocroma OLED integrada en el mango",
+        "5 modos de cepillado + temporizador visual en pantalla",
+        "IA de seguimiento de 6 zonas por Bluetooth",
+        "Porcentaje exacto de batería y recordatorio de cambio de cabezal"
+      ],
+      "pros": [
+        "Muestra el porcentaje de batería restante y la cara sonriente tras 2 minutos",
+        "Permite elegir modo leyendo el texto sin usar el smartphone",
+        "A menudo cuesta solo 20–25 € más que el iO 5 en promociones"
+      ],
+      "cons": [
+        "Mantiene la carga lenta de 12–16 h (Type 3757)",
+        "La pantalla consume algo más de batería (unos 10–12 días de autonomía real)"
+      ],
+      "analysis": "Si dudas entre el iO 5 y el iO 6, la diferencia real no está en el motor ni en la limpieza, sino en la autonomía visual en el lavabo. El iO 6 sustituye los pequeños iconos del iO 5 por una pantalla OLED en blanco y negro que indica el porcentaje exacto de carga, el nombre completo del modo, el cronómetro en vivo y un aviso cuando toca cambiar el cabezal iO. Si sueles viajar unos días sin el cargador, saber si te queda un 25 % o un 5 % de batería evita quedarte tirado a mitad de un cepillado. Cuando la diferencia de precio respecto al iO 5 es pequeña, el iO 6 resulta más cómodo en el día a día.",
+      "queryES": "Oral-B iO 6 cepillo electrico",
+      "queryUS": "Oral-B iO Series 6 electric toothbrush"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué cambia realmente entre Oral-B iO 3, iO 4 y iO 5",
+      "level": 2,
+      "paragraphs": [
+        "Una confusión habitual al comparar la serie iO es pensar que al subir de número el cepillo limpia con más potencia. No es así: desde el iO 3 hasta el iO 10, toda la línea monta el mismo accionamiento magnético lineal sin fricción mecánica. Las cerdas realizan exactamente la misma combinación de oscilación-rotación y microvibraciones en las encías.",
+        "Lo que pagas al subir del iO 3 al iO 4 o al iO 5 es software, sensores y modos de intensidad:"
+      ],
+      "bullets": [
+        "iO 3 frente a iO 4: el iO 4 añade conectividad Bluetooth básica y el modo Extrasensible (muy útil para pacientes con recesión gingival o tras limpiezas periodontales).",
+        "iO 4 frente a iO 5: el iO 5 suma un quinto modo (Limpieza Intensa), LEDs frontales con iconos para saber qué modo está activo sin abrir la app y, sobre todo, el reconocimiento de 6 zonas bucales mediante IA en el smartphone.",
+        "Lo que NO cambia en ninguno de los tres: la ausencia de pantalla OLED, la batería sellada interna y la base de carga lenta Type 3757 de 12 a 16 horas."
+      ]
+    },
+    {
+      "heading": "El sensor de presión tricolor: cómo funciona en iO 4 y iO 5",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que los antiguos Oral-B Pro (como el Pro 3 3500) solo encienden una luz roja cuando aprietas demasiado, toda la serie iO incorpora un anillo LED de 360 grados con tres estados. Luz blanca significa que estás apoyando el cepillo demasiado suave (sin contacto suficiente para barrer la placa); luz verde indica el rango óptimo de presión; y luz roja avisa de exceso de fuerza y reduce automáticamente la velocidad del motor.",
+        "En pruebas reales, el umbral verde se activa con una presión suave de unos 0,8 a 2,5 Newtons. Aprender a mantener el anillo en verde durante los dos minutos es la mejora más tangible de estos modelos frente a cualquier cepillo eléctrico económico."
+      ],
+      "callout": {
+        "label": "Dato técnico de carga",
+        "text": "Tanto el iO 4 como el iO 5 usan la base inductiva clásica Oral-B Type 3757 (clavija redonda con tetón central). NO son compatibles con el cargador magnético plano Type 3768 de los iO 7, iO 8 y iO 9."
+      }
+    },
+    {
+      "heading": "Coste real de los recambios iO a 3 años",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte por un iO 4 o un iO 5 frente a un Oral-B Pro 3 o un Philips Sonicare, conviene calcular el gasto en cabezales. Los cabezales iO (Ultimate Clean, Gentle Care y Radiant White) integran un sistema magnético interno y un canal de microvibraciones específico, por lo que no sirven los recambios EB50 o EB60 tradicionales.",
+        "Sustituyendo el cabezal cada 3 meses (4 recambios al año, o 12 en tres años), un usuario que compre packs oficiales de 4 o 6 unidades en oferta gasta entre 28 y 40 € al año en recambios (unos 90–120 € en tres años), aproximadamente el doble que manteniendo un Oral-B Pro clásico con cabezales EB50."
+      ]
+    },
+    {
+      "heading": "Cuándo NO compensa comprar el iO 4 o iO 5",
+      "level": 2,
+      "paragraphs": [
+        "Si nunca entras al cuarto de baño con el móvil ni tienes intención de mirar un mapa de tu boca en la aplicación Oral-B, pagar el sobreprecio del iO 4 o el iO 5 sobre el iO 3 tiene poco sentido, salvo que necesites el modo Extrasensible del iO 4/iO 5.",
+        "Del mismo modo, si viajas con frecuencia y te desespera esperar 14 horas para recargar el cepillo, te conviene saltar directamente al iO 7 u iO 8 con base magnética rápida de 3 horas, o valorar un cepillo sónico con carga USB-C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: qué revisar antes de comprar un Oral-B iO 4 o iO 5",
+    "paragraphs": [
+      "Lo primero que debes comprobar en la ficha del producto en Amazon es el contenido exacto de la caja: algunas ediciones promocionales incluyen un segundo cabezal iO Gentle Care (ideal si tienes encías sensibles) y un estuche de viaje rígido básico, mientras que las versiones más baratas traen un único cabezal Ultimate Clean sin funda.",
+      "En segundo lugar, ten en cuenta el tipo de usuario en casa. Si vais a compartir el mismo mango entre dos personas cambiando el cabezal, recuerda que los recambios iO no traen anillos de colores intercambiables en la base como los antiguos EB50; en su lugar llevan pequeños iconos impresos en el cuerpo del cabezal (un sol, una gota, una estrella) para distinguir el de cada miembro de la familia.",
+      "Por último, compara siempre el precio del iO 5 frente al iO 3 y al iO 6 en el momento de compra. Si el iO 5 está por debajo de 105 € es una compra muy equilibrada; si ronda los 130 €, revisa si el iO 6 con pantalla OLED cuesta apenas 10 o 15 € más."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia exacta entre Oral-B iO 4 y Oral-B iO 5?",
+      "answer": "Ambos tienen el mismo motor magnético, batería y cargador lento 3757, pero el iO 5 añade un quinto modo (Limpieza Intensa), iconos luminosos de modo en el mango y seguimiento por IA de 6 zonas en la app. El iO 4 tiene 4 modos y su Bluetooth solo registra tiempo y presión."
+    },
+    {
+      "question": "¿Cuánto tarda en cargar la batería del Oral-B iO 5?",
+      "answer": "Con su base inductiva estándar Type 3757 tarda entre 12 y 16 horas en pasar del 0 % al 100 %. Una carga completa ofrece alrededor de 12 a 14 días de autonomía cepillándose dos veces al día durante dos minutos."
+    },
+    {
+      "question": "¿Sirven los cabezales Oral-B CrossAction EB50 en el iO 4 o iO 5?",
+      "answer": "No. La gama Oral-B iO utiliza un anclaje magnético específico y solo acepta cabezales marcados como Oral-B iO (Ultimate Clean, Gentle Care, Radiant White o Specialized Clean). Los cabezales clásicos EB50, EB60 o EB20 no encajan."
+    },
+    {
+      "question": "¿Se puede usar el Oral-B iO 5 sin conectar el teléfono por Bluetooth?",
+      "answer": "Sí, funciona de forma totalmente autónoma. El temporizador háptico cada 30 segundos, el aviso de los 2 minutos y el anillo LED de presión verde/rojo/blanco operan directamente desde el mango sin necesidad de abrir la aplicación."
+    }
+  ],
+  "relatedSlugs": [
+    "como-cepillarse-con-cepillo-electrico-rotatorio-vs-sonico",
+    "tecnologia-2d-3d-magnetica-io-y-sonica-diferencias",
+    "cada-cuanto-cambiar-cabezal-cepillo-electrico-y-excepciones",
+    "como-calcular-gasto-anual-recambios-cepillo-electrico"
+  ],
+  "wordCount": 2093,
+  "readTime": "10 min de lectura"
+}

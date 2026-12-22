@@ -1,0 +1,209 @@
+{
+  "id": 40,
+  "slug": "que-significan-letras-c-w-g-a-s-cabezales-philips-sonicare",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-sonicare-y-otras-marcas",
+  "title": "Qué Significan las Letras C1, C2, C3, W2, G3 y A3 en Sonicare",
+  "metaDescription": "Descifra en 1 minuto la nomenclatura oficial de Philips Sonicare: letras por objetivo clínico (Clean, White, Gum, All-in-One) y números de gama 1 a 3.",
+  "primaryKeyword": "significado letras cabezales philips sonicare",
+  "secondaryKeywords": [
+    "nomenclatura cabezales sonicare",
+    "diferencia c w g a philips",
+    "codigos hx9024 hx6064",
+    "guia letras sonicare"
+  ],
+  "amazonBrandsModels": [
+    "Philips Sonicare A3 HX9092",
+    "Philips Sonicare C2 HX9024"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Click-On Universal Philips Sonicare",
+    "compatibleHandles": "Series 2100 a 9900 Prestige (todos los Click-On)",
+    "chargerCode": "Base inductiva Philips Sonicare",
+    "bristleType": "C (Placa), W (Blanqueado), G (Encías), S (Sensible), A (Todo en uno)"
+  },
+  "recommendedProduct": {
+    "badge": "🏆 Gama Tope All-in-One",
+    "title": "Philips Sonicare A3 Premium All-in-One (Pack de 2, HX9092)",
+    "subtitle": "El cabezal más completo de la nomenclatura Sonicare: filamentos angulados para placa, puntas triangulares antimanchas y laterales flexibles para encías.",
+    "features": [
+      "Combina las funciones de las series C3, W2 y G3 en un solo recambio",
+      "Compatible con todos los mangos Click-On (2100 a Prestige 9900)",
+      "Incluye chip BrushSync para emparejamiento automático"
+    ],
+    "queryES": "Philips Sonicare A3 HX9092",
+    "queryUS": "Philips Sonicare A3 Premium All-in-One HX9092",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En los cabezales Philips Sonicare, la letra indica el objetivo clínico principal —C (Clean/Placa), W (White/Manchas), G (Gum/Encías), S (Sensitive/Sensibilidad) y A (All-in-One/Todo en uno)— mientras que el número (1, 2 o 3) señala el nivel tecnológico y de gama: 1 es básico sin chip, 2 es gama media con BrushSync y cerdas densas, y 3 es gama alta con laterales de goma flexible.",
+  "sections": [
+    {
+      "heading": "Cómo leer el sistema letra + número de Philips Sonicare",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, los nombres comerciales de Philips Sonicare (ProResults, DiamondClean, AdaptiveClean, InterCare) resultaban confusos para quien solo quería reponer su cabezal en la tienda. Para simplificarlo, la marca implantó una etiqueta visible en la esquina superior de cada caja formada por una letra y un número: C1, C2, C3, W2, G2, G3, S2 o A3.",
+        "Entender este código te permite elegir exactamente el tipo de filamento que necesita tu boca sin importar si compras en España, Latinoamérica o Estados Unidos, ya que la nomenclatura alfanumérica es idéntica a nivel mundial."
+      ],
+      "bullets": [
+        "La letra (C, W, G, S, A): define la forma del corte de las cerdas, su rigidez y el problema bucal prioritario que ataca.",
+        "El número (1, 2, 3): indica la generación del cabezal, la densidad de filamentos, si incluye laterales blandos flexibles (AdaptiveClean) y si lleva microchip BrushSync.",
+        "El código HX (HX6014, HX9024, etc.): es la referencia interna de almacén donde los dos últimos dígitos suelen indicar cuántas unidades trae el paquete (02 = 2 uds, 04 = 4 uds, 08 = 8 uds)."
+      ]
+    },
+    {
+      "heading": "Diccionario completo de letras y códigos Philips Sonicare",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume todos los cabezales Click-On vigentes en el catálogo actual de Philips Sonicare, junto con su código HX habitual en paquetes de 2 o 4 unidades y el perfil de usuario para el que están diseñados."
+      ],
+      "table": {
+        "caption": "Guía de nomenclatura oficial de cabezales Philips Sonicare Click-On",
+        "headers": [
+          "Código",
+          "Nombre oficial",
+          "Objetivo clínico",
+          "Nivel / BrushSync",
+          "Código HX típico (4 uds)"
+        ],
+        "rows": [
+          [
+            "C1",
+            "ProResults",
+            "Limpieza diaria estándar de placa",
+            "Nivel 1 (Básico, sin chip)",
+            "HX6014"
+          ],
+          [
+            "C2",
+            "Optimal Plaque Defence",
+            "Control diario avanzado de placa",
+            "Nivel 2 (Con chip BrushSync)",
+            "HX9024"
+          ],
+          [
+            "C3",
+            "Premium Plaque Defence",
+            "Máxima eliminación de placa (10x)",
+            "Nivel 3 (Bordes flexibles + chip)",
+            "HX9044"
+          ],
+          [
+            "W2",
+            "Optimal White",
+            "Eliminación de manchas superficiales (café/té)",
+            "Nivel 2 (Cerdas en diamante + chip)",
+            "HX6064"
+          ],
+          [
+            "W3",
+            "Premium White",
+            "Blanqueamiento intensivo con mayor contacto",
+            "Nivel 3 (Bordes flexibles + chip)",
+            "HX9064"
+          ],
+          [
+            "G2",
+            "Optimal Gum Care",
+            "Cuidado suave de la línea de las encías",
+            "Nivel 2 (Con chip BrushSync)",
+            "HX9034"
+          ],
+          [
+            "G3",
+            "Premium Gum Care",
+            "Encías sensibles, inflamadas o sangrantes",
+            "Nivel 3 (Bordes flexibles + chip)",
+            "HX9054"
+          ],
+          [
+            "S2",
+            "Sensitive",
+            "Dientes sensibles al frío o encías delicadas",
+            "Nivel 2 (Cerdas ultrafinas + chip)",
+            "HX6054 (S1/S2)"
+          ],
+          [
+            "A3",
+            "Premium All-in-One",
+            "Placa + manchas + cuidado gingival integral",
+            "Nivel 3 Tope de gama (Con chip)",
+            "HX9092 (pack 2)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué cambia exactamente al subir del nivel 1 al nivel 2 y al 3",
+      "level": 2,
+      "paragraphs": [
+        "La duda más habitual al comparar dos cabezales de la misma letra —por ejemplo, C1 vs C2 vs C3— es si la diferencia justifica el salto de precio. Más allá del marketing, existen cambios físicos medibles en la construcción del cabezal:"
+      ],
+      "bullets": [
+        "Nivel 1 (C1, S1): cuerpo de plástico rígido tradicional, mechones de densidad estándar y sin chip NFC. Es la opción más barata y cumple perfectamente si tu mango no tiene BrushSync.",
+        "Nivel 2 (C2, W2, G2, S2): incorpora el microchip BrushSync y utiliza tecnología de inserción más densa (más filamentos por milímetro cuadrado) con corte contorneado para abrazar mejor la curvatura del diente.",
+        "Nivel 3 (C3, W3, G3, A3): los mechones van montados sobre lados de goma blanda y flexible. Cuando pasas el cepillo por zonas curvas o aprietas ligeramente, los laterales ceden para absorber el exceso de presión y multiplicar por cuatro la superficie de contacto con el esmalte."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si buscas la mejor relación calidad-precio dentro de los originales, el C2 (HX9024) y el W2 (HX6064) ofrecen el punto óptimo: incluyen chip BrushSync y alta densidad de cerdas a un precio por unidad muy inferior al de los modelos Nivel 3."
+      }
+    },
+    {
+      "heading": "Cuál elegir según el estado de tu boca",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la letra adecuada marca una diferencia real en comodidad y salud gingival, especialmente porque la vibración sónica de 62.000 movimientos por minuto amplifica el efecto de la dureza de los filamentos:"
+      ],
+      "bullets": [
+        "Encías sanas sin sensibilidad: elige C2 para el día a día o C3 si tiendes a acumular sarro en la cara interna de los incisivos inferiores.",
+        "Consumo frecuente de café, té o vino tinto: elige W2 Optimal White. Su bloque central en forma de diamante pule manchas extrínsecas sin recurrir a pastas abrasivas de RDA alto.",
+        "Encías que sangran o recesión gingival: descarta la serie W (sus cerdas son más firmes) y pasa directamente a G3 Premium Gum Care o S2 Sensitive.",
+        "Quieres simplificar sin pensar en combinaciones: el A3 Premium All-in-One combina cerdas anguladas para placa con puntas triangulares y bordes flexibles, aunque su precio por recambio es el más elevado."
+      ]
+    },
+    {
+      "heading": "Atención a los últimos dígitos del código HX en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Cuando busques recambios en tiendas online, verás que el mismo cabezal aparece con códigos ligeramente distintos, como HX9022, HX9024 o HX9028. No son modelos diferentes: los cuatro primeros caracteres (HX902-) identifican el cabezal C2, mientras que el último número indica el tamaño del paquete (2, 4, 6 u 8 cabezales).",
+        "Asimismo, una terminación con '/17' o '/10' tras una barra suele indicar simplemente el color (blanco o negro) para hacer juego con el acabado de tu mango Sonicare, manteniendo exactamente las mismas dimensiones y compatibilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre el cabezal C2 y el C3 de Philips Sonicare?",
+      "answer": "Ambos están enfocados en eliminar placa y llevan chip BrushSync. La diferencia es que el C2 tiene base rígida estándar, mientras que el C3 monta sus filamentos sobre bordes de goma flexibles que se adaptan al contorno del diente y absorben el exceso de presión."
+    },
+    {
+      "question": "¿El cabezal W2 Optimal White desgasta el esmalte?",
+      "answer": "No si se usa con la técnica correcta sin frotar. Sus filamentos centrales en forma de diamante son ligeramente más firmes para pulir manchas superficiales, pero sus puntas están redondeadas. Si tienes sensibilidad dental o encías retraídas, es mejor alternarlo con un G3 o S2."
+    },
+    {
+      "question": "¿Qué significa la letra 'i' en cabezales antiguos como i InterCare?",
+      "answer": "La serie InterCare (código 'i', HX9004) tenía filamentos extralargos diseñados específicamente para penetrar entre los dientes y alrededor de ortodoncia. Aunque sigue viéndose en stock puntual, Philips ha integrado parte de esa función en el actual A3 All-in-One."
+    },
+    {
+      "question": "¿Puedo mezclar cabezales de diferentes letras en el mismo mango?",
+      "answer": "Sí, sin ninguna restricción. Mucha gente usa un cabezal C2 o G3 para el cepillado diario de mañana y noche, y reserva un W2 Optimal White para dos o tres veces por semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-recambios-cepillos-bitvae-fairywill-cecotec",
+    "philips-sonicare-c2-optimal-plaque-defense-hx9024-analisis",
+    "tabla-compatibilidad-cabezales-philips-sonicare-click-on",
+    "como-funciona-chip-brushsync-philips-sonicare-y-reset"
+  ],
+  "wordCount": 1214,
+  "readTime": "6 min de lectura"
+}

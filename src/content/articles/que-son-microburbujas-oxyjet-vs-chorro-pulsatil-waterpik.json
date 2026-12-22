@@ -1,0 +1,156 @@
+{
+  "id": 220,
+  "slug": "que-son-microburbujas-oxyjet-vs-chorro-pulsatil-waterpik",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Microburbujas OxyJet vs Chorro Pulsátil Waterpik: Ciencia Real",
+  "metaDescription": "Explicamos las diferencias físicas entre inyectar aire presurizado (Oral-B/Panasonic) frente a pulsaciones hidráulicas puras (Waterpik) y cavitación ultrasónica.",
+  "primaryKeyword": "diferencia microburbujas oxyjet y waterpik",
+  "secondaryKeywords": [
+    "como funciona oxyjet",
+    "pulsaciones por minuto waterpik",
+    "tecnologia irrigadores dentales",
+    "aire y agua irrigador"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B OxyJet MD20",
+    "Waterpik WP-660EU"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Boquillas ED17 / ED15 (OxyJet) vs JT-100E / OD-100E (Waterpik)",
+    "compatibleHandles": "Oral-B OxyJet MD20, Aquacare, Waterpik WP-660/WP-100",
+    "chargerCode": "Estación 220V vs Inalámbrico NiMH/Litio",
+    "bristleType": "1200–1400 pulsaciones/min vs Microburbujas aire-agua"
+  },
+  "recommendedProduct": {
+    "badge": "Estándar Pulsátil",
+    "title": "Waterpik Ultra Professional WP-660EU Irrigador Dental",
+    "subtitle": "Irrigador de sobremesa con 10 niveles de presión hidráulica pura (10–100 PSI) y 1.400 pulsaciones por minuto para eliminar placa subgingival.",
+    "features": [
+      "1.400 pulsaciones por minuto sin mezcla de aire",
+      "Modo Floss para limpieza profunda y modo Hydro-Pulse para encías",
+      "Incluye boquillas clásicas JT-100E, ortodoncia OD-100E y placa PS-100E"
+    ],
+    "queryES": "waterpik wp 660 irrigador dental",
+    "queryUS": "waterpik wp 660 aquarius water flosser",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El chorro pulsátil de Waterpik dispara agua presurizada pura entre 1.200 y 1.400 pulsaciones por minuto para desalojar mecánicamente el biofilm, mientras que la tecnología OxyJet de Oral-B mezcla aire y agua para crear microburbujas suaves orientadas a oxigenar bolsas periodontales y masajear encías sensibles con menor presión de impacto.",
+  "sections": [
+    {
+      "heading": "Física del chorro pulsátil puro: cómo trabaja Waterpik",
+      "level": 2,
+      "paragraphs": [
+        "Los irrigadores de tipo Waterpik (como el WP-660EU o el WP-100) utilizan una bomba de pistón que comprime únicamente agua y la expulsa de forma intermitente a través de una boquilla estrecha (como la JT-100E). Ese ritmo de 1.200 a 1.400 pulsaciones por minuto genera un efecto de compresión y descompresión continua sobre el tejido gingival.",
+        "La ausencia de aire comprimido hace que el chorro mantenga su densidad hidráulica intacta al impactar en el espacio interdental. Por ello, consigue una fuerza de corte superior para arrancar restos de alimentos fibrosos y desorganizar la placa bacteriana adherida hasta 3–6 mm dentro del surco gingival."
+      ],
+      "bullets": [
+        "Rango típico de presión: de 10 a 100 PSI (libras por pulgada cuadrada) según el nivel elegido.",
+        "Mayor capacidad de arrastre mecánico en ortodoncia fija (brackets) y puentes.",
+        "Sensación más firme y directa sobre la encía en niveles altos."
+      ]
+    },
+    {
+      "heading": "Cómo genera microburbujas el sistema OxyJet de Oral-B",
+      "level": 2,
+      "paragraphs": [
+        "La tecnología OxyJet (presente en la estación Oral-B MD20 y en los portátiles Aquacare con boquillas ED17 o ED15) incorpora una microturbina o cámara mezcladora en la boquilla que aspira aire ambiental y lo inyecta en el flujo de agua presurizada.",
+        "Al mezclarse, el chorro sale cargado de millones de microburbujas de aire que amortiguan el impacto físico contra la encía. Desde el punto de vista biológico, la justificación histórica de Oral-B es que el oxígeno disuelto dificulta la supervivencia de bacterias anaerobias estrictas en las bolsas periodontales, aunque el efecto mecánico sigue siendo el principal responsable de la limpieza."
+      ],
+      "callout": {
+        "label": "Matiz Clínico",
+        "text": "Aunque el oxígeno de las microburbujas ayuda a refrescar el surco gingival, ningún irrigador de microburbujas sustituye a una limpieza periodontal en clínica si ya existe sarro calcificado bajo la encía."
+      }
+    },
+    {
+      "heading": "Diferencias técnicas frente a la cavitación ultrasónica (Panasonic)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene no confundir las microburbujas de aire aspirado de Oral-B con la tecnología ultrasónica de modelos como los Panasonic EW1611 o EW1511. En los Panasonic, la boquilla tiene un estrechamiento interno que acelera el flujo de agua y provoca cavitación hidrodinámica.",
+        "Esa cavitación crea burbujas de vapor microscópicas que implosionan al chocar contra la superficie del diente, generando ondas de choque locales sin necesitar una turbina de aire ruidosa en la boquilla. El resultado es un punto intermedio muy interesante entre la suavidad del OxyJet y la potencia de arrastre de Waterpik."
+      ],
+      "table": {
+        "caption": "Comparativa física de las tres tecnologías de irrigación bucal",
+        "headers": [
+          "Tecnología",
+          "Marcas principales",
+          "Mecanismo físico",
+          "Sensación y punto fuerte"
+        ],
+        "rows": [
+          [
+            "Chorro pulsátil puro",
+            "Waterpik (WP-660, WP-100, WP-560)",
+            "Bomba hidráulica a 1.200–1.400 ppm sin aire",
+            "Máximo arrastre mecánico de restos y placa"
+          ],
+          [
+            "Microburbujas aire-agua",
+            "Oral-B OxyJet (MD20, Aquacare)",
+            "Inyección de aire en el chorro + modo rotativo/lineal",
+            "Impacto muy suave para encías inflamadas"
+          ],
+          [
+            "Cavitación ultrasónica",
+            "Panasonic (EW1611, EW1511)",
+            "Implosión de microburbujas por efecto Venturi",
+            "Limpieza intensa con ruido más contenido"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo conviene elegir OxyJet frente a Waterpik (y viceversa)",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambas tecnologías depende menos de cuál es 'mejor' en abstracto y más del estado de tus encías y de lo que lleves en boca. Si tienes encías muy reactivas, gingivitis reciente o te resulta molesto el impacto seco de un irrigador potente, el chorro de microburbujas en modo rotativo (mono-chorro o espiral) resulta mucho más agradable desde el primer día.",
+        "Por el contrario, si llevas brackets metálicos, implantes unitarios o retenedores fijos linguales donde los restos se quedan atrapados con fuerza, la presión continua sin aire del chorro pulsátil de Waterpik limpia en menos tiempo y con menos pasadas por cuadrante."
+      ],
+      "bullets": [
+        "Encías sanas + ortodoncia o puentes: mejor chorro pulsátil puro (Waterpik con boquilla OD-100E).",
+        "Encías sensibles o iniciación tras sangrado: mejor microburbujas OxyJet o niveles 1–3 de Waterpik.",
+        "Recordatorio clave: el irrigador complementa al cepillo eléctrico, pero no sustituye del todo al cepillo interdental en espacios amplios."
+      ]
+    },
+    {
+      "heading": "Mantenimiento interno de bombas y boquillas según tecnología",
+      "level": 2,
+      "paragraphs": [
+        "Tanto los sistemas de pistón de Waterpik como las cámaras mezcladoras de Oral-B sufren si vives en una zona con agua dura. La cal obstruye primero las válvulas internas de retención y luego los microorificios de las boquillas ED17 o JT-100E, reduciendo el caudal efectivo semana tras semana.",
+        "Para evitar pérdida de presión o ruidos anómalos tras seis meses de uso, vacía siempre el depósito después de cada sesión, purga el aire residual pulsando un segundo en vacío y realiza una descalcificación cada dos meses haciendo circular medio depósito de agua tibia con dos cucharadas de vinagre blanco o ácido cítrico suave, aclarando después con agua limpia. Además, sustituye las boquillas cada 3 a 6 meses si notas que el chorro pierde cohesión o salpica hacia los lados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El chorro de microburbujas de Oral-B OxyJet limpia menos que Waterpik?",
+      "answer": "Tiene menor fuerza de impacto puntual porque el aire mezclado amortigua el chorro de agua. Para desalojar restos duros entre muelas apretadas o brackets, Waterpik ofrece más potencia de arrastre; para masaje gingival suave y encías sensibles, OxyJet resulta más confortable."
+    },
+    {
+      "question": "¿A qué presión en PSI equivale el chorro del Oral-B OxyJet MD20?",
+      "answer": "El Oral-B OxyJet MD20 trabaja aproximadamente entre 20 y 65 PSI repartidos en sus 5 niveles de regulación. En comparación, un Waterpik WP-660 de sobremesa cubre un abanico más amplio que va desde 10 PSI en el nivel 1 hasta unos 100 PSI en el nivel 10."
+    },
+    {
+      "question": "¿Se puede usar colutorio en un irrigador de microburbujas o pulsátil?",
+      "answer": "Solo de forma ocasional y muy diluido (por ejemplo, una proporción de 1 parte de colutorio sin alcohol por 10 de agua tibia), aclarando siempre el circuito con agua limpia inmediatamente después. Los enjuagues con aceites esenciales puros o clorhexidina sin diluir pueden resecar las juntas de goma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-irrigadores-bucales-waterpik-guia-modelos",
+    "oral-b-oxyjet-md20-irrigador-microburbujas-analisis",
+    "waterpik-wp-660-vs-oral-b-oxyjet-md20",
+    "para-que-sirve-cada-boquilla-del-irrigador-bucal"
+  ],
+  "wordCount": 1055,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,161 @@
+{
+  "id": 114,
+  "slug": "cabezales-philips-sonicare-essence-atornillables-hx7022",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-sonicare-y-otras-marcas",
+  "title": "Cabezales Philips Sonicare Essence (e-Series HX7022): Guía",
+  "metaDescription": "Todo sobre el antiguo sistema de rosca atornillable e-Series de Philips Sonicare: qué modelos aún lo usan y cuándo conviene actualizar a un mango Click-On.",
+  "primaryKeyword": "cabezales philips sonicare essence atornillables",
+  "secondaryKeywords": [
+    "hx7022 recambios rosca",
+    "sonicare essence e series",
+    "cambiar sonicare antiguo",
+    "compatibilidad rosca philips"
+  ],
+  "amazonBrandsModels": [
+    "Philips Sonicare 3100 HX3671"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Rosca atornillable e-Series (descontinuada)",
+    "compatibleHandles": "Essence HX5610, Advance, Elite, Xtreme",
+    "chargerCode": "Base inductiva antigua HX6100 / específica",
+    "bristleType": "HX7022 / HX7001 rosca interna"
+  },
+  "recommendedProduct": {
+    "badge": "🔄 Actualización Recomendada",
+    "title": "Philips Sonicare 3100 HX3671 (Nuevo Sistema Click-On)",
+    "subtitle": "Si tu antiguo Sonicare Essence de rosca ya pide recambios caros, dar el salto a un mango Click-On moderno como el 3100 cuesta casi lo mismo que un pack de HX7022 originales y añade sensor de presión.",
+    "features": [
+      "Sistema moderno Click-On compatible con cientos de recambios C1, C2, C3 y compatibles",
+      "Sensor de presión integrado para evitar dañar las encías",
+      "31.000 movimientos sónicos por minuto con cuerpo mucho más fino y ligero"
+    ],
+    "queryES": "philips sonicare 3100 hx3671 cepillo electrico",
+    "queryUS": "philips sonicare 4100 hx3681 replacement for essence",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cabezales atornillables Philips Sonicare e-Series (códigos HX7022, HX7001 y HX7002) son exclusivos de los mangos antiguos Essence, Elite, Advance y CleanCare de rosca gruesa y no sirven para ningún Sonicare moderno Click-On. Aunque todavía se encuentran recambios compatibles en Amazon, su fabricación oficial está prácticamente retirada y su diseño hueco acumula mucha humedad; en la mayoría de casos resulta más rentable actualizar a un mango Click-On actual como el Sonicare 3100 o 4300.",
+  "sections": [
+    {
+      "heading": "Cómo identificar si tu cepillo Philips usa rosca e-Series o sistema Click-On",
+      "level": 2,
+      "paragraphs": [
+        "Durante los años 2000 y principios de la década de 2010, el modelo más vendido de Philips fue el Sonicare Essence (series HX5610, HX5350 y similares). A diferencia de los cepillos actuales, estos mangos son notablemente más anchos y pesados, y en su parte superior presentan una rosca gruesa de plástico gris o blanco con un pequeño imán en el centro.",
+        "Para colocar el cabezal HX7022 en estos modelos hay que enroscarlo dando varias vueltas hasta hacer tope. Por el contrario, todos los Philips Sonicare lanzados en la última década (desde el Serie 2 y 3100 hasta el ProtectiveClean 4300 y el 9900 Prestige) utilizan un vástago metálico fino donde el cabezal entra recto a presión con un clic (sistema Click-On). Ambos sistemas son físicamente incompatibles entre sí."
+      ],
+      "table": {
+        "caption": "Diferencias clave entre el sistema antiguo e-Series y el actual Click-On",
+        "headers": [
+          "Característica",
+          "e-Series (HX7022)",
+          "Click-On (C1, C2, C3, W2)"
+        ],
+        "rows": [
+          [
+            "Tipo de acople",
+            "Rosca gruesa atornillable",
+            "Vástago metálico a presión"
+          ],
+          [
+            "Mangos compatibles",
+            "Essence, Advance, Elite, Xtreme, CleanCare+",
+            "Series 2, 3100, 4100, 4300, 5100, 6100, DiamondClean, Prestige"
+          ],
+          [
+            "Higiene de la junta",
+            "Cavidad interna ancha propensa a moho",
+            "Eje estrecho fácil de enjuagar"
+          ],
+          [
+            "Disponibilidad de recambios",
+            "Escasa (oficiales muy caros o compatibles)",
+            "Masiva en farmacias y Amazon"
+          ],
+          [
+            "Chip inteligente BrushSync",
+            "No disponible",
+            "Sí (en modelos C2, C3, G3, W2, A3)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El problema higiénico oculto de los cabezales atornillables HX7022",
+      "level": 2,
+      "paragraphs": [
+        "Quienes conservan un Sonicare Essence funcionando desde hace ocho o diez años saben que es un tanque casi indestructible, pero también conocen su talón de Aquiles: la base del cabezal atornillable. Al enroscarse, el cuello cónico forma una cámara hueca bastante amplia alrededor del anillo magnético.",
+        "Cada vez que te cepillas, el agua con saliva y restos de pasta dental se filtra por las roscas hacia esa cavidad. Si no desenroscas el cabezal cada noche para enjuagarlo por dentro y dejarlo secar al aire, en pocas semanas aparece una capa oscura de biofilm difícil de limpiar incluso con un cepillo pequeño."
+      ],
+      "callout": {
+        "label": "Mantenimiento Obligatorio",
+        "text": "Si decides seguir usando un Sonicare Essence de rosca, desenrosca el cabezal al menos dos veces por semana y limpia la rosca del mango con agua tibia y un bastoncillo para evitar malos olores."
+      }
+    },
+    {
+      "heading": "Disponibilidad actual de recambios HX7022 originales y compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Encontrar packs originales de Philips HX7022 (estándar) o HX7012 (compacto) a buen precio se ha vuelto complicado. Cuando aparecen en tiendas online, suelen ser restos de stock antiguos con precios que superan fácilmente los 20 o 25 euros por solo dos cabezales.",
+        "Para mantener vivo el cepillo sin gastar una fortuna, la alternativa habitual son los recambios compatibles e-Series en Amazon (fabricados con cerdas de nailon DuPont Tynex). Funcionan razonablemente bien en cuanto a encaje de la rosca, aunque su anillo metálico interno a veces vibra con un ruido ligeramente más metálico que el original de Philips."
+      ],
+      "bullets": [
+        "Verifica siempre que en la descripción del recambio aparezca «e-Series» o «HX7022 / HX7001».",
+        "No compres por error cabezales HX6014 (ProResults) ni HX9024 (C2): parecen parecidos en foto, pero son Click-On y no enroscan.",
+        "Comprueba que los compatibles incluyan cerdas indicadoras azules y puntas redondeadas."
+      ]
+    },
+    {
+      "heading": "¿Cuándo compensa jubilar tu Sonicare Essence y pasar a un Click-On?",
+      "level": 2,
+      "paragraphs": [
+        "La matemática es muy sencilla: un pack de 2 cabezales HX7022 originales cuesta casi lo mismo que un Philips Sonicare 3100 (HX3671) nuevo en oferta, que suele rondar los 30–39 euros e incluye ya su primer cabezal C1 ProResults.",
+        "Además del ahorro en recambios a medio plazo, dar el salto a un mango Click-On moderno aporta tres mejoras claras: un peso muy inferior en la mano, tecnología de protección de encías (sensor de presión) y un motor más silencioso que reduce las vibraciones molestas en el cráneo. Si la batería NiMH de tu viejo Essence ya no aguanta más de 4 días sin pasar por la base, es el momento ideal para renovar."
+      ]
+    },
+    {
+      "heading": "Compatibilidad de cargadores y baterías entre Essence y la gama moderna",
+      "level": 2,
+      "paragraphs": [
+        "Otra duda habitual al jubilar un Philips Sonicare Essence antiguo es si la base de carga inductiva que ya tienes en el baño servirá para un modelo nuevo. La gran mayoría de los Essence (como el HX5610 o el HX5350) utilizaban una base cuadrada o redondeada específica con un pivote grueso en el centro, distinta al cargador estándar moderno HX6100 de pivote fino.",
+        "Al pasar a un Philips Sonicare 3100 o 4300, el cargador incluido en la caja (habitualmente con conector USB-A o base compacta HX6100 según la región) no encajará en el hueco inferior de tu antiguo Essence, ni viceversa. Además, los modelos modernos sustituyen las viejas celdas de níquel-hidruro metálico (NiMH) por baterías de iones de litio que no sufren efecto memoria y mantienen la misma potencia sónica desde el día 1 hasta el día 14 de uso."
+      ],
+      "bullets": [
+        "Base antigua Essence: pivote ancho exclusivo para mangos e-Series.",
+        "Base moderna HX6100: compatible con Series 2, 3100, 4100, 4300, 5100 y 6100.",
+        "Vida útil de batería: 14 días reales en modelos Li-Ion actuales frente a 5–7 días en Essence nuevo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve algún adaptador para usar cabezales Click-On modernos en un Sonicare Essence?",
+      "answer": "No existe ningún adaptador oficial ni seguro para convertir un mango de rosca e-Series en Click-On. La mecánica interna de transmisión magnética es completamente distinta entre ambas generaciones."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los códigos HX7022, HX7001 y HX7002?",
+      "answer": "Todos pertenecen a la misma familia atornillable e-Series de Philips Sonicare y encajan en los mismos mangos. La numeración cambia únicamente según el número de cabezales del paquete (1, 2 o 3 unidades) o la edición de empaquetado."
+    },
+    {
+      "question": "¿Por qué vibra con tanto ruido mi cabezal compatible e-Series?",
+      "answer": "En los cabezales de rosca, el movimiento sónico depende de un pequeño imán integrado en la base del cabezal. Si un recambio compatible deja unas décimas de milímetro de holgura en la rosca o el imán no está bien encapsulado, golpea contra el cabezal generando un zumbido fuerte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cabezales-recambio-xiaomi-oclean",
+    "philips-sonicare-c2-vs-c3-vs-a3-all-in-one",
+    "mejores-recambios-cepillos-bitvae-fairywill-cecotec",
+    "philips-sonicare-c2-optimal-plaque-defense-hx9024-analisis"
+  ],
+  "wordCount": 1157,
+  "readTime": "6 min de lectura"
+}

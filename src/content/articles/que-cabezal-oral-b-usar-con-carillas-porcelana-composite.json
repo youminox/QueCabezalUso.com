@@ -1,0 +1,161 @@
+{
+  "id": 96,
+  "slug": "que-cabezal-oral-b-usar-con-carillas-porcelana-composite",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-oral-b",
+  "title": "Qué Cabezal Oral-B Usar con Carillas de Porcelana o Composite",
+  "metaDescription": "Qué cabezales y pastas evitar con carillas estéticas para no perder brillo en el composite ni irritar el margen gingival donde sella la porcelana.",
+  "primaryKeyword": "cabezal oral b carillas dentales",
+  "secondaryKeywords": [
+    "cepillo electrico con carillas",
+    "cabezal seguro carillas composite",
+    "evitar rayar carillas",
+    "higiene carillas dentales"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Sensitive Clean EB60"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Oral-B Clásico (EB60) / Oral-B iO (Gentle Care)",
+    "compatibleHandles": "Vitality, Pro, Smart, Genius (EB60) y Oral-B iO (Gentle Care)",
+    "chargerCode": "N/A",
+    "bristleType": "Filamentos ultrafinos suaves sin copa de goma abrasiva"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Cabezal Seguro para Carillas Estéticas",
+    "title": "Oral-B Sensitive Clean (EB60) Pack Original",
+    "subtitle": "Limpieza delicada del margen gingival sin copas pulidoras de goma ni cerdas rígidas que puedan opacar el composite.",
+    "features": [
+      "Anillo exterior ultrafino de 0,01 mm para limpiar el borde entre carilla y encía",
+      "Sin elastómeros ni copas centrales agresivas sobre resinas compuestas",
+      "Compatible con todos los mangos rotatorios Oral-B clásicos"
+    ],
+    "queryES": "Oral-B Sensitive Clean EB60 Original",
+    "queryUS": "Oral-B Sensitive Gum Care EB60 Brush Heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Con carillas de porcelana o composite, el cabezal más seguro de Oral-B es el Sensitive Clean (EB60) en mangos clásicos o el Oral-B iO Gentle Care en la serie iO. Ambos protegen el margen gingival donde sella la carilla y evitan rayar o apagar el brillo del composite. Debes evitar el cabezal 3D White (EB18) por su copa pulidora de goma y no usar pastas blanqueadoras abrasivas.",
+  "sections": [
+    {
+      "heading": "Carillas de porcelana frente a composite: por qué no sufren igual",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos tratamientos buscan mejorar la estética dental, la dureza superficial de sus materiales es muy distinta. Las carillas de porcelana o disilicato de litio tienen una superficie cerámica vitrificada muy dura, resistente al rayado de las cerdas de nailon estándar. En ellas, el punto crítico no es la cara frontal, sino el margen cervical donde la cerámica se une al diente y a la encía: si un cepillado agresivo provoca retracción gingival, quedará a la vista la línea oscura de cemento o la raíz natural.",
+        "Las carillas de composite (resina compuesta estética) son considerablemente más blandas y porosas que la porcelana. Si se cepillan con filamentos duros, copas de goma de pulido o dentífricos blanqueadores con alta abrasividad, pierden su pulido espejo en pocos meses, adquieren microrrayaduras y empiezan a retener pigmentos de café, té o vino tinto."
+      ],
+      "bullets": [
+        "Porcelana / Disilicato: superficie muy dura, pero vulnerable a la exposición del margen si la encía se retrae por trauma.",
+        "Composite: resina más blanda; requiere filamentos ultrasuaves y pastas de baja abrasividad para conservar el brillo.",
+        "Zona crítica común: la unión entre la carilla y el surco gingival, donde se acumula placa bacteriana."
+      ]
+    },
+    {
+      "heading": "Qué cabezales Oral-B elegir y cuáles evitar con carillas",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo de recambios Oral-B, la elección correcta depende de si utilizas un mango rotatorio clásico (Vitality, Pro, Smart, Genius) o un Oral-B iO magnético. En la siguiente tabla resumimos la compatibilidad estética y clínica de cada cabezal."
+      ],
+      "table": {
+        "caption": "Seguridad de los cabezales Oral-B sobre carillas dentales",
+        "headers": [
+          "Cabezal Oral-B",
+          "Carillas de porcelana",
+          "Carillas de composite",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Sensitive Clean (EB60)",
+            "Óptimo",
+            "Óptimo",
+            "Filamentos ultrafinos que cuidan el margen gingival y no rayan la resina"
+          ],
+          [
+            "iO Gentle Care",
+            "Óptimo",
+            "Óptimo",
+            "4.000 filamentos suaves adaptativos sin elementos de goma abrasivos"
+          ],
+          [
+            "Precision Clean (EB20)",
+            "Apto sin presión",
+            "Aceptable con modo Sensible",
+            "Cerdas redondeadas estándar, algo más firmes que el EB60"
+          ],
+          [
+            "CrossAction (EB50)",
+            "Aceptable sin presión",
+            "Poco recomendable",
+            "Filamentos angulados más firmes; mayor riesgo de desgaste en composite"
+          ],
+          [
+            "3D White (EB18)",
+            "Evitar",
+            "Prohibido",
+            "La copa central de goma concentra fricción, opaca el composite y castiga el margen"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El peligro oculto de los cabezales 3D White y las pastas blanqueadoras",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pacientes con carillas cometen el error de comprar recambios Oral-B 3D White (EB18) o pastas blanqueadoras para mantener sus dientes 'más blancos'. En realidad, ni las carillas de porcelana ni las de composite responden a los agentes blanqueadores ni necesitan pulido abrasivo diario.",
+        "La copa central de elastómero del EB18 está pensada para retener pasta y frotar manchas extrínsecas sobre esmalte natural sano. Aplicada sobre composite, esa fricción prolongada erosiona la capa superficial de glaseado y deja una textura mate que se mancha todavía más rápido. Del mismo modo, evita dentífricos con carbón activado, bicarbonato grueso o un índice RDA superior a 70; busca pastas en gel suave con flúor y RDA entre 30 y 60."
+      ],
+      "callout": {
+        "label": "Dato Clínico Importante",
+        "text": "Si notas que tus carillas de composite han perdido brillo o tienen manchas en los bordes, no intentes limpiarlas apretando más el cepillo ni usando cabezales blanqueadores: solo un pulido profesional en clínica con discos y pastas diamantadas finas devuelve el brillo sin dañar la resina."
+      }
+    },
+    {
+      "heading": "Cómo cepillar e irrigar el margen de las carillas",
+      "level": 2,
+      "paragraphs": [
+        "Activa el modo Sensible de tu cepillo Oral-B y aprovecha el sensor de presión para no superar nunca los 150-200 gramos de fuerza. Coloca el cabezal redondo inclinado a 45 grados hacia la línea de la encía, manteniendo 2 segundos en cada cara vestibular y palatina para barrer la biopelícula que se deposita justo en el escalón microscópico donde termina la carilla.",
+        "Completa la higiene nocturna con hilo dental (deslizándolo lateralmente con suavidad sin golpear la encía ni tirar hacia fuera si el punto de contacto es muy ajustado) o con un irrigador bucal en presión baja o media. El chorro de agua tibia limpia los espacios interproximales alrededor de las carillas sin ejercer fricción mecánica sobre la resina ni la cerámica."
+      ],
+      "bullets": [
+        "Renueva tu cabezal Sensitive Clean (EB60) o iO Gentle Care cada 3 meses para evitar que las cerdas abiertas pierdan suavidad.",
+        "Si usas colutorio diario, elige fórmulas sin alcohol (0 % alcohol), ya que el uso continuado de alcohol puede resecar las encías y alterar la capa superficial de algunas resinas compuestas.",
+        "Acude a tus revisiones semestrales indicando al higienista que llevas carillas para que emplee ultrasonidos de punta plástica o pulido con aire de glicina/eritritol de baja abrasión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede despegar una carilla por usar un cepillo eléctrico Oral-B?",
+      "answer": "No. Una carilla correctamente adherida con cemento resinoso resiste sin problemas las oscilaciones de un cepillo eléctrico. Lo que sí puede dañar un mal cepillado con cabezales rígidos es la encía que rodea la carilla o el brillo superficial si es de composite."
+    },
+    {
+      "question": "¿Qué pasta de dientes debo usar con el cabezal EB60 si llevo carillas?",
+      "answer": "Usa un dentífrico diario no abrasivo en gel o crema suave con flúor y un índice RDA bajo (idealmente por debajo de 60-70). Evita pastas blanqueadoras, de carbón activado o antitabaco, ya que rayan las carillas de composite."
+    },
+    {
+      "question": "¿Puedo usar un Oral-B iO con carillas dentales?",
+      "answer": "Sí, de hecho el Oral-B iO es muy seguro gracias a su sensor de presión inteligente que se ilumina en verde cuando aplicas la fuerza óptima. Solo asegúrate de montar el cabezal iO Gentle Care y utilizar el modo Sensible o Super Sensible."
+    },
+    {
+      "question": "¿Sirve el cabezal CrossAction (EB50) si tengo carillas de porcelana?",
+      "answer": "En carillas de porcelana con encías sanas puede usarse con el sensor de presión bajo control, pero el Sensitive Clean (EB60) sigue siendo mejor opción porque sus filamentos ultrafinos reducen el riesgo de retracción gingival en el borde de la carilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cabezales-oral-b-encias-sensibles-sangrantes",
+    "oral-b-sensi-ultrathin-eb60-sensitive-clean-analisis",
+    "tabla-compatibilidad-cabezales-oral-b-todos-los-modelos"
+  ],
+  "wordCount": 1098,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,160 @@
+{
+  "id": 196,
+  "slug": "agua-del-grifo-o-agua-filtrada-en-el-irrigador-bucal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "¿Agua del Grifo o Agua Filtrada/Destilada en tu Irrigador Bucal?",
+  "metaDescription": "Cómo influye la dureza calcárea del agua (especialmente en costas mediterráneas o zonas de agua dura) en la obstrucción de la bomba y válvulas.",
+  "primaryKeyword": "agua filtrada o grifo en irrigador",
+  "secondaryKeywords": [
+    "cal agua dura irrigador",
+    "agua destilada en waterpik",
+    "alargar vida bomba irrigador",
+    "mantenimiento agua dura"
+  ],
+  "amazonBrandsModels": [
+    "Waterpik WP-660EU"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Depósito irrigador sobremesa / portátil",
+    "compatibleHandles": "Waterpik WP-660, WP-100, WP-560, Oral-B Oxyjet",
+    "bristleType": "Boquillas JT-100E, OD-100E, PS-100E"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Irrigador recomendado",
+    "title": "Waterpik Ultra Professional WP-660EU",
+    "subtitle": "Irrigador de sobremesa con 10 niveles de presión (10–100 PSI), depósito de 650 ml y válvula inferior desmontable para limpieza fácil.",
+    "features": [
+      "Control de presión preciso en 10 pasos para encías sensibles o implantes",
+      "Incluye boquillas estándar JT-100E, ortodoncia OD-100E y periodontal PP-100E",
+      "Compatible con mantenimiento periódico antical con vinagre blanco"
+    ],
+    "queryES": "waterpik wp 660 ultra professional",
+    "queryUS": "waterpik aquarius wp 660 water flosser",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si vives en una zona de agua blanda o media, puedes usar agua del grifo sin problemas en tu irrigador bucal siempre que esté tibia y sea potable. En cambio, si resides en zonas de agua muy dura o calcárea (como la costa mediterránea española, Baleares o amplias áreas de México y el Cono Sur), usar agua filtrada con jarra descalcificadora o agua mineral de mineralización muy débil alarga la vida de la bomba, la válvula del depósito y las boquillas.",
+  "sections": [
+    {
+      "heading": "Qué hace la cal dentro de un irrigador bucal",
+      "level": 2,
+      "paragraphs": [
+        "Un irrigador bucal funciona mediante una minibomba de pistón que impulsa agua a alta presión —entre 45 y 100 PSI en modelos de sobremesa como el Waterpik WP-660EU— a través de conductos internos estrechos, una manguera flexible y una boquilla con orificio milimétrico. Cuando el agua contiene altas concentraciones de carbonato de calcio y magnesio, estos minerales se depositan progresivamente en cada punto donde queda humedad estancada.",
+        "La primera señal de acumulación calcárea no suele ser la rotura del motor, sino la pérdida gradual de presión, un chorro que sale desviado de la punta de la boquilla JT-100E o un goteo constante en la válvula de goma inferior del depósito porque una costra impide que cierre herméticamente."
+      ],
+      "bullets": [
+        "Válvula de retención inferior: la cal reseca y deforma la junta de goma, provocando fugas sobre la encimera.",
+        "Pistón y conductos de la bomba: los microcristales aumentan la fricción y el ruido del motor.",
+        "Orificio de la boquilla: un estrechamiento de décimas de milímetro reduce el caudal efectivo."
+      ]
+    },
+    {
+      "heading": "Agua del grifo, filtrada, mineral o destilada: comparativa práctica",
+      "level": 2,
+      "paragraphs": [
+        "No todas las alternativas al agua del grifo son igual de convenientes desde el punto de vista sanitario y económico. Aunque el agua destilada pura carece por completo de minerales y evita cualquier rastro de cal, no está pensada para el consumo oral habitual y obliga a comprar garrafas específicas de forma continua.",
+        "La solución más equilibrada en hogares con agua dura es emplear agua filtrada mediante jarra de intercambio iónico (que reduce la dureza temporal de carbonatos) o agua embotellada de mineralización muy débil. Ambas protegen los conductos internos y resultan agradables al paladar."
+      ],
+      "table": {
+        "caption": "Impacto de cada tipo de agua en la salud bucal y en la mecánica del irrigador",
+        "headers": [
+          "Tipo de agua",
+          "Riesgo de cal",
+          "Seguridad oral",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Grifo (agua blanda < 15 °f)",
+            "Muy bajo",
+            "Total (agua potable)",
+            "Apta directamente, limpieza semestral"
+          ],
+          [
+            "Grifo (agua dura > 30 °f)",
+            "Alto",
+            "Total (agua potable)",
+            "Usar filtrada o descalcificar cada 4–6 semanas"
+          ],
+          [
+            "Filtrada (jarra / ósmosis)",
+            "Muy bajo",
+            "Total",
+            "Opción óptima en zonas calcáreas"
+          ],
+          [
+            "Destilada",
+            "Nulo",
+            "No recomendada para uso oral diario",
+            "Innecesaria salvo indicación específica"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo saber si el agua de tu ciudad está dañando tu irrigador",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un kit de laboratorio para evaluar la dureza del agua de tu vivienda. Basta con observar el hervidor de agua, la mampara de la ducha o el aireador del grifo del lavabo: si aparecen manchas blancas calcáreas en pocos días, tu agua supera los 25–30 grados franceses (°f) o los 250–300 mg/L de carbonato cálcico.",
+        "En España, esto ocurre de forma habitual en Valencia, Alicante, Murcia, Cataluña, Baleares, Almería y amplias zonas del valle del Ebro, frente a aguas muy blandas en Madrid, Galicia o el País Vasco. En Latinoamérica, zonas como Monterrey, partes de Ciudad de México o el norte de Chile presentan también una mineralización elevada."
+      ],
+      "callout": {
+        "label": "Señal de Alerta",
+        "text": "Si notas que el botón de pausa del mango se endurece o que el depósito empieza a gotear por la base tras unos meses, es casi seguro que hay sedimentos calcáreos en las juntas."
+      }
+    },
+    {
+      "heading": "Protocolo de descalcificación segura sin dañar las juntas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si usas agua del grifo en una zona dura, puedes mantener tu irrigador Waterpik u Oral-B en perfecto estado realizando una limpieza periódica cada 1 a 3 meses. El producto más seguro y recomendado por los fabricantes es el vinagre blanco de limpieza diluido, evitando siempre descalcificadores ácidos agresivos para cafeteras o lejía.",
+        "Para hacerlo, mezcla 2 cucharadas soperas de vinagre blanco en el depósito lleno de agua tibia (unos 500–600 ml), enciende el irrigador en el lavabo hasta vaciar la mitad de la mezcla a través de la boquilla y deja reposar el resto dentro del circuito durante 20 minutos. Después, vacía el depósito, rellénalo solo con agua limpia y haz correr todo el tanque para aclarar por completo el sabor y los restos ácidos."
+      ],
+      "bullets": [
+        "Nunca uses agua caliente por encima de 40 °C: deforma las juntas tóricas de goma.",
+        "Vacía siempre el depósito al terminar el último irrigado del día para que no quede agua estancada.",
+        "Si añades colutorio al tanque, aclara después pasando medio depósito de agua limpia."
+      ]
+    },
+    {
+      "heading": "Temperatura del agua y sensibilidad dental",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la cal, la temperatura del agua influye directamente en la comodidad del irrigado. El agua fría recién salida del grifo en invierno puede provocar un pinchazo intenso en cuellos dentales expuestos o en dientes con empastes recientes.",
+        "Si utilizas agua filtrada de una jarra guardada en la nevera, déjala templar unos minutos o mézclala con un chorro de agua templada antes de encender la bomba. Usar agua tibia (alrededor de 30–35 °C) permite tolerar presiones más eficaces sin molestias térmicas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua de ósmosis inversa en un irrigador Waterpik?",
+      "answer": "Sí, el agua de ósmosis inversa doméstica es excelente para el irrigador porque elimina casi por completo el calcio y el magnesio que obstruyen la bomba y las boquillas, manteniendo condiciones sanitarias aptas para el enjuague bucal."
+    },
+    {
+      "question": "¿Es peligroso usar agua destilada en el irrigador bucal?",
+      "answer": "No es tóxica en pequeñas cantidades accidentales, pero al carecer totalmente de sales minerales es hipotónica y de sabor desagradable, y puede resultar ligeramente irritante para mucosas sensibles si se usa a diario. Es preferible agua filtrada o mineral de mineralización muy débil."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo descalcificar un irrigador si uso agua del grifo?",
+      "answer": "En zonas de agua dura (costa mediterránea o dureza superior a 250 mg/L), conviene pasar una solución suave de agua tibia con dos cucharadas de vinagre blanco cada 4 a 6 semanas. En zonas de agua blanda basta con hacerlo cada 4 o 6 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-irrigadores-bucales-sobremesa-portatiles",
+    "mejores-irrigadores-bucales-portatiles-viaje",
+    "mejores-boquillas-recambio-waterpik-jt100-od100-ps100",
+    "waterpik-ultra-professional-wp-660-aquarius-analisis"
+  ],
+  "wordCount": 1096,
+  "readTime": "6 min de lectura"
+}

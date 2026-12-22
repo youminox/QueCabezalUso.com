@@ -1,0 +1,158 @@
+{
+  "id": 100,
+  "slug": "por-que-vibra-suelto-vastago-metalico-philips-sonicare",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabezales-sonicare-y-otras-marcas",
+  "title": "Por Qué Vibra Fuerte o Pierde Potencia el Eje del Sonicare",
+  "metaDescription": "Causas del típico fallo de tornillo interno flojo en mangos Sonicare antiguos y cómo comprobar si el problema está en el cabezal o en el vástago metálico.",
+  "primaryKeyword": "vastago suelto philips sonicare ruido",
+  "secondaryKeywords": [
+    "sonicare hace ruido metalico",
+    "eje flojo philips sonicare",
+    "reparar vibracion sonicare",
+    "cabezal sonicare baila"
+  ],
+  "amazonBrandsModels": [
+    "Philips Sonicare ProtectiveClean 4300"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Eje metálico magnético Click-On",
+    "compatibleHandles": "DiamondClean HX93xx, HealthyWhite, FlexCare, ProtectiveClean",
+    "chargerCode": "Base HX6100 o vaso inductivo según serie",
+    "bristleType": "Cabezales originales Click-On con casquillo rígido"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Reemplazo fiable si el motor falló",
+    "title": "Philips Sonicare ProtectiveClean 4300 (HX6807/24)",
+    "subtitle": "Si tu antiguo mango presenta el tornillo interno pasado o rotura del muelle tras años de uso, este modelo actualiza la plataforma con sensor de presión.",
+    "features": [
+      "Eje metálico reforzado de última generación con menor holgura",
+      "2 intensidades de cepillado y sensor de presión acústico",
+      "Compatible con el cargador HX6100 que ya tengas en casa"
+    ],
+    "queryES": "philips sonicare protectiveclean 4300 hx6807",
+    "queryUS": "philips sonicare protectiveclean 4100",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un Philips Sonicare empieza a sonar como un traqueteo metálico fuerte y las cerdas apenas vibran al tocar los dientes, el culpable en el 90% de los casos es el pequeño tornillo interno que sujeta el imán al vástago metálico: con los años de vibración a 31.000 ciclos por minuto se afloja o se parte. Antes de descartar el cepillo, conviene comprobar con los dedos si el eje tiene holgura axial o si simplemente falla el casquillo plástico de un cabezal compatible.",
+  "sections": [
+    {
+      "heading": "La prueba de los 10 segundos: cómo distinguir si falla el cabezal o el mango",
+      "level": 2,
+      "paragraphs": [
+        "No siempre que el cepillo hace un ruido estridente está averiado el motor. Muchos recambios compatibles económicos fabrican el hueco interior en un plástico ligeramente más blando o con décimas de milímetro de holgura. Al encender el Sonicare, ese cabezal golpea contra el eje de acero generando un zumbido agudo.",
+        "Para salir de dudas, retira el cabezal por completo y sujeta el vástago metálico entre los dedos índice y pulgar con el cepillo apagado. Un eje sano permite una ligera flexión elástica hacia los lados (necesaria para oscilar), pero no debe moverse arriba y abajo ni girar libremente sobre su propio eje con un clic metálico."
+      ],
+      "bullets": [
+        "Prueba 1 (sin cabezal): enciende el mango en vacío durante 3 segundos. Si suena suave y constante, el fallo estaba en el cabezal gastado o mal encajado.",
+        "Prueba 2 (juego lateral excesivo): si el vástago baila suelto antes incluso de encenderlo o emite un golpeteo interno al agitar el mango suavemente, hay una pieza mecánica suelta en el interior."
+      ]
+    },
+    {
+      "heading": "Causas técnicas reales del ruido metálico y la pérdida de potencia",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un cepillo rotatorio con engranajes de plástico, un Sonicare funciona mediante un actuador electromagnético: dos bobinas generan un campo magnético alterno que hace oscilar un brazo metálico solidario al eje exterior. Ese conjunto soporta una fatiga mecánica enorme tras miles de minutos de uso."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según síntoma del eje Sonicare",
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "¿Tiene solución sencilla?"
+        ],
+        "rows": [
+          [
+            "Traqueteo fuerte al encender, cerdas sin fuerza al apoyar en el diente",
+            "Tornillo de sujeción del imán aflojado en el eje interno (típico en HX93xx/HX67xx)",
+            "Solo abriendo el mango por la base y aplicando fijador de roscas (pierde garantía/IPX7)"
+          ],
+          [
+            "El cabezal vibra bien pero golpea contra el cuerpo del mango",
+            "Junta de goma negra superior deteriorada o cabezal compatible sin tope",
+            "Sustituir el cabezal por uno original Click-On con tope interno correcto"
+          ],
+          [
+            "El eje se hunde hacia dentro al apretar contra los dientes",
+            "Rotura del fleje o muelle de suspensión del vástago",
+            "No, daño estructural irreversible del actuador"
+          ],
+          [
+            "Vibración débil acompañada de parpadeo rápido del LED de batería",
+            "Batería degradada incapaz de entregar amperaje pico al motor",
+            "Cambio de batería soldada o renovación del cepillo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El clásico fallo del tornillo suelto en los DiamondClean y FlexCare antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Quienes tienen un DiamondClean clásico (HX9332, HX9352) o un HealthyWhite con más de tres o cuatro años suelen encontrarse de repente con un ruido atronador que recuerda a un taladro. En esas generaciones, el brazo oscilante iba unido al bloque magnético mediante un pequeño tornillo de cabeza Phillips que no siempre llevaba suficiente fijador anaeróbico de fábrica.",
+        "Cuando ese tornillo se desenrosca apenas media vuelta, el imán golpea contra el núcleo en cada oscilación. El motor sigue consumiendo batería, pero la energía cinética se pierde en el golpeteo interno en lugar de transmitirse a las cerdas. En las series modernas como ProtectiveClean (HX68xx) y 3100 (HX36xx), Philips rediseñó el ensamblaje del actuador para minimizar este problema."
+      ],
+      "callout": {
+        "label": "Advertencia de Seguridad",
+        "text": "Si decides abrir un mango antiguo fuera de garantía para reapretar el tornillo interno, recuerda que romperás o deformarás la junta de estanqueidad inferior. Un mango abierto pierde la certificación IPX7 y no debe sumergirse ni usarse bajo la ducha."
+      }
+    },
+    {
+      "heading": "Cómo evitar dañar el vástago metálico en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "La vida útil del eje metálico depende en gran medida de cómo colocas y retiras el cabezal y de la presión que ejerces al cepillarte. Muchos usuarios fuerzan el eje sin darse cuenta al intentar encajar cabezales que no están bien alineados o al golpear el cepillo contra el borde del lavabo para sacudir el agua.",
+        "Golpear el mango contra la cerámica del lavabo es la forma más rápida de descentrar el imán interno o doblar décimas de milímetro el vástago de acero. Un eje ligeramente doblado hace que el cabezal roce con el cuello de plástico en cada ciclo."
+      ],
+      "bullets": [
+        "Retira el cabezal tirando siempre en línea recta hacia arriba, nunca haciendo palanca hacia los lados.",
+        "Aclara la zona de la junta de goma negra una vez por semana para evitar que la pasta seca forme una costra rígida que bloquee la oscilación.",
+        "Seca el agua sacudiendo el cepillo al aire, jamás golpeándolo contra el grifo o el lavabo."
+      ]
+    },
+    {
+      "heading": "¿Cuándo compensa reparar y cuándo conviene cambiar de mango?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu Sonicare tiene menos de dos años (o tres si lo registraste en la web de Philips para la garantía ampliada), no lo abras: tramita la sustitución oficial porque el fallo del eje entra dentro de garantía de fabricación. En cambio, si el cepillo supera los cuatro o cinco años y además la batería apenas aguanta cuatro días, abrirlo para fijar el tornillo solo alargará la vida del conjunto unos meses antes de que falle la celda de litio.",
+        "En ese escenario, actualizar a un ProtectiveClean 4300 te permite conservar tu cargador HX6100 y todos los cabezales Click-On que ya tengas comprados, recuperando la potencia sónica original y ganando sensor de presión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que el eje metálico del Sonicare se mueva un poco con la mano?",
+      "answer": "Sí, es normal que tenga una ligera flexibilidad elástica hacia izquierda y derecha al presionarlo suavemente, porque está montado sobre láminas flexibles que permiten la oscilación. Lo que no es normal es que tenga holgura suelta con sonido de clic o que se hunda hacia el interior."
+    },
+    {
+      "question": "¿Un cabezal compatible barato puede estropear el vástago de mi Sonicare?",
+      "answer": "Un cabezal mal moldeado no suele romper el acero del eje, pero si encaja demasiado apretado exige mucha fuerza al retirarlo y puede tensar la suspensión interna. Si queda holgado, vibrará ruidosamente y perderá eficacia de limpieza."
+    },
+    {
+      "question": "¿Por qué deja de hacer ruido al apretar el cabezal contra los dientes?",
+      "answer": "Si el sonido fuerte desaparece cuando apoyas las cerdas y vuelve al levantarlo en el aire, suele tratarse de una ligera holgura entre el casquillo del cabezal y el vástago, o bien del típico golpe del cabezal contra el aro de goma. Prueba con un cabezal nuevo original antes de dar el mango por averiado."
+    },
+    {
+      "question": "¿Puedo poner una gota de pegamento en el vástago para quitar la holgura?",
+      "answer": "Jamás apliques pegamento en el vástago metálico. Si pegas el cabezal al eje ya no podrás cambiarlo a los tres meses, y si el pegamento entra por la junta de goma bloqueará el movimiento del motor y quemará la electrónica."
+    }
+  ],
+  "relatedSlugs": [
+    "por-que-queda-espacio-1mm-cabezal-philips-sonicare",
+    "compatibilidad-cruzada-cabezales-xiaomi-t100-t300-t500-t700",
+    "compatibilidad-cabezales-oclean-todos-los-modelos",
+    "compatibilidad-cabezales-fairywill-y-bitvae-modelos"
+  ],
+  "wordCount": 1243,
+  "readTime": "6 min de lectura"
+}

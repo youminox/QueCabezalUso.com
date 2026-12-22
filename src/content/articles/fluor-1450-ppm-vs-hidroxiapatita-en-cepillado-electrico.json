@@ -1,0 +1,170 @@
+{
+  "id": 176,
+  "slug": "fluor-1450-ppm-vs-hidroxiapatita-en-cepillado-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Flúor (1.450 ppm) vs Hidroxiapatita: Qué Dice la Evidencia Actual",
+  "metaDescription": "Comparamos el estándar odontológico de fluoruro de sodio/estaño frente a la nanohidroxiapatita en remineralización del esmalte y sensibilidad dental.",
+  "primaryKeyword": "fluor vs hidroxiapatita pasta dientes",
+  "secondaryKeywords": [
+    "pasta sin fluor hidroxiapatita",
+    "cuantas ppm fluor adultos",
+    "remineralizar esmalte dental",
+    "fluoruro de estano sensibilidad"
+  ],
+  "amazonBrandsModels": [
+    "Sensodyne Repair & Protect",
+    "Biorepair Plus Hidroxiapatita"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Principio activo dentífrico",
+    "compatibleHandles": "Apto para cabezales Oral-B, Philips Sonicare y manuales",
+    "chargerCode": "Índice RDA recomendado < 100",
+    "bristleType": "Uso con filamentos suaves (0,15 mm)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Remineralización clínica",
+    "title": "Sensodyne Repair & Protect (Fluoruro de Estaño / NovaMin)",
+    "subtitle": "Dentífrico diario con 1.450 ppm de flúor para reforzar el esmalte frente a la desmineralización ácida y sellar túbulos dentinarios expuestos.",
+    "features": [
+      "Concentración clínica de 1.450 ppm de flúor activo",
+      "Baja abrasividad compatible con cepillos eléctricos oscilantes y sónicos",
+      "Forma capa protectora sobre dentina sensible"
+    ],
+    "queryES": "Sensodyne Repair Protect pasta dientes",
+    "queryUS": "Sensodyne Repair and Protect toothpaste",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El flúor a 1.450 ppm (en forma de fluoruro de sodio o fluoruro de estaño) sigue siendo el estándar de referencia con mayor respaldo clínico para prevenir la caries. La nanohidroxiapatita al 10 % ofrece resultados prometedores en remineralización superficial y alivio de la sensibilidad dental, siendo una alternativa válida en personas que evitan el flúor, pero aún cuenta con menos ensayos clínicos a largo plazo.",
+  "sections": [
+    {
+      "heading": "Cómo actúa el flúor a 1.450 ppm sobre el esmalte dental",
+      "level": 2,
+      "paragraphs": [
+        "El esmalte dental está compuesto en más de un 95 % por cristales de hidroxiapatita carbonatada. Cada vez que ingerimos carbohidratos fermentables o bebidas ácidas, las bacterias de la placa producen ácidos que reducen el pH bucal por debajo de 5,5, provocando la disolución parcial de calcio y fosfato (desmineralización).",
+        "Cuando cepillamos con un dentífrico que aporta 1.450 ppm de flúor, los iones fluoruro presentes en la saliva se incorporan a la superficie cristalina durante la fase de recuperación del pH, transformando la hidroxiapatita en fluorapatita. Este nuevo mineral presenta un umbral de disolución ácida más bajo (alrededor de pH 4,5), lo que vuelve al esmalte considerablemente más resistente frente a futuros ataques ácidos."
+      ],
+      "bullets": [
+        "Fluoruro de sodio (NaF): liberación rápida de ion fluoruro, excelente estabilidad y nulo riesgo de tinción.",
+        "Fluoruro de estaño (SnF2): además de remineralizar, aporta efecto antibacteriano sobre la placa y ocluye túbulos dentinarios en dientes sensibles.",
+        "Monofluorofosfato de sodio (SMFP): requiere hidrólisis enzimática salival para liberar el flúor activo."
+      ]
+    },
+    {
+      "heading": "Qué es la hidroxiapatita biomimética y cómo ocluye la dentina",
+      "level": 2,
+      "paragraphs": [
+        "La hidroxiapatita sintética utilizada en pastas dentales modernas imita la estructura cristalina natural del diente. Comercializada habitualmente en forma de microcristales o nanopartículas (nanohidroxiapatita, n-HAp), actúa mediante un mecanismo físico distinto al del flúor: en lugar de modificar químicamente el cristal existente, deposita nuevos minerales directamente en las microfisuras del esmalte.",
+        "Por su tamaño nanométrico (entre 20 y 80 nanómetros), estas partículas penetran en los túbulos dentinarios abiertos cuando existe recesión gingival o desgaste cervical. Al sellar esos conductos microscópicos, bloquean el movimiento del fluido interno que estimula el nervio pulpar ante el frío o el dulce."
+      ],
+      "callout": {
+        "label": "Matiz Regulatorio",
+        "text": "En la Unión Europea, el Comité Científico de Seguridad de los Consumidores (SCCS) regula estrictamente el tamaño, forma y porcentaje máximo de nanohidroxiapatita en cosméticos orales para garantizar su seguridad."
+      }
+    },
+    {
+      "heading": "Comparativa clínica: eficacia anticaries, sensibilidad y manchas",
+      "level": 2,
+      "paragraphs": [
+        "Los ensayos aleatorizados publicados en revistas odontológicas muestran que la nanohidroxiapatita al 10 % alcanza tasas de remineralización superficial comparables a las de un dentífrico con 1.450 ppm de flúor en lesiones iniciales de mancha blanca. Sin embargo, el flúor mantiene ventaja en resistencia sostenida frente a descensos bruscos de pH y acumula décadas de evidencia epidemiológica en población general.",
+        "En sensibilidad dental, tanto el fluoruro de estaño estabilizado como la hidroxiapatita biomimética obtienen puntuaciones muy altas tras cuatro semanas de cepillado constante. La elección suele depender de si el paciente presenta alto riesgo de caries (donde el flúor es insustituible) o prioriza un compuesto libre de flúor."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre flúor 1.450 ppm e hidroxiapatita",
+        "headers": [
+          "Criterio clínico",
+          "Flúor (1.450 ppm)",
+          "Nanohidroxiapatita (10 %)"
+        ],
+        "rows": [
+          [
+            "Mecanismo principal",
+            "Forma fluorapatita más resistente al ácido",
+            "Rellena microfisuras y túbulos con mineral idéntico"
+          ],
+          [
+            "Evidencia anticaries",
+            "Muy alta (estándar odontológico global)",
+            "Moderada-alta en estudios recientes a corto plazo"
+          ],
+          [
+            "Alivio de sensibilidad",
+            "Alto (especialmente con fluoruro de estaño)",
+            "Alto por oclusión física rápida de túbulos"
+          ],
+          [
+            "Riesgo si se ingiere",
+            "Fluorosis en menores si se traga en exceso",
+            "Biocompatible y atóxica en ingestión accidental"
+          ],
+          [
+            "Posible tinción superficial",
+            "Leve solo con fluoruro de estaño sin estabilizar",
+            "Nula; tiende a suavizar el brillo del esmalte"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sinergia con el cepillado eléctrico y control del índice RDA",
+      "level": 2,
+      "paragraphs": [
+        "Cuando usas un cepillo eléctrico oscilante-rotatorio (como Oral-B Pro o iO) o sónico (como Philips Sonicare), las cerdas ejecutan entre 8.800 oscilaciones y 62.000 movimientos por minuto. Esta energía mecánica multiplica el poder abrasivo de cualquier pasta dental si su formulación contiene sílices muy gruesas.",
+        "Por ello, tanto si eliges flúor de 1.450 ppm como hidroxiapatita, conviene verificar que el dentífrico tenga un índice de abrasividad dentinaria relativa (RDA) inferior a 100, y preferiblemente entre 40 y 70 si tienes cuellos dentales expuestos. La cantidad recomendada sobre el cabezal eléctrico equivale al tamaño de un guisante, evitando llenar todo el penacho."
+      ],
+      "bullets": [
+        "No enjuagues con abundante agua al terminar: escupe el exceso de espuma para dejar los iones activos actuando sobre el esmalte.",
+        "Evita combinar pastas blanqueadoras muy abrasivas (RDA > 150) con cabezales de cerdas medias o duras.",
+        "En cepillos sónicos, apoya el cabezal antes de encenderlo para no proyectar el dentífrico fuera de la boca."
+      ]
+    },
+    {
+      "heading": "Cuándo elegir flúor, hidroxiapatita o una fórmula combinada",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes historial reciente de caries, sequedad bucal (xerostomía), ortodoncia fija o consumo frecuente de bebidas ácidas, la recomendación clínica clara sigue siendo una pasta con 1.450 ppm de flúor (o incluso 5.000 ppm bajo prescripción odontológica en casos severos). La protección ácido-resistente de la fluorapatita marca la diferencia cuando el entorno bucal es hostil.",
+        "La hidroxiapatita brilla como opción para niños pequeños que aún no controlan el reflejo de escupir, personas con intolerancia o preferencia personal por fórmulas sin flúor, y pacientes que buscan un extra de sellado frente al frío. Incluso existen dentífricos mixtos que combinan 1.450 ppm de flúor con microcristales de hidroxiapatita para sumar ambos mecanismos."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Escupir sin enjuagar con agua tras el cepillado nocturno aumenta hasta en un 50 % el tiempo de contacto del flúor o la hidroxiapatita con la superficie dental."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La hidroxiapatita funciona si la pasta no indica el porcentaje?",
+      "answer": "Muchos dentífricos comerciales incluyen apenas un 1 % o 2 % de hidroxiapatita por motivos de marketing, lo cual aporta un efecto limitado. Los estudios que muestran resultados equiparables al flúor suelen emplear concentraciones cercanas al 10 % de nanohidroxiapatita."
+    },
+    {
+      "question": "¿Puedo usar pasta con flúor por la noche e hidroxiapatita por la mañana?",
+      "answer": "Sí, es una estrategia totalmente compatible y segura. Usar 1.450 ppm de flúor antes de dormir protege durante las horas de menor flujo salival, mientras que la hidroxiapatita diurna ayuda a suavizar la superficie del esmalte y reducir la sensibilidad."
+    },
+    {
+      "question": "¿El fluoruro de estaño mancha los dientes al usar cepillo eléctrico?",
+      "answer": "Las fórmulas antiguas de fluoruro de estaño podían dejar manchas marrones superficiales en zonas de placa acumulada. Las versiones modernas estabilizadas con hexametafosfato sódico o zinc reducen drásticamente ese efecto, especialmente con la higiene regular de un cepillo eléctrico."
+    },
+    {
+      "question": "¿Cuántas ppm de flúor necesita un adulto frente a un niño?",
+      "answer": "Los adultos y niños mayores de 6 años necesitan entre 1.450 y 1.500 ppm de flúor. Para niños de 0 a 3 años se recomiendan 1.000 ppm en cantidad equivalente a un grano de arroz, y entre 3 y 6 años 1.000–1.450 ppm en tamaño de guisante."
+    }
+  ],
+  "relatedSlugs": [
+    "cuanta-pasta-dientes-poner-en-cabezal-electrico-adultos-ninos",
+    "como-usar-revelador-de-placa-para-auditar-tu-cepillado",
+    "como-usar-raspador-lingual-sin-arcadas-ni-irritar-papilas",
+    "seda-dental-cinta-teflon-o-palillos-flosser-cual-conviene"
+  ],
+  "wordCount": 1192,
+  "readTime": "6 min de lectura"
+}

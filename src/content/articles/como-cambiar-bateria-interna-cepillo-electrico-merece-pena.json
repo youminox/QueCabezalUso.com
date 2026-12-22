@@ -1,0 +1,168 @@
+{
+  "id": 264,
+  "slug": "como-cambiar-bateria-interna-cepillo-electrico-merece-pena",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Cambiar la Batería Interna de un Cepillo Eléctrico: ¿Compensa?",
+  "metaDescription": "Requisitos reales (soldador de estaño, celda Ni-MH o 14500 con lengüetas y riesgo de perder estanqueidad IPX7) para valorar si reparar o renovar.",
+  "primaryKeyword": "cambiar bateria interna cepillo electrico",
+  "secondaryKeywords": [
+    "reemplazar bateria oral b",
+    "abrir mango sonicare",
+    "estanqueidad tras reparar cepillo",
+    "bateria 14500 litio cepillo"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Pro 3 3500"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Celdas internas soldadas (Ni-MH AA/4/5AA o Li-Ion 14500)",
+    "compatibleHandles": "Oral-B Pro / Smart / Genius / Vitality y Philips Sonicare",
+    "chargerCode": "Sellado IPX7 en carcasa y juntas tóricas"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Renovación fiable con batería de litio",
+    "title": "Oral-B Pro 3 3500 Cepillo Eléctrico con Sensor de Presión 360°",
+    "subtitle": "Si tu cepillo antiguo ya no retiene carga, dar el salto a un mango nuevo con batería Li-Ion y garantía completa suele compensar frente a abrir un cuerpo sellado.",
+    "features": [
+      "Batería interna de iones de litio con hasta 2 semanas de autonomía",
+      "Sensor de presión luminoso 360° que protege las encías",
+      "Estanqueidad IPX7 certificada de fábrica y compatible con tus cabezales actuales"
+    ],
+    "queryES": "Oral B Pro 3 3500",
+    "queryUS": "Oral B Pro 3000 3500 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar la batería interna de un cepillo eléctrico solo compensa si ya tienes soldador de estaño, destreza en electrónica y un mango de gama media-alta (como Oral-B Genius o Sonicare DiamondClean) fuera de garantía. En modelos de 20–45 € (Vitality o Pro 1), el coste de la celda con lengüetas, el riesgo de romper pestañas internas y la posible pérdida de estanqueidad IPX7 hacen más sensato renovar el mango.",
+  "sections": [
+    {
+      "heading": "Por qué los cepillos eléctricos no llevan tapa de batería reemplazable",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un mando a distancia o un cepillo antiguo a pilas AA, un cepillo eléctrico recargable trabaja a diario en un entorno húmedo, rodeado de agua, saliva y pasta dental abrasiva. Para lograr la certificación de estanqueidad IPX7 sin que entre líquido a la placa electrónica, los fabricantes sellan la carcasa mediante ultrasonidos o juntas tóricas a presión en la base.",
+        "Esto significa que la batería interna (sea Ni-MH en gamas de entrada o una celda de iones de litio tipo 14500 en gamas medias y altas) viene soldada directamente a la placa base con lengüetas metálicas. No basta con abrir y encajar una pila estándar de supermercado."
+      ],
+      "bullets": [
+        "La carcasa suele cerrarse con pestañas ocultas o tapones inferiores que requieren la propia base de carga para hacer palanca.",
+        "Las baterías de repuesto deben comprarse con lengüetas de soldadura por puntos ya fijadas; soldar directamente sobre el polo de una celda de litio sin experiencia es peligroso.",
+        "El sellado de goma superior alrededor del eje metálico es muy delicado y tiende a perder elasticidad al desmontar."
+      ]
+    },
+    {
+      "heading": "Herramientas y materiales reales que exige la reparación casera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar el mango, conviene tener claro qué vas a necesitar sobre la mesa. Si tienes que comprar todo el equipo desde cero únicamente para reparar un cepillo, la operación deja de ser rentable de inmediato."
+      ],
+      "table": {
+        "caption": "Evaluación de costes y dificultad según el tipo de cepillo",
+        "headers": [
+          "Gama del cepillo",
+          "Celda habitual",
+          "Coste celda + envío",
+          "Dificultad apertura",
+          "¿Compensa reparar?"
+        ],
+        "rows": [
+          [
+            "Oral-B Vitality (básico)",
+            "Ni-MH 1,2 V (AA o 4/5 AA)",
+            "6 – 10 €",
+            "Media (pestañas frágiles)",
+            "No, un mango nuevo ronda 20–25 €"
+          ],
+          [
+            "Oral-B Pro 1 / Pro 3",
+            "Li-Ion 14500 3,7 V",
+            "8 – 14 €",
+            "Media-Alta",
+            "Solo si ya tienes soldador y experiencia"
+          ],
+          [
+            "Oral-B Genius / iO gama alta",
+            "Li-Ion 14500 / específica",
+            "10 – 16 €",
+            "Alta (cinta flex / pantalla)",
+            "Sí, si el motor y sensor están intactos"
+          ],
+          [
+            "Philips Sonicare",
+            "Li-Ion 14500 soldada",
+            "9 – 15 €",
+            "Alta (junta del eje delicada)",
+            "Solo en modelos DiamondClean caros"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El riesgo crítico: perder la estanqueidad IPX7 y dañar la placa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si logras abrir la tapa inferior sin rajar el plástico ni arrancar la bobina inductiva de cobre —un fallo muy común al tirar del chasis interno—, el verdadero problema aparece después de cerrar el cepillo. Cualquier pequeña muesca en el anillo de goma o un ajuste imperfecto en la base permite que la condensación del baño entre dentro del mango.",
+        "Cuando la humedad alcanza la placa electrónica, el cepillo empieza a encenderse solo de madrugada, agota la batería nueva en dos días o sulfata los contactos de cobre. Además, si usas una celda genérica sin protección térmica adecuada o inviertes la polaridad al soldar, puedes quemar el controlador de carga al volver a colocarlo en la base."
+      ],
+      "callout": {
+        "label": "Precaución con baterías de litio",
+        "text": "Nunca apliques calor prolongado con un soldador directamente sobre el cuerpo de una batería 14500 de iones de litio. Utiliza exclusivamente celdas de repuesto que incluyan lengüetas metálicas pre-soldadas de fábrica."
+      }
+    },
+    {
+      "heading": "Cómo saber si el fallo es realmente la batería o el cargador",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por muerta la batería interna, descarta dos fallos sencillos que no requieren abrir el cepillo. El primero es el cargador inductivo: si tienes otro mango compatible en casa o conoces a alguien con la misma base Type 3757 (Oral-B) o HX6100 (Sonicare), prueba a cargarlo en su base durante 12 horas.",
+        "El segundo fallo habitual en modelos Ni-MH antiguos es la pérdida de capacidad por memoria o suciedad en el eje superior. Si el cepillo arranca con fuerza tras cargar pero se apaga a los 45 segundos, la celda está agotada químicamente. Si por el contrario no enciende ninguna luz al ponerlo en la base, puede haberse roto el hilo finísimo de la bobina interna tras una caída al suelo."
+      ],
+      "bullets": [
+        "Prueba en otra base original compatible antes de comprar repuestos.",
+        "Limpia el eje metálico superior con agua tibia por si hay pasta seca frenando el motor.",
+        "Comprueba si el cepillo sigue dentro del periodo de garantía legal (2 a 3 años según país)."
+      ]
+    },
+    {
+      "heading": "Alternativas sostenibles y cuándo renovar el mango",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cepillo tiene más de cuatro o cinco años y es un modelo básico o de gama media, aprovechar una oferta de mango nuevo (como un Oral-B Pro 3 3500 o un Philips Sonicare 3100/4300) te permite mantener todos tus cabezales actuales, estrenar batería de litio con estanqueidad de fábrica y sumar mejoras como el sensor de presión 360°.",
+        "Si decides sustituir el aparato, recuerda que un cepillo eléctrico contiene batería interna soldada y circuito electrónico: no lo tires al contenedor gris ni al amarillo. Llévalo a un punto limpio municipal o al contenedor específico de pequeños aparatos electrónicos (RAEE) que encontrarás en grandes superficies y tiendas de electrodomésticos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar la batería sin soldar usando cinta aislante?",
+      "answer": "No es nada recomendable. La vibración constante de 8.800 a 62.000 movimientos por minuto soltará cualquier empalme sujeto con cinta, generando falsos contactos, chispazos internos o un cortocircuito dentro del mango sellado."
+    },
+    {
+      "question": "¿Cuánto suele durar la batería original de un cepillo eléctrico?",
+      "answer": "Una batería Ni-MH de gama básica suele aguantar entre 2,5 y 4 años antes de perder autonomía de forma drástica. Las baterías de iones de litio (Li-Ion) de los modelos actuales suelen ofrecer entre 4 y 6 años de servicio fiable."
+    },
+    {
+      "question": "¿El servicio técnico oficial cambia la batería fuera de garantía?",
+      "answer": "En la mayoría de marcas como Oral-B y Philips, los mangos sellados no se reparan cambiando la celda de forma económica; fuera de garantía suelen ofrecer un plan de sustitución o descuento en un mango nuevo."
+    },
+    {
+      "question": "¿Puedo aprovechar mis cabezales antiguos si compro un mango nuevo?",
+      "answer": "Sí, siempre que te mantengas dentro de la misma arquitectura: cualquier cabezal Oral-B clásico sirve para los nuevos Pro 3 o Vitality Pro (salvo la gama iO), y todos los cabezales Sonicare de clic sirven para los mangos Sonicare actuales."
+    }
+  ],
+  "relatedSlugs": [
+    "cargador-usb-viaje-compatible-vs-base-original-220v",
+    "capuchon-cerrado-vs-esterilizador-uv-vs-secado-al-aire",
+    "como-cargar-cepillo-electrico-si-olvidaste-cargador-viaje",
+    "como-limpiar-y-desinfectar-estuche-viaje-cepillo-electrico"
+  ],
+  "wordCount": 1160,
+  "readTime": "6 min de lectura"
+}

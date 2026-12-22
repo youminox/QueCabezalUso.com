@@ -1,0 +1,165 @@
+{
+  "id": 80,
+  "slug": "por-que-mi-irrigador-enciende-pero-no-saca-agua-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "irrigadores-bucales-y-boquillas",
+  "title": "Mi Irrigador Suena Pero No Saca Agua: 5 Causas y Soluciones",
+  "metaDescription": "Cómo purgar el aire atrapado en la bomba, desatascar la válvula naranja del depósito, comprobar la manguera y descalcificar una boquilla bloqueada.",
+  "primaryKeyword": "irrigador bucal no saca agua solucion",
+  "secondaryKeywords": [
+    "waterpik no echa agua",
+    "purgar bomba irrigador",
+    "valvula deposito waterpik atascada",
+    "irrigador pierde presion"
+  ],
+  "amazonBrandsModels": [
+    "Kit Repuesto Manguera Waterpik WP-100/WP-660"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Bomba de pistón / membrana (sobremesa y portátil)",
+    "compatibleHandles": "Waterpik WP-100 / WP-660 / WP-560, Cecotec, Oral-B Oxyjet",
+    "chargerCode": "N/A (diagnóstico hidráulico)",
+    "bristleType": "Boquillas JT-100E, OD-100E, PS-100E, ED17"
+  },
+  "recommendedProduct": {
+    "badge": "🔧 Recambio Oficial / Compatible",
+    "title": "Kit de Manguera y Mango de Repuesto para Waterpik WP-100 / WP-660",
+    "subtitle": "Conjunto completo de tubo flexible, mango con interruptor de pausa y collarín de liberación para devolver la presión original a tu irrigador de sobremesa.",
+    "features": [
+      "Compatible con modelos de sobremesa Waterpik WP-100, WP-112, WP-660 y WP-662",
+      "Incluye mango ergonómico con control deslizante ON/OFF de flujo",
+      "Soluciona pérdidas de presión por microfisuras o dobleces en el tubo"
+    ],
+    "queryES": "kit repuesto manguera mango waterpik wp-100 wp-660",
+    "queryUS": "waterpik wp-100 wp-660 replacement hose handle kit",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el motor del irrigador zumba pero no sale chorro, el problema casi nunca es eléctrico sino hidráulico: en el 80 % de los casos hay aire atrapado en la bomba de pistón (descebado), una válvula antirretorno del depósito pegada por cal o colutorio, o una obstrucción en la boquilla. Purgar el circuito sin boquilla y limpiar la válvula naranja suele resolverlo en tres minutos sin herramientas.",
+  "sections": [
+    {
+      "heading": "1. Bomba descebada por aire atrapado (el fallo más común)",
+      "level": 2,
+      "paragraphs": [
+        "Los irrigadores bucales utilizan pequeñas bombas de desplazamiento positivo (pistón o diafragma) diseñadas para impulsar agua, no aire. Si el dispositivo ha estado guardado semanas sin uso, ha viajado en avión o se quedó sin agua mientras seguía encendido, se forma una bolsa de aire en la cámara de impulsión. Al encenderlo de nuevo, el pistón comprime y descomprime esa burbuja elástica sin generar succión suficiente para aspirar agua del depósito.",
+        "Para cebar o purgar la bomba correctamente, retira primero la boquilla (JT-100E, OD-100E o la que uses) para eliminar la contrapresión de salida. Llena el depósito con agua tibia a unos 35 °C, asegúrate de que asienta firme sobre la base y coloca el selector de presión al máximo (nivel 10 en Waterpik WP-660 o modo High en portátiles).",
+        "Enciende el equipo con el mango apuntando hacia el lavabo por debajo del nivel del depósito para aprovechar la gravedad. En modelos de sobremesa con interruptor de pausa en el mango, verifica que esté en posición abierta. Si tras 20 segundos no sale agua, apaga el motor, extrae el depósito y vierte una cucharada de agua directamente en el orificio de entrada de la base antes de volver a encajar el tanque."
+      ],
+      "bullets": [
+        "Retira siempre la boquilla antes de purgar para reducir la resistencia del circuito.",
+        "Sitúa el mango más bajo que el depósito durante 15-25 segundos con el motor encendido.",
+        "En portátiles (como WP-560 o modelos USB), inclina ligeramente el cuerpo hacia delante para que el tubo de aspiración quede sumergido."
+      ],
+      "callout": {
+        "label": "Aviso Técnico",
+        "text": "No mantengas la bomba funcionando en seco más de 45 segundos seguidos: los retenes de goma de la cámara se calientan por fricción y pueden endurecerse de forma irreversible."
+      }
+    },
+    {
+      "heading": "2. Válvula naranja del depósito pegada o invertida",
+      "level": 2,
+      "paragraphs": [
+        "En la base del depósito extraíble de casi todos los irrigadores de sobremesa (como la serie Waterpik WP-100, WP-660, Oral-B Oxyjet o Cecotec Bamba) existe una pequeña válvula de silicona —habitualmente de color naranja o negro— cuya función es sellar el tanque cuando lo levantas para rellenarlo y abrirse al presionar contra el vástago de la base.",
+        "Con el uso de enjuagues bucales azucarados, clorhexidina o aguas muy duras, los bordes de esa membrana se pegan al plástico del depósito o pierden elasticidad. Aunque el tanque esté lleno y encajado, la válvula no abre y la bomba succiona vacío."
+      ],
+      "bullets": [
+        "Saca la válvula naranja empujando con suavidad desde el interior o tirando de su pestaña lateral.",
+        "Lávala bajo el grifo con agua tibia y masajea el disco de silicona para despegar los labios de sellado.",
+        "Comprueba la orientación al reinstalarla: la parte plana o con la cruz de apoyo suele mirar hacia el fondo del tanque, dejando la cúpula hacia la base del irrigador."
+      ]
+    },
+    {
+      "heading": "3. Boquilla obstruida por cal o restos de colutorio",
+      "level": 2,
+      "paragraphs": [
+        "Si al retirar la boquilla el mango expulsa un chorro abundante y constante, la bomba y el depósito están perfectos: el tapón está dentro de la propia cánula. Las boquillas estándar como la JT-100E tienen un diámetro interno inferior a 1 milímetro en la punta, lo que las hace muy sensibles a las incrustaciones de carbonato cálcico.",
+        "Sumerge la boquilla desmontada durante 20 minutos en un vaso con mitad agua tibia y mitad vinagre blanco de limpieza o ácido cítrico diluido. Evita introducir agujas metálicas o alfileres por la punta, ya que ensanchan el orificio calibrado y arruinan la presión en PSI del chorro. Si el plástico interior sigue bloqueado tras la descalcificación, toca sustituir la boquilla (se recomienda cambiarlas cada 3 a 6 meses)."
+      ]
+    },
+    {
+      "heading": "4. Tabla de diagnóstico rápido según el síntoma",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la carcasa o tramitar una garantía, cruza el ruido que hace tu equipo con el comportamiento del flujo para localizar el componente exacto que falla."
+      ],
+      "table": {
+        "caption": "Diagnóstico de averías hidráulicas en irrigadores bucales",
+        "headers": [
+          "Síntoma observado",
+          "Causa más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Motor suena agudo y rápido, 0 gotas",
+            "Bomba descebada con bolsa de aire",
+            "Purgar sin boquilla, agua en orificio de base"
+          ],
+          [
+            "Motor suena ahogado y gotea por la base",
+            "Válvula del depósito pegada o manguera pinzada",
+            "Limpiar válvula naranja y revisar tubo"
+          ],
+          [
+            "Sale agua sin boquilla, se para al ponerla",
+            "Cánula calcificada o junta tórica rota",
+            "Descalcificar boquilla 20 min en vinagre"
+          ],
+          [
+            "Chorro intermitente que pierde presión",
+            "Microfisura en manguera o filtro de aspiración sucio",
+            "Limpiar filtro del tubo o cambiar kit manguera"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Manguera doblada, filtro obstruido o fallo de excéntrica",
+      "level": 2,
+      "paragraphs": [
+        "En equipos de sobremesa con varios años de servicio, el tubo en espiral que une la base con el mango soporta miles de flexiones. Si aparece una grieta diminuta junto al cuello del mango, la bomba aspira aire o fuga agua antes de alcanzar la boquilla; cambiar el kit completo de manguera y mango suele costar entre 12 y 20 euros y devuelve el aparato a su estado de fábrica.",
+        "En irrigadores portátiles inalámbricos, revisa el extremo inferior del tubo transparente que cae dentro del depósito: incorpora una pequeña malla metálica o plástica que retiene partículas. Si está cubierta de biofilm o sarro, el motor gira pero no entra caudal. Lávala con un cepillo interdental suave.",
+        "Por último, si al quitar la boquilla no sale ni una gota tras purgar con jeringa y el ruido del motor es completamente uniforme y sin cadencia de bombeo, es probable que el piñón plástico de la excéntrica interna o el retén del pistón se hayan roto. En ese caso, si el equipo está fuera de garantía, la reparación mecánica rara vez compensa frente a un modelo nuevo."
+      ],
+      "callout": {
+        "label": "Mantenimiento Preventivo",
+        "text": "Cada 2 meses, ejecuta un ciclo completo con 300 ml de agua tibia y una cucharada de vinagre blanco o pastilla descalcificadora suave, seguido de dos depósitos de agua limpia para aclarar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo purgar un Waterpik que no saca agua después de meses guardado?",
+      "answer": "Quita la boquilla, llena el depósito con agua tibia, pon el dial de presión al 10 y enciende el equipo sosteniendo el mango por debajo del nivel del tanque durante 20 segundos. Si sigue sin cebar, retira el depósito y echa una cucharada de agua directamente en la válvula de entrada de la base antes de encajarlo."
+    },
+    {
+      "question": "¿Por qué mi irrigador portátil suena distinto y echa muy poca fuerza?",
+      "answer": "Suele deberse a dos motivos: el filtro de malla del extremo inferior del tubo de aspiración está obstruido por cal o biofilm, o la batería de iones de litio está agotada y no entrega suficiente voltaje al motor de la bomba. Límpialo y cárgalo al 100 % antes de descartarlo."
+    },
+    {
+      "question": "¿Se puede usar vinagre para desatascar un irrigador bucal?",
+      "answer": "Sí, en dilución suave (una parte de vinagre blanco por cuatro de agua tibia) para deshacer depósitos de cal en la bomba y boquillas. Nunca uses descalcificadores ácidos industriales de cafetera ni dejes la solución dentro más de 15 minutos, y aclara siempre con dos tanques de agua limpia."
+    },
+    {
+      "question": "¿Qué hago si el botón de pausa del mango no deja pasar el agua?",
+      "answer": "En modelos como Waterpik WP-100 o WP-660, el deslizador del mango estrangula mecánicamente el paso interno. Muévelo arriba y abajo varias veces bajo el grifo mientras el equipo está encendido. Si el mecanismo interno se ha partido, necesitarás reemplazar el kit de mango y manguera."
+    }
+  ],
+  "relatedSlugs": [
+    "cada-cuanto-cambiar-boquillas-irrigador-bucal",
+    "mejores-irrigadores-bucales-sobremesa-portatiles",
+    "mejores-irrigadores-bucales-portatiles-viaje",
+    "mejores-boquillas-recambio-waterpik-jt100-od100-ps100"
+  ],
+  "wordCount": 1365,
+  "readTime": "7 min de lectura"
+}

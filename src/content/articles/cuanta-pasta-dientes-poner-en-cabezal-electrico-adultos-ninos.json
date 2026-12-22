@@ -1,0 +1,151 @@
+{
+  "id": 150,
+  "slug": "cuanta-pasta-dientes-poner-en-cabezal-electrico-adultos-ninos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-interdental-y-cuidado-dental",
+  "title": "Cuánta Pasta de Dientes Poner en un Cabezal Eléctrico (y en Niños)",
+  "metaDescription": "Tamaño exacto (guisante en adultos, grano de arroz en niños) para que la espuma excesiva no reduzca la visibilidad ni te haga escupir antes de 2 min.",
+  "primaryKeyword": "cuanta pasta poner en cepillo electrico",
+  "secondaryKeywords": [
+    "cantidad dentifrico cabezal redondo",
+    "fluorosis ninos cantidad pasta",
+    "demasiada espuma cepillo electrico",
+    "tamano guisante pasta"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B CrossAction EB50",
+    "Oral-B Kids EB10"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Cabezal redondo (EB) y cabezal sónico (HX)",
+    "compatibleHandles": "Todos los cepillos eléctricos de adulto y niño",
+    "chargerCode": "N/A (técnica de dosificación)",
+    "bristleType": "Dosis: guisante (~0,25 g) / grano de arroz (~0,05 g)"
+  },
+  "recommendedProduct": {
+    "badge": "🦷 Cabezal Infantil Seguro",
+    "title": "Oral-B Kids EB10 (Recambios Infantiles con Cerdas Extra Suaves)",
+    "subtitle": "Cabezal de copa reducida diseñado para guiar la dosificación exacta de pasta fluorada en niños desde los 3 años.",
+    "features": [
+      "Cabezal pequeño (~11,5 mm) que facilita medir un grano de arroz o guisante",
+      "Filamentos extra suaves respetuosos con el esmalte temporal",
+      "Compatible con todos los mangos Oral-B Kids, Junior 6+ y Vitality"
+    ],
+    "queryES": "Oral-B Kids EB10 recambios originales",
+    "queryUS": "Oral-B Kids replacement brush heads",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un cepillo eléctrico de adulto debes aplicar únicamente una gota del tamaño de un guisante (unos 0,25 g), cubriendo menos de la mitad del cabezal. En niños menores de 3 años la dosis es equivalente a un grano de arroz (0,05 g) y entre 3 y 6 años un guisante pequeño. Poner más pasta genera espuma excesiva por la alta velocidad del motor, te obliga a escupir antes de completar los 2 minutos y reduce la eficacia del cepillado.",
+  "sections": [
+    {
+      "heading": "Por qué un cepillo eléctrico necesita menos pasta que uno manual",
+      "level": 2,
+      "paragraphs": [
+        "Los anuncios de dentífricos suelen mostrar una tira generosa de pasta recorriendo de punta a punta un cepillo manual. Si trasladas ese hábito a un cabezal eléctrico —ya sea un cabezal redondo Oral-B CrossAction EB50 o uno sónico Philips Sonicare C2— ocurre un problema físico inmediato: el motor oscila o vibra entre 8.800 y 62.000 veces por minuto, batiendo el lauril sulfato sódico (SLS) de la pasta con tu saliva a gran velocidad.",
+        "En menos de 30 segundos, la boca se llena de una espuma densa que desborda por las comisuras, te impide ver dónde estás colocando el cabezal y te provoca el reflejo de escupir antes de llegar a los 2 minutos reglamentarios. Además, un exceso de pasta forma una película deslizante que reduce ligeramente la fricción mecánica directa de las cerdas contra la placa dental."
+      ],
+      "callout": {
+        "label": "Regla Visual",
+        "text": "En un cabezal redondo Oral-B, la pasta debe ocupar únicamente el círculo central interior, dejando libres las cerdas exteriores. En un cabezal sónico alargado, basta con una perla en el centro de los filamentos."
+      }
+    },
+    {
+      "heading": "Dosis exacta por edad según odontopediatría y riesgo de fluorosis",
+      "level": 2,
+      "paragraphs": [
+        "En población infantil, medir la cantidad de pasta no es solo una cuestión de comodidad, sino de seguridad toxicológica. Hasta los 5 o 6 años, los niños no dominan por completo el reflejo de escupir y tragan una fracción significativa del dentífrico durante el cepillado.",
+        "Las guías de odontopediatría (como la SEOP en España y la AAPD internacional) recomiendan utilizar pastas con al menos 1.000 ppm de flúor desde la erupción del primer diente para prevenir la caries, pero controlando estrictamente el volumen aplicado sobre las cerdas para evitar la fluorosis dental (manchas blancas opacas en el esmalte definitivo en formación)."
+      ],
+      "table": {
+        "caption": "Dosificación recomendada de pasta fluorada según edad",
+        "headers": [
+          "Edad",
+          "Cantidad en el cabezal",
+          "Concentración de flúor",
+          "Supervisión adulta"
+        ],
+        "rows": [
+          [
+            "0 a 3 años (desde el primer diente)",
+            "Grano de arroz o mancha raspada (~0,05 g)",
+            "1.000 ppm de flúor",
+            "Cepillado realizado 100 % por el adulto"
+          ],
+          [
+            "3 a 6 años",
+            "Tamaño de un guisante (~0,25 g)",
+            "1.000 a 1.450 ppm de flúor",
+            "Adulto dosifica la pasta y repasa al final"
+          ],
+          [
+            "6 años en adelante y adultos",
+            "Guisante estándar (~0,25–0,35 g)",
+            "1.450 ppm de flúor",
+            "Autónomo; escupir sin enjuagar con agua"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El problema de las salpicaduras: técnica correcta al encender el cepillo",
+      "level": 2,
+      "paragraphs": [
+        "Un clásico de los primeros días con cepillo eléctrico es activar el botón antes de introducir el cabezal en la boca, proyectando la gota de pasta hacia el espejo del baño. Para evitarlo, apoya el cabezal con el guisante de pasta directamente sobre los molares posteriores con los labios semicerrados y enciende el motor solo cuando las cerdas ya toquen el diente.",
+        "Antes de empezar, también conviene repartir el dentífrico con el cepillo apagado dando un par de toques suaves en las cuatro zonas de la boca (arriba derecha, arriba izquierda, abajo derecha, abajo izquierda). De ese modo, todos los cuadrantes reciben flúor desde el segundo cero sin concentrar toda la pasta en la primera muela."
+      ],
+      "bullets": [
+        "No mojes el cabezal bajo el grifo antes de poner la pasta: el agua extra diluye el dentífrico y multiplica la espuma.",
+        "Si tu pasta habitual hace demasiada espuma con tu cepillo sónico o rotatorio, prueba una fórmula sin SLS (lauril sulfato sódico).",
+        "Al terminar los 2 minutos, escupe el sobrante pero no te enjuagues con agua para dejar el flúor actuando sobre el esmalte."
+      ]
+    },
+    {
+      "heading": "Cómo influye la cantidad de pasta en el desgaste del esmalte (RDA)",
+      "level": 2,
+      "paragraphs": [
+        "Todas las pastas comerciales incorporan agentes abrasivos (como sílice hidratada o carbonato cálcico) medidos mediante el índice RDA (Relative Dentin Abrasivity). Cuando combinas un cepillo eléctrico de alta velocidad con una montaña excesiva de pasta blanqueadora de RDA alto (> 100), aumentas la concentración de partículas abrasivas entre los filamentos.",
+        "Limitar la dosis al tamaño de un guisante y elegir pastas de uso diario con RDA moderado (entre 30 y 70) protege el cuello dental de abrasiones innecesarias, especialmente si tienes recesión gingival o sensibilidad al frío."
+      ]
+    },
+    {
+      "heading": "Trucos prácticos para que los niños no pongan demasiada pasta",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de cabezales infantiles (como el Oral-B Kids EB10) incluyen en el centro un grupo de cerdas coloreadas —normalmente azules o verdes— que delimitan exactamente la superficie donde debe ir la gota de pasta. Enseñar al niño a 'pintar solo el círculo de color' funciona mucho mejor que explicarle el tamaño de un guisante.",
+        "Si el tubo tiene una boquilla muy ancha, presiona la pasta transversalmente sobre las cerdas y retira el sobrante contra el borde del tubo o utiliza un dosificador de bomba con tope fijo para evitar accidentes por la mañana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo mojar el cepillo eléctrico antes o después de poner la pasta?",
+      "answer": "Lo ideal es no mojarlo, o apenas humedecerlo ligeramente y sacudirlo antes de poner la pasta. Tu propia saliva aporta el líquido necesario durante el cepillado; añadir agua extra del grifo genera espuma prematura y diluye el flúor."
+    },
+    {
+      "question": "¿Qué pasa si me cepillo con mucha pasta porque me gusta la sensación de frescor?",
+      "answer": "No limpia más, pero sí provoca exceso de espuma que acorta el tiempo real de cepillado y aumenta el consumo de producto. Si buscas más frescor, usa un dentífrico con mayor aporte de menta en dosis de guisante y completa con raspador lingual."
+    },
+    {
+      "question": "¿Es mejor pasta normal o en gel para cepillos eléctricos?",
+      "answer": "Ambas funcionan bien, aunque los geles transparentes suelen tener un índice RDA ligeramente más bajo y menos espesantes opacos que se quedan incrustados en la base de los mechones del cabezal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cepillos-interdentales-tepe-interprox-calibres-iso",
+    "indice-rda-pasta-de-dientes-para-cepillo-electrico",
+    "orden-exacto-rutina-higiene-dental-nocturna-fluor",
+    "codigo-colores-iso-16409-cepillos-interdentales-medir-espacio"
+  ],
+  "wordCount": 1099,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,156 @@
+{
+  "id": 280,
+  "slug": "como-reciclar-cepillo-electrico-viejo-y-cargador-raee",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-estuches-y-accesorios",
+  "title": "Dónde Tirar un Cepillo Eléctrico Viejo o Cargador Roto (RAEE)",
+  "metaDescription": "Por qué las baterías internas de litio o Ni-MH exigen depósito en punto limpio o contenedor RAEE de supermercados y nunca en la basura orgánica.",
+  "primaryKeyword": "donde tirar cepillo electrico viejo",
+  "secondaryKeywords": [
+    "reciclar cepillo dientes electrico",
+    "punto limpio aparatos pequenos",
+    "bateria litio reciclaje bano",
+    "residuos raee hogar"
+  ],
+  "amazonBrandsModels": [
+    "Oral-B Pro 3 3500"
+  ],
+  "dentalBadge": {
+    "mountSystem": "Residuo RAEE categoría 5 (pequeño aparato)",
+    "compatibleHandles": "Mangos con batería Li-Ion o Ni-MH integrada",
+    "chargerCode": "Bases inductivas Type 3757 / HX6100 / USB",
+    "bristleType": "Cabezales de plástico al contenedor resto"
+  },
+  "recommendedProduct": {
+    "badge": "🔋 Renovación Eficiente",
+    "title": "Oral-B Pro 3 3500 Cepillo Eléctrico con Batería de Litio y Estuche",
+    "subtitle": "Si vas a jubilar un cepillo antiguo de batería Ni-MH agotada, la gama Pro 3 ofrece batería de litio de larga duración y sensor de presión.",
+    "features": [
+      "Batería de iones de litio con hasta 14 días de autonomía real",
+      "Compatible con tu colección actual de cabezales Oral-B (EB50, EB60, EB20)",
+      "Control de presión visible de 360 grados para proteger encías"
+    ],
+    "queryES": "Oral B Pro 3 3500 cepillo electrico",
+    "queryUS": "Oral B Pro 3 3500 electric toothbrush",
+    "ctaLabel": "Ver precio en Amazon"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cepillo de dientes eléctrico viejo y su base cargadora nunca deben tirarse al cubo de basura orgánica ni al contenedor amarillo de envases. Son Residuos de Aparatos Eléctricos y Electrónicos (RAEE) que contienen placas electrónicas, bobinas de cobre y baterías selladas de iones de litio o Ni-MH. Debes depositarlos en un Punto Limpio municipal o en los contenedores RAEE gratuitos de grandes supermercados y tiendas de electrónica.",
+  "sections": [
+    {
+      "heading": "Por qué un cepillo eléctrico no va al contenedor amarillo ni al gris",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la carcasa exterior de un cepillo Oral-B o Philips Sonicare sea de plástico ABS o polipropileno, en su interior aloja un motor eléctrico, una placa de circuito impreso con estaño y una batería recargable sellada de forma hermética para resistir el agua.",
+        "El contenedor amarillo está reservado exclusivamente para envases ligeros (botellas, latas y briks), nunca para objetos de plástico electrónico. Si el cepillo termina en el contenedor de resto y pasa por una planta de prensado o incineración, la batería de litio puede perforarse, provocar incendios en camiones de recogida o liberar metales pesados en vertederos."
+      ],
+      "bullets": [
+        "Los mangos antiguos (como Oral-B Vitality 100 o Pro 600) suelen llevar baterías Ni-MH recargables.",
+        "Los modelos modernos (Oral-B Pro 3, iO, Philips Sonicare) integran baterías de iones de litio (Li-Ion).",
+        "Las bases cargadoras (Type 3757 o HX6100) contienen bobinas inductivas de cobre y transformadores que también son RAEE."
+      ]
+    },
+    {
+      "heading": "Dónde depositar el mango, el cargador y los cabezales por separado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de llevar el aparato a reciclar, conviene separar cada componente según su naturaleza. El cabezal de recambio no lleva electrónica (salvo el micro-chip pasivo RFID de los cabezales Philips Sonicare BrushSync, que es inerte pero no recargable en envases), por lo que su destino habitual es distinto al del mango.",
+        "En España y gran parte de Latinoamérica existen redes de recogida muy accesibles sin necesidad de desplazarse a un polígono industrial."
+      ],
+      "table": {
+        "caption": "Guía rápida de reciclaje según cada pieza del cepillo eléctrico",
+        "headers": [
+          "Componente",
+          "Clasificación",
+          "Dónde depositarlo",
+          "Observación práctica"
+        ],
+        "rows": [
+          [
+            "Mango del cepillo eléctrico",
+            "RAEE (Aparato pequeño)",
+            "Punto Limpio o contenedor RAEE en tiendas",
+            "No intentes abrirlo con fuerza si no tienes experiencia"
+          ],
+          [
+            "Base cargadora / Cable USB",
+            "RAEE (Accesorio eléctrico)",
+            "Punto Limpio o contenedor RAEE en tiendas",
+            "Si funciona, guárdala como repuesto o dónala"
+          ],
+          [
+            "Cabezal usado (EB50, HX9024...)",
+            "Residuo mixto no envase",
+            "Contenedor de resto (gris) o programa TerraCycle",
+            "No va al contenedor amarillo de envases"
+          ],
+          [
+            "Pilas AA de cepillos a pilas",
+            "Pila doméstica",
+            "Contenedor específico de pilas usadas",
+            "El mango sin pilas sigue siendo RAEE"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Recogida gratuita en tiendas y supermercados (sin comprar nada)",
+      "level": 2,
+      "paragraphs": [
+        "La normativa europea sobre residuos eléctricos (Directiva RAEE) obliga a los establecimientos comerciales con una superficie de venta de electrónica superior a 400 metros cuadrados —como grandes supermercados, hipermercados y cadenas de electrodomésticos— a disponer de contenedores gratuitos para pequeños aparatos de menos de 25 cm.",
+        "Esto significa que puedes depositar tu cepillo eléctrico averiado y su cargador directamente en la zona de entrada de tu hipermercado habitual o tienda de electrónica sin obligación de adquirir un producto nuevo. En el caso de comprar un cepillo nuevo en cualquier tienda (física u online), el vendedor también está obligado a recoger el aparato viejo equivalente en modalidad uno por uno."
+      ],
+      "callout": {
+        "label": "Seguridad con Baterías",
+        "text": "Si observas que el mango está hinchado, agrietado o desprende olor químico tras una caída, no lo cargues más ni intentes desmontar la batería en casa: llévalo directamente al Punto Limpio."
+      }
+    },
+    {
+      "heading": "Cuándo merece la pena cambiar la batería frente a reciclar el cepillo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desechar un cepillo de gama media o alta (por ejemplo, un Oral-B Genius, iO o Philips Sonicare DiamondClean), comprueba si el fallo proviene realmente de la batería o de un problema externo. Muchas veces una base cargadora con cable pellizcado o un exceso de sarro en el fondo del mango impide la carga inductiva correcta.",
+        "Si el cepillo tiene menos de 2 o 3 años en la Unión Europea, revisa si sigue dentro de la garantía legal de fabricante. En cambio, en modelos de gama de entrada con más de 4 años de servicio, el reemplazo de una batería soldada suele costar casi lo mismo que un mango nuevo en oferta, además de comprometer la estanqueidad del sellado de fábrica."
+      ]
+    },
+    {
+      "heading": "Qué hacer con los cabezales nuevos que te sobraron al cambiar de marca",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a reciclar un cepillo Oral-B para pasarte a Philips Sonicare (o viceversa) y todavía tienes un paquete cerrado de cabezales de recambio, no los tires. Los cabezales sellados en su blíster original son fáciles de regalar a familiares o vender en plataformas de segunda mano.",
+        "Si simplemente cambias a un modelo más moderno dentro de la misma marca (por ejemplo, de Oral-B Vitality a Oral-B Pro 3), recuerda que tus cabezales antiguos EB50, EB60 o EB20 siguen siendo 100 % compatibles. Únicamente la serie Oral-B iO utiliza un anclaje magnético distinto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tirar el cepillo eléctrico en el contenedor de pilas del supermercado?",
+      "answer": "Los contenedores de pilas están pensados para pilas y baterías sueltas. Muchos supermercados tienen justo al lado un buzón específico para pequeños RAEE (móviles, cables, cepillos eléctricos). Si solo hay tubo de pilas, busca un Punto Limpio o un hipermercado con zona RAEE."
+    },
+    {
+      "question": "¿Debo intentar sacar la batería del mango antes de reciclarlo?",
+      "answer": "No es obligatorio para el usuario doméstico y puede ser peligroso si perforas una celda de litio con un destornillador. Solo se recomienda extraerla si el fabricante incluye una trampilla diseñada para ello; en caso contrario, entrega el mango entero en el punto RAEE."
+    },
+    {
+      "question": "¿Los cabezales usados van al contenedor amarillo?",
+      "answer": "No. Aunque están hechos de plástico y cerdas de nailon, el contenedor amarillo es exclusivo para envases. Los cabezales usados deben depositarse en el contenedor de fracción resto (gris), salvo que participes en un punto de recogida específico de reciclaje dental."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tapas-protectoras-ventiladas-cabezales-oral-b-sonicare",
+    "mejores-esterilizadores-uv-c-cepillos-de-dientes",
+    "mejores-cables-cargadores-repuesto-waterpik-oclean-xiaomi",
+    "cargador-original-braun-oral-b-tipo-3757-analisis"
+  ],
+  "wordCount": 1059,
+  "readTime": "6 min de lectura"
+}
