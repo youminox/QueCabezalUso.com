@@ -14,7 +14,7 @@ export default function Footer() {
               bucales Waterpik, cargadores y accesorios de higiene dental.
             </p>
             <p className="mt-4 font-mono text-[11px] text-slate-400">
-              Titular: {LEGAL_OWNER.name} · {LEGAL_OWNER.address}
+              Sede editorial: {LEGAL_OWNER.address}
               <br />
               Contacto:{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="text-[#7dd3fc] underline">
@@ -96,9 +96,15 @@ export default function Footer() {
             informativo y no sustituye el diagnóstico ni la recomendación de un odontólogo o
             periodoncista.
           </p>
-          <p className="mt-2 font-mono text-[10px] text-slate-500">
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Propiedad de {LEGAL_OWNER.name} (
-            {LEGAL_OWNER.address}). Todos los derechos reservados.
+          <p className="mt-3 text-xs text-slate-300">
+            © {new Date().getFullYear()} {SITE_DOMAIN}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#7dd3fc] underline decoration-[#7dd3fc]/50 underline-offset-2 hover:text-white transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Todos los derechos reservados.
           </p>
         </div>
       </div>
